@@ -1,0 +1,5 @@
+Edition 2026-11-28 (feed data generated 2026-11-27T19:58Z; url_verified true).
+- Idaho is thin: 2 articles. Idaho Press and Idaho Statesman feeds failed; remaining Idaho feed items were national wire stories or older than 48 hours.
+- Tech is thin: 4 articles. Remaining feed items were Black Friday deal listings or reviews.
+- Biz is thin: 4 articles. Remaining items were opinion, paywalled stubs, or older than 48 hours.
+- Thanksgiving holiday week produced light feed volume.

@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-11-27",
- "weekday": "Friday",
- "generated_at": "2026-11-27T12:55:00Z",
- "briefing": "An Iran-blamed drone strike in Kuwait killed two Italian technicians, and Congo's Ebola outbreak passed 12,000 confirmed cases. Nvidia paused server shipments to four Southeast Asian countries over export rules, and X added parental controls for teens. A federal judge ruled the FCC's pressure on ABC licenses violated free speech, and Norse Atlantic suspended all flights. In Idaho, over 60,000 seniors face canceled Medicare Advantage plans.",
+ "date": "2026-11-28",
+ "weekday": "Saturday",
+ "generated_at": "2026-11-28T12:55:00Z",
+ "briefing": "Hundreds of thousands lost power as Thanksgiving storms hit both US coasts, and Canada's Supreme Court largely upheld Quebec's religious symbols ban. Zelensky criticized Trump's friendly tone toward Putin as Kyiv braces for winter. Court papers detailed the pressure behind the US stake in Intel. US growth was revised up to 4.3% on AI spending, and Macy's is betting on luxury. In Idaho, Boise State's playoff hopes hinge on Saturday's game.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Iran-blamed drone strike kills two Italians in Kuwait; Congo Ebola tops 12,000 cases.",
+   "brief": "Storms leave hundreds of thousands without power; Kyiv braces for winter.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Two Italians killed in drone strike in Kuwait",
+     "headline": "Storms leave hundreds of thousands without power",
      "source": "BBC",
-     "summary": "Technicians for Rheinmetall died; Iran denies responsibility.",
+     "summary": "East Coast storm cut power and flights over Thanksgiving.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Congo Ebola outbreak passes 12,000 confirmed cases",
-     "source": "NPR",
-     "summary": "Fighting hampers response to the fastest-growing Ebola outbreak on record.",
+     "headline": "Kyiv braces for another punishing winter",
+     "source": "BBC",
+     "summary": "Blackouts and missile strikes weigh on the capital as peace talks stall.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Kim vows more nuclear weapons after ignoring Trump offer",
-     "source": "NPR",
-     "summary": "He toured uranium plants, days after skipping a meeting Trump proposed.",
+     "headline": "Zelensky calls Trump-Putin friendship 'strange'",
+     "source": "BBC",
+     "summary": "In a BBC interview he also said US missile delays cost lives.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "UK and EU publish Brexit reset treaty texts",
+     "headline": "Canada's top court largely upholds Quebec religious symbols ban",
      "source": "BBC",
-     "summary": "The food deal has a 10-year termination clause with costs for exit.",
+     "summary": "Bill 21 bars public workers from wearing items such as the hijab and cross.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Bangkok refinery blast injures nine, three critically",
-     "source": "BBC",
-     "summary": "Fire at Bangchak plant was put out in 30 minutes; production halted.",
+     "headline": "Gerard Depardieu ordered to stand trial for rape",
+     "source": "NPR",
+     "summary": "The Paris appeals court upheld part of an earlier order for trial.",
      "pages": 2
     }
    ]
@@ -50,76 +50,69 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Nvidia pauses server shipments to Southeast Asia; X adds teen parental controls.",
+   "brief": "Intel's 10% government stake detailed; Nvidia turmoil spreads to Asia.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Nvidia pauses server shipments to Southeast Asia",
-     "source": "TechCrunch",
-     "summary": "It is checking whether partners meet US export rules, WSJ reports.",
+     "headline": "Court papers detail how US pressed Intel for 10% stake",
+     "source": "Ars Technica",
+     "summary": "Unsealed filings show the pressure behind the 2025 deal.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "X adds parental controls for teen accounts",
-     "source": "TechCrunch",
-     "summary": "Teens keep some say; parents cannot read DMs or search history.",
+     "headline": "Asia's big AI bet on Nvidia faces a test",
+     "source": "BBC",
+     "summary": "Taiwan, South Korea and others depend heavily on the chipmaker.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Google to publish Android developers addresses",
-     "source": "The Verge",
-     "summary": "Rule meant for EU law will expose contact details worldwide.",
+     "headline": "Is Alice Huang a spy? The claim remains unproven",
+     "source": "TechCrunch",
+     "summary": "The White House origin of the claim at the center of the Nvidia scandal.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Hera probe images crater left by NASA DART impact",
-     "source": "Ars Technica",
-     "summary": "ESA craft shows a stadium-sized scar on asteroid Dimorphos.",
-     "pages": 2
+     "headline": "Oura to end Android 11 support on Dec. 8",
+     "source": "The Verge",
+     "summary": "Users who do not upgrade may lose access to historical health data.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "Judge blocks FCC pressure on ABC licenses; Norse Atlantic grounds all flights.",
+   "brief": "US growth hit 4.3% on AI spending; Macy's bets on luxury.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Judge: FCC pressure on ABC licenses violated free speech",
-     "source": "NPR",
-     "summary": "Injunction blocks early license reviews of ABC stations.",
+     "headline": "US economy grew 4.3% in third quarter on AI spending",
+     "source": "Idaho Capital Sun",
+     "summary": "Revised GDP is the fastest in three years; rate hikes now more likely.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Norse Atlantic suspends all flights, may file for bankruptcy",
-     "source": "BBC",
-     "summary": "The low-cost long-haul carrier cites a critical financial situation.",
+     "headline": "Can luxury save Macy's?",
+     "source": "NPR",
+     "summary": "The department store bets on upscale brands as its middle market shrinks.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Medicare same-day pay cut worries specialists",
-     "source": "STAT News",
-     "summary": "A 20% cut for same-day services hits podiatry and dermatology.",
+     "headline": "How a Black Friday deal comes together",
+     "source": "NPR",
+     "summary": "Planet Money traces one 50%-off game from pitch to Target shelf.",
      "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Credit card perks drive airline profits as fuel costs rise",
-     "source": "NPR",
-     "summary": "Loyalty cards are a bright spot, with Delta citing $9 billion from Amex.",
-     "pages": 2
-    },
-    {
-     "id": "biz-5",
-     "headline": "Bank of England: mortgage payments to jump for millions",
-     "source": "BBC",
-     "summary": "6.5 million owners face an average 100 pound monthly rise by 2029.",
+     "headline": "Engineered protein shields aging eggs from chromosome errors",
+     "source": "STAT News",
+     "summary": "A mouse study raises hope for fewer failed IVF cycles.",
      "pages": 2
     }
    ]
@@ -127,28 +120,21 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Over 60,000 Idahoans lose Medicare Advantage plans; Dean Cameron to lead Health and Welfare.",
+   "brief": "Boise State's playoff hopes hinge on Saturday; wet storm hits ski areas.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Idaho seniors lose Medicare Advantage plans",
-     "source": "Idaho Capital Sun",
-     "summary": "Over 60,000 Idahoans face canceled plans; enrollment ends Dec. 7.",
+     "headline": "Boise State still projected for final playoff spot",
+     "source": "KIVI",
+     "summary": "The Broncos dropped to No. 22 in the AP poll after a home loss.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "Dean Cameron to lead Idaho Health and Welfare for now",
-     "source": "Idaho Capital Sun",
-     "summary": "Gov. Little names interim heads; permanent pick after 2027 session.",
-     "pages": 2
-    },
-    {
-     "id": "idaho-3",
-     "headline": "Ballet Idaho brings Nutcracker to Caldwell",
+     "headline": "Warm Friday storm brings rain, wind and mountain snow to Idaho",
      "source": "KIVI",
-     "summary": "Caldwell Fine Arts hosts the show for a fourth year.",
-     "pages": 1
+     "summary": "High snow levels limit new snow at ski areas, with gusts Friday night.",
+     "pages": 2
     }
    ]
   }
