@@ -1,5 +1,1 @@
-Edition 2026-11-28 (feed data generated 2026-11-27T19:58Z; url_verified true).
-- Idaho is thin: 2 articles. Idaho Press and Idaho Statesman feeds failed; remaining Idaho feed items were national wire stories or older than 48 hours.
-- Tech is thin: 4 articles. Remaining feed items were Black Friday deal listings or reviews.
-- Biz is thin: 4 articles. Remaining items were opinion, paywalled stubs, or older than 48 hours.
-- Thanksgiving holiday week produced light feed volume.
+2026-11-29: Business and Healthcare is thin (3 of 5). Feeds had few dated business stories; AP business items carried headlines only (no text) and Google News URLs, so two stories were dropped. Brief items for United Fidelity and Vertex rely on headline or paywalled teaser only. Feed data was generated 2026-11-28T18:58Z; the 11:17 UTC run had not landed yet.

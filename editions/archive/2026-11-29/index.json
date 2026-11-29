@@ -1,0 +1,156 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-11-29",
+ "weekday": "Sunday",
+ "generated_at": "2026-11-29T12:55:00Z",
+ "briefing": "Myanmar air strikes killed dozens at a wedding and a school, and a blast at an Afghan school killed 10. A tribunal rejected Argentina's bid to halt Falklands oil work. OpenAI countersued Apple, and mathematicians are checking a claimed AI proof of the Riemann hypothesis. United Fidelity Bank failed in the largest US bank collapse since 2024. In Idaho, the Supreme Court hears an assault weapons case Dec. 2.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Myanmar strikes, an Afghan school blast and a Falklands ruling lead the day.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Myanmar air strikes kill dozens at wedding and school",
+     "source": "BBC",
+     "summary": "Strikes hit a wedding venue in Shan state and a school in Magway, rescuers and exiled officials say.",
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Blast at Afghan school kills 10, wounds 110, mostly children",
+     "source": "NPR",
+     "summary": "The explosion in Kunar province appears to have come from a nearby explosives depot, officials said.",
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "UN-backed tribunal rejects Argentina bid to halt Falklands oil",
+     "source": "BBC",
+     "summary": "The tribunal said it was the wrong court to rule on sovereignty; Argentina says the matter is not settled.",
+     "pages": 2
+    },
+    {
+     "id": "world-4",
+     "headline": "MSF says Israeli strike killed two staff at Gaza clinic",
+     "source": "BBC",
+     "summary": "The IDF says the two men were Hamas operatives; MSF says they were watchmen at a marked clinic.",
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "EPA: early tests show no lead rise after Iowa detonation",
+     "source": "NPR",
+     "summary": "Initial results show no elevated lead in water sources; more than 3,200 samples are still being processed.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "OpenAI countersues Apple; mathematicians weigh a claimed AI proof.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "OpenAI countersues Apple over vendor pressure, trade secrets",
+     "source": "TechCrunch",
+     "summary": "The suit says Apple pressured vendors and limited engineers' job moves as OpenAI entered hardware.",
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "UK benefits and pensions sites stay offline after cyber incident",
+     "source": "BBC",
+     "summary": "The DWP took services offline late Thursday as a precaution; payments are said to continue.",
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Mathematicians weigh claimed AI proof of Riemann hypothesis",
+     "source": "NPR",
+     "summary": "Experts say a proof Anthropic announced checks out by computer, but no human yet understands it.",
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Sakana AI plans Sawara, a Japanese foundation model",
+     "source": "TechCrunch",
+     "summary": "CEO David Ha says the model targets industry as well as security needs; a small version is due in early 2027.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business and Healthcare",
+   "brief": "A US bank failure and an FDA review extension; news is thin today.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "United Fidelity Bank seized in largest US failure since 2024",
+     "source": "Associated Press",
+     "summary": "Regulators closed the bank; Reuters reports First Citizens is buying assets.",
+     "pages": 1
+    },
+    {
+     "id": "biz-2",
+     "headline": "FDA extends review of Vertex kidney drug amid safety questions",
+     "source": "STAT News",
+     "summary": "The agency is taking more time on an investigational drug as Vertex faces safety questions.",
+     "pages": 1
+    },
+    {
+     "id": "biz-3",
+     "headline": "UK family butcher closes after 127 years, citing costs",
+     "source": "BBC",
+     "summary": "Bennett Butchers in Lincolnshire says labor and energy costs made the business unviable.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Supreme Court gun case, a fish lab award and a new Meridian shop.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "US Supreme Court to hear assault weapons ban case Dec. 2",
+     "source": "Idaho Capital Sun",
+     "summary": "The case over Cook County, Illinois, could decide whether states and cities may ban AR-15s and similar guns.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "U of I scientist to lead industry ties for global fish lab",
+     "source": "Idaho Capital Sun",
+     "summary": "Brian Small will connect aquaculture firms with fish farmers abroad under an $8 million State Department award.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Salt & Straw opens first Idaho shop in Meridian",
+     "source": "KIVI",
+     "summary": "The Portland-based chain debuted at The Village at Meridian with a loaded baked potato ice cream.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Meridian shoppers hunt deals on Black Friday in the rain",
+     "source": "KIVI",
+     "summary": "Shoppers at The Village at Meridian reported discounts of around 40 percent despite wet weather.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Yellowstone's interim chief once pumped gas in the park",
+     "source": "Idaho Capital Sun",
+     "summary": "Barclay Trimble took over in October after Cam Sholly left; he says he is still in listening mode.",
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}

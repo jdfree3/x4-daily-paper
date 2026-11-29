@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-11-28",
- "weekday": "Saturday",
- "generated_at": "2026-11-28T12:55:00Z",
- "briefing": "Hundreds of thousands lost power as Thanksgiving storms hit both US coasts, and Canada's Supreme Court largely upheld Quebec's religious symbols ban. Zelensky criticized Trump's friendly tone toward Putin as Kyiv braces for winter. Court papers detailed the pressure behind the US stake in Intel. US growth was revised up to 4.3% on AI spending, and Macy's is betting on luxury. In Idaho, Boise State's playoff hopes hinge on Saturday's game.",
+ "date": "2026-11-29",
+ "weekday": "Sunday",
+ "generated_at": "2026-11-29T12:55:00Z",
+ "briefing": "Myanmar air strikes killed dozens at a wedding and a school, and a blast at an Afghan school killed 10. A tribunal rejected Argentina's bid to halt Falklands oil work. OpenAI countersued Apple, and mathematicians are checking a claimed AI proof of the Riemann hypothesis. United Fidelity Bank failed in the largest US bank collapse since 2024. In Idaho, the Supreme Court hears an assault weapons case Dec. 2.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Storms leave hundreds of thousands without power; Kyiv braces for winter.",
+   "brief": "Myanmar strikes, an Afghan school blast and a Falklands ruling lead the day.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Storms leave hundreds of thousands without power",
+     "headline": "Myanmar air strikes kill dozens at wedding and school",
      "source": "BBC",
-     "summary": "East Coast storm cut power and flights over Thanksgiving.",
+     "summary": "Strikes hit a wedding venue in Shan state and a school in Magway, rescuers and exiled officials say.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Kyiv braces for another punishing winter",
-     "source": "BBC",
-     "summary": "Blackouts and missile strikes weigh on the capital as peace talks stall.",
+     "headline": "Blast at Afghan school kills 10, wounds 110, mostly children",
+     "source": "NPR",
+     "summary": "The explosion in Kunar province appears to have come from a nearby explosives depot, officials said.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Zelensky calls Trump-Putin friendship 'strange'",
+     "headline": "UN-backed tribunal rejects Argentina bid to halt Falklands oil",
      "source": "BBC",
-     "summary": "In a BBC interview he also said US missile delays cost lives.",
+     "summary": "The tribunal said it was the wrong court to rule on sovereignty; Argentina says the matter is not settled.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Canada's top court largely upholds Quebec religious symbols ban",
+     "headline": "MSF says Israeli strike killed two staff at Gaza clinic",
      "source": "BBC",
-     "summary": "Bill 21 bars public workers from wearing items such as the hijab and cross.",
+     "summary": "The IDF says the two men were Hamas operatives; MSF says they were watchmen at a marked clinic.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Gerard Depardieu ordered to stand trial for rape",
+     "headline": "EPA: early tests show no lead rise after Iowa detonation",
      "source": "NPR",
-     "summary": "The Paris appeals court upheld part of an earlier order for trial.",
+     "summary": "Initial results show no elevated lead in water sources; more than 3,200 samples are still being processed.",
      "pages": 2
     }
    ]
@@ -50,69 +50,62 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Intel's 10% government stake detailed; Nvidia turmoil spreads to Asia.",
+   "brief": "OpenAI countersues Apple; mathematicians weigh a claimed AI proof.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Court papers detail how US pressed Intel for 10% stake",
-     "source": "Ars Technica",
-     "summary": "Unsealed filings show the pressure behind the 2025 deal.",
+     "headline": "OpenAI countersues Apple over vendor pressure, trade secrets",
+     "source": "TechCrunch",
+     "summary": "The suit says Apple pressured vendors and limited engineers' job moves as OpenAI entered hardware.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Asia's big AI bet on Nvidia faces a test",
+     "headline": "UK benefits and pensions sites stay offline after cyber incident",
      "source": "BBC",
-     "summary": "Taiwan, South Korea and others depend heavily on the chipmaker.",
+     "summary": "The DWP took services offline late Thursday as a precaution; payments are said to continue.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Is Alice Huang a spy? The claim remains unproven",
-     "source": "TechCrunch",
-     "summary": "The White House origin of the claim at the center of the Nvidia scandal.",
+     "headline": "Mathematicians weigh claimed AI proof of Riemann hypothesis",
+     "source": "NPR",
+     "summary": "Experts say a proof Anthropic announced checks out by computer, but no human yet understands it.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Oura to end Android 11 support on Dec. 8",
-     "source": "The Verge",
-     "summary": "Users who do not upgrade may lose access to historical health data.",
-     "pages": 1
+     "headline": "Sakana AI plans Sawara, a Japanese foundation model",
+     "source": "TechCrunch",
+     "summary": "CEO David Ha says the model targets industry as well as security needs; a small version is due in early 2027.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "US growth hit 4.3% on AI spending; Macy's bets on luxury.",
+   "brief": "A US bank failure and an FDA review extension; news is thin today.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "US economy grew 4.3% in third quarter on AI spending",
-     "source": "Idaho Capital Sun",
-     "summary": "Revised GDP is the fastest in three years; rate hikes now more likely.",
-     "pages": 2
+     "headline": "United Fidelity Bank seized in largest US failure since 2024",
+     "source": "Associated Press",
+     "summary": "Regulators closed the bank; Reuters reports First Citizens is buying assets.",
+     "pages": 1
     },
     {
      "id": "biz-2",
-     "headline": "Can luxury save Macy's?",
-     "source": "NPR",
-     "summary": "The department store bets on upscale brands as its middle market shrinks.",
-     "pages": 2
+     "headline": "FDA extends review of Vertex kidney drug amid safety questions",
+     "source": "STAT News",
+     "summary": "The agency is taking more time on an investigational drug as Vertex faces safety questions.",
+     "pages": 1
     },
     {
      "id": "biz-3",
-     "headline": "How a Black Friday deal comes together",
-     "source": "NPR",
-     "summary": "Planet Money traces one 50%-off game from pitch to Target shelf.",
-     "pages": 2
-    },
-    {
-     "id": "biz-4",
-     "headline": "Engineered protein shields aging eggs from chromosome errors",
-     "source": "STAT News",
-     "summary": "A mouse study raises hope for fewer failed IVF cycles.",
+     "headline": "UK family butcher closes after 127 years, citing costs",
+     "source": "BBC",
+     "summary": "Bennett Butchers in Lincolnshire says labor and energy costs made the business unviable.",
      "pages": 2
     }
    ]
@@ -120,20 +113,41 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Boise State's playoff hopes hinge on Saturday; wet storm hits ski areas.",
+   "brief": "Supreme Court gun case, a fish lab award and a new Meridian shop.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Boise State still projected for final playoff spot",
-     "source": "KIVI",
-     "summary": "The Broncos dropped to No. 22 in the AP poll after a home loss.",
+     "headline": "US Supreme Court to hear assault weapons ban case Dec. 2",
+     "source": "Idaho Capital Sun",
+     "summary": "The case over Cook County, Illinois, could decide whether states and cities may ban AR-15s and similar guns.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "Warm Friday storm brings rain, wind and mountain snow to Idaho",
+     "headline": "U of I scientist to lead industry ties for global fish lab",
+     "source": "Idaho Capital Sun",
+     "summary": "Brian Small will connect aquaculture firms with fish farmers abroad under an $8 million State Department award.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Salt & Straw opens first Idaho shop in Meridian",
      "source": "KIVI",
-     "summary": "High snow levels limit new snow at ski areas, with gusts Friday night.",
+     "summary": "The Portland-based chain debuted at The Village at Meridian with a loaded baked potato ice cream.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Meridian shoppers hunt deals on Black Friday in the rain",
+     "source": "KIVI",
+     "summary": "Shoppers at The Village at Meridian reported discounts of around 40 percent despite wet weather.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Yellowstone's interim chief once pumped gas in the park",
+     "source": "Idaho Capital Sun",
+     "summary": "Barclay Trimble took over in October after Cam Sholly left; he says he is still in listening mode.",
      "pages": 2
     }
    ]
