@@ -1,0 +1,3 @@
+2026-11-30: No word published. Candidate "alcine" (moose picture) could not be verified:
+WebSearch returned only result titles with no dictionary text, and the page fetch was refused
+(permission not granted). Meaning, part of speech and pronunciation were not confirmed, so nothing was invented.
