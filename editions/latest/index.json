@@ -1,132 +1,160 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-11-30",
- "weekday": "Monday",
- "generated_at": "2026-11-30T13:05:00Z",
- "briefing": "A magnitude 5.0 earthquake off Los Angeles broke windows at LAX, and Spain voted in a tight election. Swiss voters eased arms export rules, and the College Board took its financial aid form offline after a hack. In tech, Nvidia's CEO faces Congress and AI tools are being used to clone GTA 6. The IEA warned of higher energy prices this winter. In Idaho, downtown Boise reopened 8th Street and the College of Idaho advanced in the NAIA playoffs.",
+ "date": "2026-12-01",
+ "weekday": "Tuesday",
+ "generated_at": "2026-12-01T12:50:56Z",
+ "briefing": "A judge paused the Fort Hood attacker's execution, and Lebanon arrested a Syrian ex-general tied to the Austin Tice case. Los Angeles braces for a dangerous storm. Anthropic's theoretical attack on lattice encryption is impractical, researchers said. Regulators closed United Fidelity Bank, the largest US failure since 2024, and Congo's Ebola deaths passed 6,000. Idaho lawmakers pick leaders this week.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "A Los Angeles quake, Spain's election and a Swiss arms vote.",
+   "brief": "Fort Hood execution paused; Syrian ex-general held in Lebanon.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Magnitude 5.0 quake shakes Los Angeles area",
-     "source": "BBC",
-     "summary": "Offshore quake and 40+ aftershocks broke windows at LAX.",
+     "headline": "Judge pauses Fort Hood attacker's execution",
+     "source": "BBC News",
+     "summary": "Execution of Nidal Hasan delayed until at least June 2027; the government is appealing.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Spain votes in tight, polarized election",
+     "headline": "Syrian ex-general arrested in Lebanon",
      "source": "NPR",
-     "summary": "Polls favor the conservative Feijoo, with far-right Vox a possible kingmaker.",
+     "summary": "Bassam al-Hassan, tied to the Austin Tice case, held under a French warrant.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "College Board says hackers likely used AI",
-     "source": "NPR",
-     "summary": "Financial aid form is offline during application season.",
+     "headline": "Kim Jong Un heads to China",
+     "source": "BBC News",
+     "summary": "North Korean leader makes his third trip to China since last October.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "About 2,000 migrants reach Crete since Friday",
-     "source": "BBC",
-     "summary": "Greece calls it the hardest influx of the year.",
+     "headline": "Los Angeles braces for dangerous storm",
+     "source": "BBC News",
+     "summary": "Mayor declares emergency as flash flooding threatens Southern California.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Swiss voters ease arms export rules",
-     "source": "BBC",
-     "summary": "Referendum passes with 54.3 percent of the vote.",
-     "pages": 1
+     "headline": "Duterte pleads not guilty as ICC trial opens",
+     "source": "BBC News",
+     "summary": "Former Philippine president faces crimes against humanity charges in The Hague.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Nvidia's CEO faces Congress; AI tools clone GTA 6.",
+   "brief": "Anthropic crypto paper; OpenAI on pacing AI.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Nvidia's Huang faces Congress after return",
+     "headline": "Anthropic paper targets lattice encryption",
      "source": "NPR",
-     "summary": "Lawmakers of both parties press on chip smuggling and security.",
+     "summary": "Attack works in theory but is impractical, researchers told NPR.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "AI tools let gamers clone GTA 6 for PC",
-     "source": "BBC",
-     "summary": "Rockstar faces unofficial ports within a week of launch.",
+     "headline": "OpenAI echoes Anthropic call to pace AI",
+     "source": "TechCrunch",
+     "summary": "Altman and Brockman propose limits on AI capability, with few details.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Uber and Nuro test driverless Lucids in San Francisco",
+     "headline": "Nvidia weighs sweeping board changes",
      "source": "TechCrunch",
-     "summary": "Fleet of a couple dozen will grow to hundreds next year.",
-     "pages": 1
+     "summary": "Semafor reports the chipmaker may expand or replace directors.",
+     "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Indian AI coding startup Rocket to shut down",
-     "source": "TechCrunch",
-     "summary": "Rocket will close December 31 after a funding round fell through.",
-     "pages": 1
+     "headline": "China to restrict robotics exports",
+     "source": "Ars Technica",
+     "summary": "New controls cover robots, joints and software, effective by year end.",
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "Valve cancels February Steam Next Fest",
+     "source": "Ars Technica",
+     "summary": "Surge in game submissions is delaying Steam's review process.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "IEA warns of higher energy prices this winter.",
+   "brief": "US bank failure; Ebola deaths top 6,000.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "IEA chief warns winter could push energy prices higher",
-     "source": "BBC",
-     "summary": "UK bills rise 26 percent in January on higher gas costs.",
+     "headline": "United Fidelity Bank closed by regulators",
+     "source": "NPR",
+     "summary": "Largest US bank failure since 2024; First Citizens takes over.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Doctors often miss eating disorders in pregnancy",
+     "headline": "Congo Ebola deaths pass 6,000",
      "source": "STAT News",
-     "summary": "Few validated screening tools exist and training is limited.",
-     "pages": 1
+     "summary": "Outbreak has infected 12,254 people amid attacks on health workers.",
+     "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Lincoln shops hope events lift a quiet November",
-     "source": "BBC",
-     "summary": "Footfall fell 10.3 percent in the three months to October.",
-     "pages": 1
+     "headline": "UK chancellor to urge households to fix energy bills",
+     "source": "BBC News",
+     "summary": "Ofgem price cap rises 26 percent in January after gas price surge.",
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Summit drug beats Keytruda in lung cancer trial",
+     "source": "STAT News",
+     "summary": "Ivonescimab cut progression risk by 30 percent in a Western trial.",
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "A $49 telehealth visit that cost much more",
+     "source": "KFF Health News",
+     "summary": "Texas patient was billed $120 after an Amazon One Medical video visit.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Downtown Boise reopens 8th Street; C of I advances.",
+   "brief": "Legislature picks leaders; Vandal band heads to D.C.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Downtown Boise opens redesigned 8th Street",
-     "source": "KIVI",
-     "summary": "Small Business Saturday coincides with the reopening.",
-     "pages": 1
+     "headline": "Idaho Legislature to pick leaders this week",
+     "source": "Idaho Capital Sun",
+     "summary": "Organizational session will set leadership and committee chairs for 2027.",
+     "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "College of Idaho routs Ottawa, hosts NAIA quarterfinal",
+     "headline": "Vandal band to play at Capitol tree lighting",
+     "source": "Idaho Capital Sun",
+     "summary": "University of Idaho band's first US Capitol performance is Wednesday.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "College of Idaho football eyes national title",
      "source": "KIVI",
-     "summary": "Undefeated Yotes win 56-10 and host Indiana Wesleyan next.",
+     "summary": "Yotes have won 11 straight and host an NAIA semifinal Saturday.",
      "pages": 1
     }
    ]

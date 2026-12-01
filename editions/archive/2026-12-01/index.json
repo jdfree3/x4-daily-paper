@@ -1,0 +1,163 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-01",
+ "weekday": "Tuesday",
+ "generated_at": "2026-12-01T12:50:56Z",
+ "briefing": "A judge paused the Fort Hood attacker's execution, and Lebanon arrested a Syrian ex-general tied to the Austin Tice case. Los Angeles braces for a dangerous storm. Anthropic's theoretical attack on lattice encryption is impractical, researchers said. Regulators closed United Fidelity Bank, the largest US failure since 2024, and Congo's Ebola deaths passed 6,000. Idaho lawmakers pick leaders this week.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Fort Hood execution paused; Syrian ex-general held in Lebanon.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Judge pauses Fort Hood attacker's execution",
+     "source": "BBC News",
+     "summary": "Execution of Nidal Hasan delayed until at least June 2027; the government is appealing.",
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Syrian ex-general arrested in Lebanon",
+     "source": "NPR",
+     "summary": "Bassam al-Hassan, tied to the Austin Tice case, held under a French warrant.",
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "Kim Jong Un heads to China",
+     "source": "BBC News",
+     "summary": "North Korean leader makes his third trip to China since last October.",
+     "pages": 2
+    },
+    {
+     "id": "world-4",
+     "headline": "Los Angeles braces for dangerous storm",
+     "source": "BBC News",
+     "summary": "Mayor declares emergency as flash flooding threatens Southern California.",
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "Duterte pleads not guilty as ICC trial opens",
+     "source": "BBC News",
+     "summary": "Former Philippine president faces crimes against humanity charges in The Hague.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Anthropic crypto paper; OpenAI on pacing AI.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Anthropic paper targets lattice encryption",
+     "source": "NPR",
+     "summary": "Attack works in theory but is impractical, researchers told NPR.",
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "OpenAI echoes Anthropic call to pace AI",
+     "source": "TechCrunch",
+     "summary": "Altman and Brockman propose limits on AI capability, with few details.",
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Nvidia weighs sweeping board changes",
+     "source": "TechCrunch",
+     "summary": "Semafor reports the chipmaker may expand or replace directors.",
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "China to restrict robotics exports",
+     "source": "Ars Technica",
+     "summary": "New controls cover robots, joints and software, effective by year end.",
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "Valve cancels February Steam Next Fest",
+     "source": "Ars Technica",
+     "summary": "Surge in game submissions is delaying Steam's review process.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business and Healthcare",
+   "brief": "US bank failure; Ebola deaths top 6,000.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "United Fidelity Bank closed by regulators",
+     "source": "NPR",
+     "summary": "Largest US bank failure since 2024; First Citizens takes over.",
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Congo Ebola deaths pass 6,000",
+     "source": "STAT News",
+     "summary": "Outbreak has infected 12,254 people amid attacks on health workers.",
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "UK chancellor to urge households to fix energy bills",
+     "source": "BBC News",
+     "summary": "Ofgem price cap rises 26 percent in January after gas price surge.",
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Summit drug beats Keytruda in lung cancer trial",
+     "source": "STAT News",
+     "summary": "Ivonescimab cut progression risk by 30 percent in a Western trial.",
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "A $49 telehealth visit that cost much more",
+     "source": "KFF Health News",
+     "summary": "Texas patient was billed $120 after an Amazon One Medical video visit.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Legislature picks leaders; Vandal band heads to D.C.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Idaho Legislature to pick leaders this week",
+     "source": "Idaho Capital Sun",
+     "summary": "Organizational session will set leadership and committee chairs for 2027.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Vandal band to play at Capitol tree lighting",
+     "source": "Idaho Capital Sun",
+     "summary": "University of Idaho band's first US Capitol performance is Wednesday.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "College of Idaho football eyes national title",
+     "source": "KIVI",
+     "summary": "Yotes have won 11 straight and host an NAIA semifinal Saturday.",
+     "pages": 1
+    }
+   ]
+  }
+ ]
+}
