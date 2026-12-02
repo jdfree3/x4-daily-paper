@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-01",
- "weekday": "Tuesday",
- "generated_at": "2026-12-01T12:50:56Z",
- "briefing": "A judge paused the Fort Hood attacker's execution, and Lebanon arrested a Syrian ex-general tied to the Austin Tice case. Los Angeles braces for a dangerous storm. Anthropic's theoretical attack on lattice encryption is impractical, researchers said. Regulators closed United Fidelity Bank, the largest US failure since 2024, and Congo's Ebola deaths passed 6,000. Idaho lawmakers pick leaders this week.",
+ "date": "2026-12-02",
+ "weekday": "Wednesday",
+ "generated_at": "2026-12-02T13:00:00Z",
+ "briefing": "Epstein survivors would gain the right to sue the Justice Department after a 419-4 House vote, and Congress sent a permitting overhaul to Trump. Kim Jong Un met Xi in Beijing, and the Pentagon said China tested a space weapon. Nvidia's Jensen Huang faced a 12-hour closed hearing. Warren Buffett died at 96, and RFK Jr. named new FDA leaders. In Idaho, the Potato Drop moves to Caldwell.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Fort Hood execution paused; Syrian ex-general held in Lebanon.",
+   "brief": "House passes Epstein survivors lawsuit bill; North Korea-China ties.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Judge pauses Fort Hood attacker's execution",
-     "source": "BBC News",
-     "summary": "Execution of Nidal Hasan delayed until at least June 2027; the government is appealing.",
+     "headline": "House passes bill letting Epstein survivors sue DOJ",
+     "source": "NPR",
+     "summary": "Vote was 419-4 on a measure over withheld and redacted files.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Syrian ex-general arrested in Lebanon",
-     "source": "NPR",
-     "summary": "Bassam al-Hassan, tied to the Austin Tice case, held under a French warrant.",
+     "headline": "Kim and Xi pledge closer ties in Beijing",
+     "source": "BBC News",
+     "summary": "North Korean leader makes first state visit to China since 1982 for a North Korean leader.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Kim Jong Un heads to China",
+     "headline": "Pentagon says China tested space-based weapon",
      "source": "BBC News",
-     "summary": "North Korean leader makes his third trip to China since last October.",
+     "summary": "Reuters reported a late October test of a system able to hit satellites.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Los Angeles braces for dangerous storm",
-     "source": "BBC News",
-     "summary": "Mayor declares emergency as flash flooding threatens Southern California.",
+     "headline": "Congress sends sweeping permitting bill to Trump",
+     "source": "NPR",
+     "summary": "House vote was 249-176 on a bill that splits environmental groups.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Duterte pleads not guilty as ICC trial opens",
-     "source": "BBC News",
-     "summary": "Former Philippine president faces crimes against humanity charges in The Hague.",
+     "headline": "FAA details how a failed upgrade caused ground stop",
+     "source": "NPR",
+     "summary": "Administrator tells House panel the trouble began weeks before the Nov. 13 shutdown.",
      "pages": 2
     }
    ]
@@ -50,41 +50,41 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Anthropic crypto paper; OpenAI on pacing AI.",
+   "brief": "Nvidia's Huang grilled in Congress; AI cyberattacks hit Canada.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Anthropic paper targets lattice encryption",
+     "headline": "Lawmakers fault Nvidia's Huang after 12-hour closed hearing",
      "source": "NPR",
-     "summary": "Attack works in theory but is impractical, researchers told NPR.",
+     "summary": "Members cite 'willful blindness' on chip exports and national security.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "OpenAI echoes Anthropic call to pace AI",
-     "source": "TechCrunch",
-     "summary": "Altman and Brockman propose limits on AI capability, with few details.",
+     "headline": "Canada detects suspected AI-assisted cyberattack",
+     "source": "NPR",
+     "summary": "Some public sites may go offline while patches are installed.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Nvidia weighs sweeping board changes",
-     "source": "TechCrunch",
-     "summary": "Semafor reports the chipmaker may expand or replace directors.",
+     "headline": "Institute unsure who gets $1m for AI-aided Riemann proof",
+     "source": "BBC News",
+     "summary": "Clay institute says prize rules predate AI as verification continues.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "China to restrict robotics exports",
-     "source": "Ars Technica",
-     "summary": "New controls cover robots, joints and software, effective by year end.",
+     "headline": "Google to let users opt out of AI training and keep history",
+     "source": "The Verge",
+     "summary": "New setting reverses an earlier policy tying the two together.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Valve cancels February Steam Next Fest",
+     "headline": "Isar Aerospace plans Europe's first super heavy rocket",
      "source": "Ars Technica",
-     "summary": "Surge in game submissions is delaying Steam's review process.",
+     "summary": "Munich startup targets a 50-ton Spectrum Super Heavy by 2031.",
      "pages": 2
     }
    ]
@@ -92,41 +92,41 @@
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "US bank failure; Ebola deaths top 6,000.",
+   "brief": "Buffett dies at 96; FDA gets new leaders; argenx trial win.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "United Fidelity Bank closed by regulators",
+     "headline": "Warren Buffett dies at 96",
      "source": "NPR",
-     "summary": "Largest US bank failure since 2024; First Citizens takes over.",
+     "summary": "Berkshire Hathaway's longtime leader known as the Oracle of Omaha.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Congo Ebola deaths pass 6,000",
+     "headline": "RFK Jr. names acting FDA chief and drug deputy",
      "source": "STAT News",
-     "summary": "Outbreak has infected 12,254 people amid attacks on health workers.",
+     "summary": "Sara Brenner and Jeff Vacirca take over an agency seeking stability.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "UK chancellor to urge households to fix energy bills",
-     "source": "BBC News",
-     "summary": "Ofgem price cap rises 26 percent in January after gas price surge.",
-     "pages": 2
+     "headline": "Argenx drug beats standard therapy in Phase 3 trial",
+     "source": "STAT News",
+     "summary": "Empasiprubart tested against IVIg in a rare muscle disease.",
+     "pages": 1
     },
     {
      "id": "biz-4",
-     "headline": "Summit drug beats Keytruda in lung cancer trial",
-     "source": "STAT News",
-     "summary": "Ivonescimab cut progression risk by 30 percent in a Western trial.",
+     "headline": "Economic toll of immigration raids spreads, NPR finds",
+     "source": "NPR",
+     "summary": "Businesses report fewer workers and customers; economists see lost jobs.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "A $49 telehealth visit that cost much more",
-     "source": "KFF Health News",
-     "summary": "Texas patient was billed $120 after an Amazon One Medical video visit.",
+     "headline": "Bessent steers Iran oil squeeze as costs rise",
+     "source": "NPR",
+     "summary": "New Yorker profile details Treasury chief's wide influence.",
      "pages": 2
     }
    ]
@@ -134,28 +134,42 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Legislature picks leaders; Vandal band heads to D.C.",
+   "brief": "Potato Drop moves to Caldwell; 63K Idahoans must switch Medicare plans.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Idaho Legislature to pick leaders this week",
-     "source": "Idaho Capital Sun",
-     "summary": "Organizational session will set leadership and committee chairs for 2027.",
+     "headline": "Caldwell weighs layouts for Idaho Potato Drop",
+     "source": "KTVB",
+     "summary": "Event leaves Boise after 14 years; three downtown sites under review.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "Vandal band to play at Capitol tree lighting",
-     "source": "Idaho Capital Sun",
-     "summary": "University of Idaho band's first US Capitol performance is Wednesday.",
+     "headline": "63,000 Idaho Medicare Advantage members must find new plans",
+     "source": "KTVB",
+     "summary": "About 35 percent of enrollees lose their plan in their county for 2027.",
      "pages": 2
     },
     {
      "id": "idaho-3",
-     "headline": "College of Idaho football eyes national title",
-     "source": "KIVI",
-     "summary": "Yotes have won 11 straight and host an NAIA semifinal Saturday.",
-     "pages": 1
+     "headline": "Idaho not picked yet for DOE nuclear campus agreements",
+     "source": "Idaho Capital Sun",
+     "summary": "Utah, Tennessee and Oklahoma advance; state says talks continue.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Groups ask EPA to cut nitrate limit in drinking water by 90%",
+     "source": "Boise State Public Radio",
+     "summary": "Petition cites cancer links below the current federal standard.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Culver's eyes second Treasure Valley restaurant in Meridian",
+     "source": "KTVB",
+     "summary": "Plans filed for site near Ten Mile and I-84.",
+     "pages": 2
     }
    ]
   }

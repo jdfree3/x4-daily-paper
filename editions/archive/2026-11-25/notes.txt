@@ -1,3 +1,0 @@
-Edition 2026-11-25 (from feed data generated 2026-11-24T21:13Z; url_verified true).
-- Idaho is thin: 4 articles. Idaho Press and Idaho Statesman feeds failed; the rest of the feed items were opinion or non-Idaho.
-- Huang/Megaspeed/Gomez stories skipped as already covered in the 2026-11-24 edition.
