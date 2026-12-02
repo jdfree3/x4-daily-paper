@@ -1,17 +1,17 @@
 {
- "date": "2026-12-01",
- "weekday": "Tuesday",
- "word": "caducity",
- "pron": "kuh-DOO-sih-tee",
- "pos": "noun",
- "definition": "The quality of being frail or short-lived; the feebleness of old age.",
- "etymology": "",
- "image": "skull-with-wildflowers",
- "connection": "A skull wreathed in wildflowers is the old emblem of life's brief, fragile bloom.",
- "generated_at": "2026-12-01T12:24:29Z",
+ "date": "2026-12-02",
+ "weekday": "Wednesday",
+ "word": "clypeate",
+ "pron": "KLIP-ee-ayt",
+ "pos": "adjective",
+ "definition": "Shaped like a round shield; also, having a shieldlike plate or structure.",
+ "etymology": "From the Latin clypeus, a round shield, plus the English suffix -ate.",
+ "image": "crusader-knight-with-shield",
+ "connection": "The crusader carries a shield, and clypeate comes from the Latin word for a round shield.",
+ "generated_at": "2026-12-02T12:23:52Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 280,
+  "w": 274,
   "h": 73
  }
 }
