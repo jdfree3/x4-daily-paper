@@ -1,17 +1,17 @@
 {
- "date": "2026-12-02",
- "weekday": "Wednesday",
- "word": "clypeate",
- "pron": "KLIP-ee-ayt",
+ "date": "2026-12-03",
+ "weekday": "Thursday",
+ "word": "myrmecophagous",
+ "pron": "mur-muh-KOF-uh-gus",
  "pos": "adjective",
- "definition": "Shaped like a round shield; also, having a shieldlike plate or structure.",
- "etymology": "From the Latin clypeus, a round shield, plus the English suffix -ate.",
- "image": "crusader-knight-with-shield",
- "connection": "The crusader carries a shield, and clypeate comes from the Latin word for a round shield.",
- "generated_at": "2026-12-02T12:23:52Z",
+ "definition": "Feeding on ants, said of animals that prey on ants without living with them.",
+ "etymology": "Built from myrmec- and -phagous.",
+ "image": "pygmy-anteater-on-branch",
+ "connection": "The pygmy anteater lives on ants and termites, which is exactly what myrmecophagous describes.",
+ "generated_at": "2026-12-03T12:24:51Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 274,
-  "h": 73
+  "w": 328,
+  "h": 43
  }
 }
