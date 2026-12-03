@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-02",
- "weekday": "Wednesday",
- "generated_at": "2026-12-02T13:00:00Z",
- "briefing": "Epstein survivors would gain the right to sue the Justice Department after a 419-4 House vote, and Congress sent a permitting overhaul to Trump. Kim Jong Un met Xi in Beijing, and the Pentagon said China tested a space weapon. Nvidia's Jensen Huang faced a 12-hour closed hearing. Warren Buffett died at 96, and RFK Jr. named new FDA leaders. In Idaho, the Potato Drop moves to Caldwell.",
+ "date": "2026-12-03",
+ "weekday": "Thursday",
+ "generated_at": "2026-12-03T13:10:00Z",
+ "briefing": "Major League Baseball locked out its players over a salary cap fight. Orange County voted to drop John Wayne's name from its airport, and Quebec lawmakers sat without the oath to the King. Anthropic launched Claude for Apple Watch, and Itch.io set a festival after Valve cancelled Steam Next Fest. A Lancet study says dengue is worsening, and ACA open enrollment ends Jan. 15. In Idaho, Boise State plays for the Pac-12 title Friday.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "House passes Epstein survivors lawsuit bill; North Korea-China ties.",
+   "brief": "MLB lockout and an Alaska forfeiture case lead the day.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "House passes bill letting Epstein survivors sue DOJ",
+     "headline": "MLB locks out players over salary cap",
      "source": "NPR",
-     "summary": "Vote was 419-4 on a measure over withheld and redacted files.",
+     "summary": "Baseball begins its 10th work stoppage over a salary cap.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Kim and Xi pledge closer ties in Beijing",
-     "source": "BBC News",
-     "summary": "North Korean leader makes first state visit to China since 1982 for a North Korean leader.",
+     "headline": "Justices split over plane seized for beer run",
+     "source": "NPR",
+     "summary": "Supreme Court weighs if Alaska's forfeiture was an excessive fine.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Pentagon says China tested space-based weapon",
-     "source": "BBC News",
-     "summary": "Reuters reported a late October test of a system able to hit satellites.",
+     "headline": "Orange County votes to drop John Wayne name",
+     "source": "BBC",
+     "summary": "Supervisors back restoring the Orange County Airport name, 3 to 2.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Congress sends sweeping permitting bill to Trump",
-     "source": "NPR",
-     "summary": "House vote was 249-176 on a bill that splits environmental groups.",
+     "headline": "Quebec lawmakers sit without oath to King",
+     "source": "BBC",
+     "summary": "A court fight over the oath will return in January.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "FAA details how a failed upgrade caused ground stop",
-     "source": "NPR",
-     "summary": "Administrator tells House panel the trouble began weeks before the Nov. 13 shutdown.",
+     "headline": "Chinese cuisine gets Unesco heritage status",
+     "source": "BBC",
+     "summary": "China's food traditions join the intangible heritage list.",
      "pages": 2
     }
    ]
@@ -50,41 +50,41 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Nvidia's Huang grilled in Congress; AI cyberattacks hit Canada.",
+   "brief": "Claude reaches the Apple Watch, and Itch.io answers Steam's cancelled fest.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Lawmakers fault Nvidia's Huang after 12-hour closed hearing",
-     "source": "NPR",
-     "summary": "Members cite 'willful blindness' on chip exports and national security.",
+     "headline": "Claude launches app for Apple Watch",
+     "source": "TechCrunch",
+     "summary": "Anthropic's new watch app works by voice on all plans.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Canada detects suspected AI-assisted cyberattack",
-     "source": "NPR",
-     "summary": "Some public sites may go offline while patches are installed.",
+     "headline": "Itch.io plans festival after Steam cancels",
+     "source": "The Verge",
+     "summary": "Indie platform offers developers a February showcase.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Institute unsure who gets $1m for AI-aided Riemann proof",
-     "source": "BBC News",
-     "summary": "Clay institute says prize rules predate AI as verification continues.",
+     "headline": "Xerox printer QR codes lead to adult site",
+     "source": "Ars Technica",
+     "summary": "An expired support domain was bought and repointed.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Google to let users opt out of AI training and keep history",
-     "source": "The Verge",
-     "summary": "New setting reverses an earlier policy tying the two together.",
+     "headline": "Battery prices rise for only second time",
+     "source": "TechCrunch",
+     "summary": "Tariffs and Chinese policy lift pack costs 5 percent.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Isar Aerospace plans Europe's first super heavy rocket",
+     "headline": "Microwaves could make cement in seconds",
      "source": "Ars Technica",
-     "summary": "Munich startup targets a 50-ton Spectrum Super Heavy by 2031.",
+     "summary": "A Nature paper proposes melting ingredients, not baking them.",
      "pages": 2
     }
    ]
@@ -92,41 +92,41 @@
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "Buffett dies at 96; FDA gets new leaders; argenx trial win.",
+   "brief": "Dengue is spreading, and ACA open enrollment runs to Jan. 15.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Warren Buffett dies at 96",
-     "source": "NPR",
-     "summary": "Berkshire Hathaway's longtime leader known as the Oracle of Omaha.",
+     "headline": "Lancet: dengue burden keeps growing",
+     "source": "STAT News",
+     "summary": "A global review finds dengue worsening as the world warms.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "RFK Jr. names acting FDA chief and drug deputy",
-     "source": "STAT News",
-     "summary": "Sara Brenner and Jeff Vacirca take over an agency seeking stability.",
+     "headline": "ICE detentions strain kids with disabilities",
+     "source": "KFF Health News",
+     "summary": "Doctors warn care gaps follow a parent's arrest.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Argenx drug beats standard therapy in Phase 3 trial",
-     "source": "STAT News",
-     "summary": "Empasiprubart tested against IVIg in a rare muscle disease.",
-     "pages": 1
+     "headline": "Weighing the risk of skipping health insurance",
+     "source": "KFF Health News",
+     "summary": "ACA premiums rose again; enrollment ends Jan. 15.",
+     "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Economic toll of immigration raids spreads, NPR finds",
-     "source": "NPR",
-     "summary": "Businesses report fewer workers and customers; economists see lost jobs.",
+     "headline": "FDA's rules for generative AI in radiology unsettled",
+     "source": "STAT News",
+     "summary": "FDA officials spoke at the RSNA meeting in Chicago.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Bessent steers Iran oil squeeze as costs rise",
+     "headline": "Human Santa vs AI Santa: a business test",
      "source": "NPR",
-     "summary": "New Yorker profile details Treasury chief's wide influence.",
+     "summary": "Phone-call Santa firm faces cheaper AI rivals.",
      "pages": 2
     }
    ]
@@ -134,41 +134,34 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Potato Drop moves to Caldwell; 63K Idahoans must switch Medicare plans.",
+   "brief": "Boise State plays for a Pac-12 title; Capitol Chanukah event set for Dec. 7.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Caldwell weighs layouts for Idaho Potato Drop",
+     "headline": "Boise State faces San Diego State for title",
      "source": "KTVB",
-     "summary": "Event leaves Boise after 14 years; three downtown sites under review.",
+     "summary": "Broncos seek a fourth straight conference title on Friday.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "63,000 Idaho Medicare Advantage members must find new plans",
-     "source": "KTVB",
-     "summary": "About 35 percent of enrollees lose their plan in their county for 2027.",
+     "headline": "Chanukah celebration set at Idaho Capitol",
+     "source": "Idaho Capital Sun",
+     "summary": "Gov. Little will help light the menorah on Dec. 7.",
      "pages": 2
     },
     {
      "id": "idaho-3",
-     "headline": "Idaho not picked yet for DOE nuclear campus agreements",
-     "source": "Idaho Capital Sun",
-     "summary": "Utah, Tennessee and Oklahoma advance; state says talks continue.",
+     "headline": "Boise shares how to recycle old holiday lights",
+     "source": "KTVB",
+     "summary": "Do not trash them; use hazardous waste or e-waste sites.",
      "pages": 2
     },
     {
      "id": "idaho-4",
-     "headline": "Groups ask EPA to cut nitrate limit in drinking water by 90%",
-     "source": "Boise State Public Radio",
-     "summary": "Petition cites cancer links below the current federal standard.",
-     "pages": 2
-    },
-    {
-     "id": "idaho-5",
-     "headline": "Culver's eyes second Treasure Valley restaurant in Meridian",
+     "headline": "7Cares Idaho Shares drive runs through Dec. 12",
      "source": "KTVB",
-     "summary": "Plans filed for site near Ten Mile and I-84.",
+     "summary": "KTVB's 19th holiday charity drive has a $25,000 match.",
      "pages": 2
     }
    ]
