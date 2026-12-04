@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-03",
- "weekday": "Thursday",
- "generated_at": "2026-12-03T13:10:00Z",
- "briefing": "Major League Baseball locked out its players over a salary cap fight. Orange County voted to drop John Wayne's name from its airport, and Quebec lawmakers sat without the oath to the King. Anthropic launched Claude for Apple Watch, and Itch.io set a festival after Valve cancelled Steam Next Fest. A Lancet study says dengue is worsening, and ACA open enrollment ends Jan. 15. In Idaho, Boise State plays for the Pac-12 title Friday.",
+ "date": "2026-12-04",
+ "weekday": "Friday",
+ "generated_at": "2026-12-04T12:55:00Z",
+ "briefing": "The Supreme Court heard a divided argument over AR-15 bans, and Russian strikes hit a Kyiv shopping centre and opera house. Nvidia's Jensen Huang faced a Senate hearing. Tech giants urged a fast move to post-quantum encryption, and Amazon booked 120 New Glenn launches. UK petrol fell a record 16p in November and the grid operator's chief resigned. In Idaho, the state sued TikTok and tribes opposed a Simplot land swap.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "MLB lockout and an Alaska forfeiture case lead the day.",
+   "brief": "SCOTUS hears an AR-15 ban case. Russia hits Kyiv. Huang faces the Senate.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "MLB locks out players over salary cap",
-     "source": "NPR",
-     "summary": "Baseball begins its 10th work stoppage over a salary cap.",
+     "headline": "Justices appear split on AR-15 bans",
+     "source": "BBC",
+     "summary": "The Supreme Court heard a major Second Amendment test of state and local assault-style rifle bans.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Justices split over plane seized for beer run",
-     "source": "NPR",
-     "summary": "Supreme Court weighs if Alaska's forfeiture was an excessive fine.",
+     "headline": "Russian strikes hit Kyiv mall and opera house",
+     "source": "BBC",
+     "summary": "At least four died at a shopping centre as drone and missile waves overwhelmed Kyiv's air defences.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Orange County votes to drop John Wayne name",
+     "headline": "Nvidia chief Huang faces public Senate hearing",
      "source": "BBC",
-     "summary": "Supervisors back restoring the Orange County Airport name, 3 to 2.",
+     "summary": "Jensen Huang testifies on chip diversions to China and his return as CEO after a closed-door session.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Quebec lawmakers sit without oath to King",
+     "headline": "UN agency: strongest El Nino on record",
      "source": "BBC",
-     "summary": "A court fight over the oath will return in January.",
+     "summary": "November global temperatures topped 2C above pre-industrial levels for the first time in a month.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Chinese cuisine gets Unesco heritage status",
+     "headline": "Norway removes Nobel Peace Prize committee chair",
      "source": "BBC",
-     "summary": "China's food traditions join the intangible heritage list.",
+     "summary": "Labour will not renew Jorgen Watne Frydnes, a first in the prize's 125-year history.",
      "pages": 2
     }
    ]
@@ -50,41 +50,41 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Claude reaches the Apple Watch, and Itch.io answers Steam's cancelled fest.",
+   "brief": "Tech firms urge post-quantum encryption. Amazon books 120 New Glenn launches.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Claude launches app for Apple Watch",
-     "source": "TechCrunch",
-     "summary": "Anthropic's new watch app works by voice on all plans.",
+     "headline": "Tech giants urge swift move to post-quantum encryption",
+     "source": "The Verge",
+     "summary": "Amazon, Anthropic, Apple, Google, OpenAI and others back US guidance after an NSA warning.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Itch.io plans festival after Steam cancels",
-     "source": "The Verge",
-     "summary": "Indie platform offers developers a February showcase.",
+     "headline": "Amazon books 120 New Glenn launches",
+     "source": "Ars Technica",
+     "summary": "Amazon and Blue Origin sign the largest launch contract ever, for 5,000-plus Leo satellites.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Xerox printer QR codes lead to adult site",
-     "source": "Ars Technica",
-     "summary": "An expired support domain was bought and repointed.",
+     "headline": "OpenAI keeps models in Cursor after SpaceX deal",
+     "source": "TechCrunch",
+     "summary": "OpenAI reverses a planned cutoff after a new agreement with SpaceX.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Battery prices rise for only second time",
-     "source": "TechCrunch",
-     "summary": "Tariffs and Chinese policy lift pack costs 5 percent.",
+     "headline": "UK to bar public bodies from paying ransoms",
+     "source": "BBC",
+     "summary": "Hospitals, schools and power plants face sanctions if they pay hackers under a planned world-first ban.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Microwaves could make cement in seconds",
-     "source": "Ars Technica",
-     "summary": "A Nature paper proposes melting ingredients, not baking them.",
+     "headline": "Fusion startup Inertia unveils laser design",
+     "source": "TechCrunch",
+     "summary": "Thunderwall is 10% efficient and fires 10 times a second, but needs far more diodes than exist.",
      "pages": 2
     }
    ]
@@ -92,76 +92,83 @@
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "Dengue is spreading, and ACA open enrollment runs to Jan. 15.",
+   "brief": "UK grid chief resigns, petrol drops 16p, US proposes school meal rules.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Lancet: dengue burden keeps growing",
-     "source": "STAT News",
-     "summary": "A global review finds dengue worsening as the world warms.",
+     "headline": "UK grid operator chief Fintan Slye resigns",
+     "source": "BBC",
+     "summary": "Neso's board and the government say fresh leadership is needed after an investigation.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "ICE detentions strain kids with disabilities",
-     "source": "KFF Health News",
-     "summary": "Doctors warn care gaps follow a parent's arrest.",
+     "headline": "Alstom wins 1.7bn pound Southeastern train order",
+     "source": "BBC",
+     "summary": "The UK's largest mainline order by train count will be built in Derby.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Weighing the risk of skipping health insurance",
-     "source": "KFF Health News",
-     "summary": "ACA premiums rose again; enrollment ends Jan. 15.",
-     "pages": 2
+     "headline": "UK petrol falls 16p in record monthly drop",
+     "source": "BBC",
+     "summary": "The RAC says November's fall is the biggest since its records began in 2000.",
+     "pages": 1
     },
     {
      "id": "biz-4",
-     "headline": "FDA's rules for generative AI in radiology unsettled",
-     "source": "STAT News",
-     "summary": "FDA officials spoke at the RSNA meeting in Chicago.",
+     "headline": "US proposes school lunch rules, food definition",
+     "source": "NPR",
+     "summary": "The administration wants more protein and less sugar in meals and unveils an ultraprocessed food definition.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Human Santa vs AI Santa: a business test",
-     "source": "NPR",
-     "summary": "Phone-call Santa firm faces cheaper AI rivals.",
-     "pages": 2
+     "headline": "Biogen lupus drug fails in one trial, wins in another",
+     "source": "STAT News",
+     "summary": "Litifilimab missed goals in systemic lupus but helped patients with skin-only lupus.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Boise State plays for a Pac-12 title; Capitol Chanukah event set for Dec. 7.",
+   "brief": "Tribes oppose a Simplot land swap. Idaho sues TikTok. School trust review released.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Boise State faces San Diego State for title",
-     "source": "KTVB",
-     "summary": "Broncos seek a fourth straight conference title on Friday.",
+     "headline": "Tribes fight Simplot land swap in defense bill",
+     "source": "Idaho Capital Sun",
+     "summary": "The swap near Pocatello would expand phosphate waste storage and could end a lawsuit.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "Chanukah celebration set at Idaho Capitol",
-     "source": "Idaho Capital Sun",
-     "summary": "Gov. Little will help light the menorah on Dec. 7.",
-     "pages": 2
+     "headline": "State review details school benefit trust shortfall",
+     "source": "KTVB",
+     "summary": "Insurance regulators cite higher claims, weak oversight and lower contributions behind the $13 million gap.",
+     "pages": 1
     },
     {
      "id": "idaho-3",
-     "headline": "Boise shares how to recycle old holiday lights",
-     "source": "KTVB",
-     "summary": "Do not trash them; use hazardous waste or e-waste sites.",
+     "headline": "Idaho sues TikTok over harm to children",
+     "source": "Idaho Capital Sun",
+     "summary": "Attorney General Labrador alleges the app misleads parents about safety in a 100-page state suit.",
      "pages": 2
     },
     {
      "id": "idaho-4",
-     "headline": "7Cares Idaho Shares drive runs through Dec. 12",
+     "headline": "McGrane wants campaign finance law rewritten",
+     "source": "Idaho Capital Sun",
+     "summary": "Secretary of State says Proposition 1 spending showed 1970s-era rules no longer work.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Boise district asks judge to toss Timberline suit",
      "source": "KTVB",
-     "summary": "KTVB's 19th holiday charity drive has a $25,000 match.",
+     "summary": "The district says four football players received due process after a Snapchat chat with threats.",
      "pages": 2
     }
    ]
