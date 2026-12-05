@@ -1,17 +1,17 @@
 {
- "date": "2026-12-04",
- "weekday": "Friday",
- "word": "subsultory",
- "pron": "sub-SUL-tuh-ree",
+ "date": "2026-12-05",
+ "weekday": "Saturday",
+ "word": "glandiferous",
+ "pron": "glan-DIF-er-us",
  "pos": "adjective",
- "definition": "Moving in sudden leaps or starts rather than smoothly; bounding or twitchy.",
- "etymology": "From the Latin subsilire, to leap up.",
- "image": "leaping-stag",
- "connection": "A stag bounding in mid leap is the picture of subsultory motion, from the Latin for leaping up.",
- "generated_at": "2026-12-04T12:23:59Z",
+ "definition": "Bearing acorns or similar nuts, as an oak does.",
+ "etymology": "From the Latin glandifer, from glans, acorn, and ferre, to bear.",
+ "image": "oak-tree-banner",
+ "connection": "The oak is the classic acorn-bearing tree, and glandiferous means exactly that.",
+ "generated_at": "2026-12-05T12:23:50Z",
  "word_img": {
   "file": "word.jpg",
   "w": 328,
-  "h": 69
+  "h": 59
  }
 }
