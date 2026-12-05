@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-04",
- "weekday": "Friday",
- "generated_at": "2026-12-04T12:55:00Z",
- "briefing": "The Supreme Court heard a divided argument over AR-15 bans, and Russian strikes hit a Kyiv shopping centre and opera house. Nvidia's Jensen Huang faced a Senate hearing. Tech giants urged a fast move to post-quantum encryption, and Amazon booked 120 New Glenn launches. UK petrol fell a record 16p in November and the grid operator's chief resigned. In Idaho, the state sued TikTok and tribes opposed a Simplot land swap.",
+ "date": "2026-12-05",
+ "weekday": "Saturday",
+ "generated_at": "2026-12-05T13:00:00Z",
+ "briefing": "Former adviser John Bolton was sentenced to six months in prison, and the Supreme Court cleared the way for the Fort Hood attacker's execution. Nvidia's Jensen Huang told senators chips were smuggled into China, and AI linked stocks fell. The US lost 6,000 jobs in November. In Idaho, a federal plan to sell public lands drew concern, and the state expects a third US House seat.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "SCOTUS hears an AR-15 ban case. Russia hits Kyiv. Huang faces the Senate.",
+   "brief": "Bolton sentenced; Fort Hood execution set; Havana leaflets.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Justices appear split on AR-15 bans",
+     "headline": "Bolton gets six months for mishandling classified files",
      "source": "BBC",
-     "summary": "The Supreme Court heard a major Second Amendment test of state and local assault-style rifle bans.",
+     "summary": "Judge orders former national security adviser to prison, plus a $2.25m fine.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Russian strikes hit Kyiv mall and opera house",
+     "headline": "Supreme Court lets Fort Hood attacker execution proceed",
      "source": "BBC",
-     "summary": "At least four died at a shopping centre as drone and missile waves overwhelmed Kyiv's air defences.",
+     "summary": "Nidal Hasan is set to face a firing squad Saturday, the first such military execution since WWII.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Nvidia chief Huang faces public Senate hearing",
-     "source": "BBC",
-     "summary": "Jensen Huang testifies on chip diversions to China and his return as CEO after a closed-door session.",
+     "headline": "Planes drop pro freedom leaflets over Havana",
+     "source": "NPR",
+     "summary": "Cuba calls the leaflet drop a counterrevolutionary provocation.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "UN agency: strongest El Nino on record",
+     "headline": "Five killed in blast at Russian nuclear research centre",
      "source": "BBC",
-     "summary": "November global temperatures topped 2C above pre-industrial levels for the first time in a month.",
+     "summary": "Officials say the Sarov explosion hit a non nuclear site and posed no radiation threat.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Norway removes Nobel Peace Prize committee chair",
+     "headline": "Second judge blocks Trump plan for giant arch",
      "source": "BBC",
-     "summary": "Labour will not renew Jorgen Watne Frydnes, a first in the prize's 125-year history.",
+     "summary": "A DC federal judge issues a preliminary injunction against building the arch.",
      "pages": 2
     }
    ]
@@ -50,41 +50,41 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Tech firms urge post-quantum encryption. Amazon books 120 New Glenn launches.",
+   "brief": "Huang says chips smuggled; AI principles; encryption warning.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Tech giants urge swift move to post-quantum encryption",
-     "source": "The Verge",
-     "summary": "Amazon, Anthropic, Apple, Google, OpenAI and others back US guidance after an NSA warning.",
+     "headline": "Huang tells senators AI chips were smuggled into China",
+     "source": "BBC",
+     "summary": "Nvidia chief faces a three hour Senate grilling, saying customers diverted chips.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Amazon books 120 New Glenn launches",
-     "source": "Ars Technica",
-     "summary": "Amazon and Blue Origin sign the largest launch contract ever, for 5,000-plus Leo satellites.",
+     "headline": "Tech giants back 10 AI principles after King meeting",
+     "source": "BBC",
+     "summary": "Nvidia, Google and Microsoft sign onto the Dumfries House Principles.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "OpenAI keeps models in Cursor after SpaceX deal",
-     "source": "TechCrunch",
-     "summary": "OpenAI reverses a planned cutoff after a new agreement with SpaceX.",
+     "headline": "NSA says AI labs found weaknesses in encryption tools",
+     "source": "NPR",
+     "summary": "Details are not public, and the agency says there is no immediate widespread risk.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "UK to bar public bodies from paying ransoms",
-     "source": "BBC",
-     "summary": "Hospitals, schools and power plants face sanctions if they pay hackers under a planned world-first ban.",
+     "headline": "New permitting law reshapes data centers and energy",
+     "source": "TechCrunch",
+     "summary": "The law bars data centers from shifting grid costs to other ratepayers.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Fusion startup Inertia unveils laser design",
-     "source": "TechCrunch",
-     "summary": "Thunderwall is 10% efficient and fires 10 times a second, but needs far more diodes than exist.",
+     "headline": "Robot dogs and drones win DARPA triage challenge",
+     "source": "Ars Technica",
+     "summary": "University of Maryland team RoboScout takes the $1.5 million grand prize.",
      "pages": 2
     }
    ]
@@ -92,83 +92,83 @@
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "UK grid chief resigns, petrol drops 16p, US proposes school meal rules.",
+   "brief": "US jobs fell 6,000; Nvidia slides; FDA clears lupus drug.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "UK grid operator chief Fintan Slye resigns",
+     "headline": "US lost 6,000 jobs in November, unemployment at 4%",
      "source": "BBC",
-     "summary": "Neso's board and the government say fresh leadership is needed after an investigation.",
-     "pages": 2
+     "summary": "Economists had expected a gain of 90,000 ahead of next week's Fed meeting.",
+     "pages": 1
     },
     {
      "id": "biz-2",
-     "headline": "Alstom wins 1.7bn pound Southeastern train order",
+     "headline": "Nvidia and AI stocks tumble, Nasdaq down 2.4%",
      "source": "BBC",
-     "summary": "The UK's largest mainline order by train count will be built in Derby.",
+     "summary": "Worries about the AI boom hit chipmakers and data center firms.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "UK petrol falls 16p in record monthly drop",
+     "headline": "Wall Street launches near round the clock trading Sunday",
      "source": "BBC",
-     "summary": "The RAC says November's fall is the biggest since its records began in 2000.",
-     "pages": 1
+     "summary": "Five exchanges including Nasdaq will trade 23 hours a day, five days a week.",
+     "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "US proposes school lunch rules, food definition",
-     "source": "NPR",
-     "summary": "The administration wants more protein and less sugar in meals and unveils an ultraprocessed food definition.",
+     "headline": "FDA approves Roche drug Gazyva for lupus",
+     "source": "STAT News",
+     "summary": "The approval covers adults with moderate to severe systemic lupus.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Biogen lupus drug fails in one trial, wins in another",
+     "headline": "Supreme Court rejects Maine vaccine exemption appeal",
      "source": "STAT News",
-     "summary": "Litifilimab missed goals in systemic lupus but helped patients with skin-only lupus.",
-     "pages": 1
+     "summary": "The emergency appeal sought a religious exemption to school shot rules.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Tribes oppose a Simplot land swap. Idaho sues TikTok. School trust review released.",
+   "brief": "Interior land sale plan; 3rd House seat; Luma doubts.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Tribes fight Simplot land swap in defense bill",
+     "headline": "Interior plan would sell public lands and cut staff",
      "source": "Idaho Capital Sun",
-     "summary": "The swap near Pocatello would expand phosphate waste storage and could end a lawsuit.",
+     "summary": "A new strategic plan aims to shrink the federal estate.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "State review details school benefit trust shortfall",
-     "source": "KTVB",
-     "summary": "Insurance regulators cite higher claims, weak oversight and lower contributions behind the $13 million gap.",
-     "pages": 1
+     "headline": "Idaho expects a third US House seat after 2030",
+     "source": "Idaho Capital Sun",
+     "summary": "Secretary of State McGrane cites growth and migration from California.",
+     "pages": 2
     },
     {
      "id": "idaho-3",
-     "headline": "Idaho sues TikTok over harm to children",
+     "headline": "Lawmakers question Luma as controller defends system",
      "source": "Idaho Capital Sun",
-     "summary": "Attorney General Labrador alleges the app misleads parents about safety in a 100-page state suit.",
+     "summary": "Legislative leaders say reconciliation is unfinished and data errors remain.",
      "pages": 2
     },
     {
      "id": "idaho-4",
-     "headline": "McGrane wants campaign finance law rewritten",
+     "headline": "House Speaker swaps key committee chairs",
      "source": "Idaho Capital Sun",
-     "summary": "Secretary of State says Proposition 1 spending showed 1970s-era rules no longer work.",
-     "pages": 1
+     "summary": "Crane and Redman will lead each other's old committees; Democrats gain a budget seat.",
+     "pages": 2
     },
     {
      "id": "idaho-5",
-     "headline": "Boise district asks judge to toss Timberline suit",
+     "headline": "Amazon adjusts Nampa drone flights after noise complaints",
      "source": "KTVB",
-     "summary": "The district says four football players received due process after a Snapchat chat with threats.",
+     "summary": "Residents compared the constant buzz to a beehive.",
      "pages": 2
     }
    ]
