@@ -1,1 +1,0 @@
-2026-11-29: Business and Healthcare is thin (3 of 5). Feeds had few dated business stories; AP business items carried headlines only (no text) and Google News URLs, so two stories were dropped. Brief items for United Fidelity and Vertex rely on headline or paywalled teaser only. Feed data was generated 2026-11-28T18:58Z; the 11:17 UTC run had not landed yet.

@@ -1,1 +1,1 @@
-2026-12-05: All four sections ran 5 of 5. Built from feed snapshot generated 2026-12-04T19:43Z (about 17 hours old), items dated Dec 3-4. STAT Gazyva item is based on the free portion of a STAT+ article.
+2026-12-06: world 5, tech 5, biz 4, idaho 5. Biz is thin: remaining candidates were paywalled STAT+ items, a newsletter roundup, or a single-source report. Built from feed snapshot generated 2026-12-05T19:16Z (about 18 hours old); items dated Dec 3-5.

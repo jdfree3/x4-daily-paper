@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-05",
- "weekday": "Saturday",
- "generated_at": "2026-12-05T13:00:00Z",
- "briefing": "Former adviser John Bolton was sentenced to six months in prison, and the Supreme Court cleared the way for the Fort Hood attacker's execution. Nvidia's Jensen Huang told senators chips were smuggled into China, and AI linked stocks fell. The US lost 6,000 jobs in November. In Idaho, a federal plan to sell public lands drew concern, and the state expects a third US House seat.",
+ "date": "2026-12-06",
+ "weekday": "Sunday",
+ "generated_at": "2026-12-06T13:10:00Z",
+ "briefing": "A US F-16 went down in the Strait of Hormuz and its pilot was rescued, while Trump named Mike Waltz as press secretary and pardoned Billie Holiday. YouTube will cut fully AI tracks from music payouts, and Jensen Huang's House transcript shows 138 'I do not recall' answers. Patients are upset over a plan to rename hypermobile Ehlers-Danlos syndrome, and UK pension sites are back after a cyber-attack. In Idaho, Boise State beat San Diego State for the Pac-12 title.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Bolton sentenced; Fort Hood execution set; Havana leaflets.",
+   "brief": "A US F-16 went down near Hormuz and its pilot was rescued. Mike Waltz was named press secretary.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Bolton gets six months for mishandling classified files",
+     "headline": "US F-16 downed near Hormuz, pilot rescued",
      "source": "BBC",
-     "summary": "Judge orders former national security adviser to prison, plus a $2.25m fine.",
+     "summary": "A US pilot was picked up by a drone boat after the jet went down off Oman.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Supreme Court lets Fort Hood attacker execution proceed",
-     "source": "BBC",
-     "summary": "Nidal Hasan is set to face a firing squad Saturday, the first such military execution since WWII.",
+     "headline": "Trump pardons Billie Holiday and dozens more",
+     "source": "NPR",
+     "summary": "Posthumous pardon for the jazz singer comes in a busy week of clemency grants.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Planes drop pro freedom leaflets over Havana",
-     "source": "NPR",
-     "summary": "Cuba calls the leaflet drop a counterrevolutionary provocation.",
+     "headline": "Eight killed in militant attack on Pakistan mine",
+     "source": "BBC",
+     "summary": "Three foreigners died at the Reko Diq copper project; hostages were taken.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Five killed in blast at Russian nuclear research centre",
+     "headline": "Hezbollah launches political push after protests",
      "source": "BBC",
-     "summary": "Officials say the Sarov explosion hit a non nuclear site and posed no radiation threat.",
+     "summary": "Leader Naim Qassem says the campaign will run indefinitely but not target the army.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Second judge blocks Trump plan for giant arch",
+     "headline": "Mike Waltz named White House press secretary",
      "source": "BBC",
-     "summary": "A DC federal judge issues a preliminary injunction against building the arch.",
+     "summary": "The UN ambassador will take the job on Jan. 1 after the last pick resigned in days.",
      "pages": 2
     }
    ]
@@ -50,41 +50,41 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Huang says chips smuggled; AI principles; encryption warning.",
+   "brief": "YouTube will cut fully AI tracks from payouts. Huang's House transcript was released.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Huang tells senators AI chips were smuggled into China",
-     "source": "BBC",
-     "summary": "Nvidia chief faces a three hour Senate grilling, saying customers diverted chips.",
+     "headline": "YouTube to cut fully AI tracks from music payouts",
+     "source": "TechCrunch",
+     "summary": "Music made entirely by AI will be excluded from subscription revenue to artists.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Tech giants back 10 AI principles after King meeting",
-     "source": "BBC",
-     "summary": "Nvidia, Google and Microsoft sign onto the Dumfries House Principles.",
+     "headline": "California law will let customers demand a human",
+     "source": "Ars Technica",
+     "summary": "From Jan. 1, 2027, large firms must connect callers to a person within 15 minutes.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "NSA says AI labs found weaknesses in encryption tools",
-     "source": "NPR",
-     "summary": "Details are not public, and the agency says there is no immediate widespread risk.",
+     "headline": "Transcript shows Huang said \"I do not recall\" 138 times",
+     "source": "TechCrunch",
+     "summary": "The House Foreign Affairs Committee released his closed-door testimony.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "New permitting law reshapes data centers and energy",
+     "headline": "Pebble Index 01 ring is built for voice notes",
      "source": "TechCrunch",
-     "summary": "The law bars data centers from shifting grid costs to other ratepayers.",
-     "pages": 2
+     "summary": "The $75 ring has a button and a mic, and no charging port.",
+     "pages": 1
     },
     {
      "id": "tech-5",
-     "headline": "Robot dogs and drones win DARPA triage challenge",
-     "source": "Ars Technica",
-     "summary": "University of Maryland team RoboScout takes the $1.5 million grand prize.",
+     "headline": "Vague posts fuel panic over AI and encryption",
+     "source": "Wired",
+     "summary": "A week of rumors about AI breaking encryption outran the actual findings.",
      "pages": 2
     }
    ]
@@ -92,83 +92,76 @@
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "US jobs fell 6,000; Nvidia slides; FDA clears lupus drug.",
+   "brief": "Patients object to renaming hEDS. UK pension sites return after a hack.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "US lost 6,000 jobs in November, unemployment at 4%",
-     "source": "BBC",
-     "summary": "Economists had expected a gain of 90,000 ahead of next week's Fed meeting.",
-     "pages": 1
+     "headline": "Panel to rename hypermobile Ehlers-Danlos; patients upset",
+     "source": "STAT News",
+     "summary": "Many patients fear the move to hypermobility spectrum disorder minimizes their illness.",
+     "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Nvidia and AI stocks tumble, Nasdaq down 2.4%",
-     "source": "BBC",
-     "summary": "Worries about the AI boom hit chipmakers and data center firms.",
+     "headline": "Shaq-backed firm won Medicaid work via contract shortcut",
+     "source": "KFF Health News",
+     "summary": "Missouri hired SteadyIQ by using another state's master contract.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Wall Street launches near round the clock trading Sunday",
+     "headline": "UK pension and child maintenance sites back online after hack",
      "source": "BBC",
-     "summary": "Five exchanges including Nasdaq will trade 23 hours a day, five days a week.",
-     "pages": 2
+     "summary": "The DWP is restoring services slowly a week after a cyber-attack.",
+     "pages": 1
     },
     {
      "id": "biz-4",
-     "headline": "FDA approves Roche drug Gazyva for lupus",
-     "source": "STAT News",
-     "summary": "The approval covers adults with moderate to severe systemic lupus.",
-     "pages": 2
-    },
-    {
-     "id": "biz-5",
-     "headline": "Supreme Court rejects Maine vaccine exemption appeal",
-     "source": "STAT News",
-     "summary": "The emergency appeal sought a religious exemption to school shot rules.",
-     "pages": 2
+     "headline": "UK moves 1.2bn pounds into miners' pension scheme",
+     "source": "BBC",
+     "summary": "Weekly pensions rise about 18 pounds from April 2027, backdated to Nov. 2024.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Interior land sale plan; 3rd House seat; Luma doubts.",
+   "brief": "Boise State won the Pac-12 title. Boise proposes a 237 acre foothills purchase.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Interior plan would sell public lands and cut staff",
-     "source": "Idaho Capital Sun",
-     "summary": "A new strategic plan aims to shrink the federal estate.",
-     "pages": 2
+     "headline": "Boise State beats San Diego State for Pac-12 title",
+     "source": "KTVB",
+     "summary": "The Broncos won 28-17 on a strong rushing game, avenging an earlier loss.",
+     "pages": 1
     },
     {
      "id": "idaho-2",
-     "headline": "Idaho expects a third US House seat after 2030",
-     "source": "Idaho Capital Sun",
-     "summary": "Secretary of State McGrane cites growth and migration from California.",
-     "pages": 2
+     "headline": "Boise proposes buying 237 acres for foothills",
+     "source": "KTVB",
+     "summary": "The land next to Mesa Reserve would cost just under $1 million.",
+     "pages": 1
     },
     {
      "id": "idaho-3",
-     "headline": "Lawmakers question Luma as controller defends system",
-     "source": "Idaho Capital Sun",
-     "summary": "Legislative leaders say reconciliation is unfinished and data errors remain.",
-     "pages": 2
+     "headline": "Melba farmer weighs El Nino winter after dry year",
+     "source": "KTVB",
+     "summary": "Short irrigation water cost one farm thousands in hay and raises beef price worries.",
+     "pages": 1
     },
     {
      "id": "idaho-4",
-     "headline": "House Speaker swaps key committee chairs",
-     "source": "Idaho Capital Sun",
-     "summary": "Crane and Redman will lead each other's old committees; Democrats gain a budget seat.",
-     "pages": 2
+     "headline": "Boise State expert: holiday shipping costs are up",
+     "source": "Boise State Public Radio",
+     "summary": "Container rates have quadrupled but retailers stocked up, so shortages are unlikely.",
+     "pages": 1
     },
     {
      "id": "idaho-5",
-     "headline": "Amazon adjusts Nampa drone flights after noise complaints",
-     "source": "KTVB",
-     "summary": "Residents compared the constant buzz to a beehive.",
+     "headline": "Forest Service names new chief after Schultz exit",
+     "source": "Idaho Capital Sun",
+     "summary": "Jacqueline Buchanan replaces Idaho's Tom Schultz; no reason was given.",
      "pages": 2
     }
    ]

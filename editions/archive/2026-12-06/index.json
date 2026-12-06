@@ -1,0 +1,170 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-06",
+ "weekday": "Sunday",
+ "generated_at": "2026-12-06T13:10:00Z",
+ "briefing": "A US F-16 went down in the Strait of Hormuz and its pilot was rescued, while Trump named Mike Waltz as press secretary and pardoned Billie Holiday. YouTube will cut fully AI tracks from music payouts, and Jensen Huang's House transcript shows 138 'I do not recall' answers. Patients are upset over a plan to rename hypermobile Ehlers-Danlos syndrome, and UK pension sites are back after a cyber-attack. In Idaho, Boise State beat San Diego State for the Pac-12 title.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "A US F-16 went down near Hormuz and its pilot was rescued. Mike Waltz was named press secretary.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "US F-16 downed near Hormuz, pilot rescued",
+     "source": "BBC",
+     "summary": "A US pilot was picked up by a drone boat after the jet went down off Oman.",
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Trump pardons Billie Holiday and dozens more",
+     "source": "NPR",
+     "summary": "Posthumous pardon for the jazz singer comes in a busy week of clemency grants.",
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "Eight killed in militant attack on Pakistan mine",
+     "source": "BBC",
+     "summary": "Three foreigners died at the Reko Diq copper project; hostages were taken.",
+     "pages": 2
+    },
+    {
+     "id": "world-4",
+     "headline": "Hezbollah launches political push after protests",
+     "source": "BBC",
+     "summary": "Leader Naim Qassem says the campaign will run indefinitely but not target the army.",
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "Mike Waltz named White House press secretary",
+     "source": "BBC",
+     "summary": "The UN ambassador will take the job on Jan. 1 after the last pick resigned in days.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "YouTube will cut fully AI tracks from payouts. Huang's House transcript was released.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "YouTube to cut fully AI tracks from music payouts",
+     "source": "TechCrunch",
+     "summary": "Music made entirely by AI will be excluded from subscription revenue to artists.",
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "California law will let customers demand a human",
+     "source": "Ars Technica",
+     "summary": "From Jan. 1, 2027, large firms must connect callers to a person within 15 minutes.",
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Transcript shows Huang said \"I do not recall\" 138 times",
+     "source": "TechCrunch",
+     "summary": "The House Foreign Affairs Committee released his closed-door testimony.",
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Pebble Index 01 ring is built for voice notes",
+     "source": "TechCrunch",
+     "summary": "The $75 ring has a button and a mic, and no charging port.",
+     "pages": 1
+    },
+    {
+     "id": "tech-5",
+     "headline": "Vague posts fuel panic over AI and encryption",
+     "source": "Wired",
+     "summary": "A week of rumors about AI breaking encryption outran the actual findings.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business and Healthcare",
+   "brief": "Patients object to renaming hEDS. UK pension sites return after a hack.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Panel to rename hypermobile Ehlers-Danlos; patients upset",
+     "source": "STAT News",
+     "summary": "Many patients fear the move to hypermobility spectrum disorder minimizes their illness.",
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Shaq-backed firm won Medicaid work via contract shortcut",
+     "source": "KFF Health News",
+     "summary": "Missouri hired SteadyIQ by using another state's master contract.",
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "UK pension and child maintenance sites back online after hack",
+     "source": "BBC",
+     "summary": "The DWP is restoring services slowly a week after a cyber-attack.",
+     "pages": 1
+    },
+    {
+     "id": "biz-4",
+     "headline": "UK moves 1.2bn pounds into miners' pension scheme",
+     "source": "BBC",
+     "summary": "Weekly pensions rise about 18 pounds from April 2027, backdated to Nov. 2024.",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Boise State won the Pac-12 title. Boise proposes a 237 acre foothills purchase.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Boise State beats San Diego State for Pac-12 title",
+     "source": "KTVB",
+     "summary": "The Broncos won 28-17 on a strong rushing game, avenging an earlier loss.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Boise proposes buying 237 acres for foothills",
+     "source": "KTVB",
+     "summary": "The land next to Mesa Reserve would cost just under $1 million.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Melba farmer weighs El Nino winter after dry year",
+     "source": "KTVB",
+     "summary": "Short irrigation water cost one farm thousands in hay and raises beef price worries.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Boise State expert: holiday shipping costs are up",
+     "source": "Boise State Public Radio",
+     "summary": "Container rates have quadrupled but retailers stocked up, so shortages are unlikely.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Forest Service names new chief after Schultz exit",
+     "source": "Idaho Capital Sun",
+     "summary": "Jacqueline Buchanan replaces Idaho's Tom Schultz; no reason was given.",
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}
