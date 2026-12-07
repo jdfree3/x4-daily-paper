@@ -1,0 +1,163 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-07",
+ "weekday": "Monday",
+ "generated_at": "2026-12-07T13:10:00Z",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Schumer says he will not seek re-election in 2028 and Israel kills a Hamas military chief.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Schumer will not seek re-election in 2028",
+     "source": "NPR",
+     "summary": "Schumer to retire from Senate in 2028",
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Houthis hit Riyadh tower in Iran war escalation",
+     "source": "NPR",
+     "summary": "Iran-backed Houthis claim a strike on Faisaliah Tower",
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "Israeli strike kills Hamas military wing chief",
+     "source": "NPR",
+     "summary": "Nafiz Subaih killed in Gaza City apartment strike",
+     "pages": 1
+    },
+    {
+     "id": "world-4",
+     "headline": "Gambia's Barrow wins a third term",
+     "source": "BBC",
+     "summary": "Barrow edges Darboe with 39.3% of the vote",
+     "pages": 1
+    },
+    {
+     "id": "world-5",
+     "headline": "Dozens reported killed in Nigeria's Plateau State",
+     "source": "BBC",
+     "summary": "Local group counts more than 80 bodies after village attacks",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Apple may host AI agents, Tidal purges AI tracks and Steam cancels its February Next Fest.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Apple may build an App Store for AI agents",
+     "source": "The Verge",
+     "summary": "Siri could hook into apps bundled with their own AI agents",
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "Tidal to remove tracks it deems fully AI-made",
+     "source": "Wired",
+     "summary": "About 29 million tracks to go starting December 9",
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Steam cancels February Next Fest, indie studios hit",
+     "source": "Ars Technica",
+     "summary": "Valve cites demo review volume; small teams scramble",
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Pangram CEO says its AI detector is not infallible",
+     "source": "TechCrunch",
+     "summary": "Max Spero admits weakness on mixed human and AI text",
+     "pages": 1
+    },
+    {
+     "id": "tech-5",
+     "headline": "US official says China tested a weapon fired from space",
+     "source": "Ars Technica",
+     "summary": "Adm. Paparo calls the test brazen",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business and Healthcare",
+   "brief": "US stocks move to 23/5 trading, Ebola response is hit by violence and Mangione apologizes.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "US stocks begin 23/5 trading Sunday evening",
+     "source": "NPR",
+     "summary": "Trading runs Sunday evening to Friday evening",
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Ebola response workers killed in Congo attack",
+     "source": "STAT News",
+     "summary": "WHO chief says fighting is derailing the response",
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "UK minister warns against laws to slow AI",
+     "source": "BBC",
+     "summary": "Reynolds says UK could lose access to frontier models",
+     "pages": 1
+    },
+    {
+     "id": "biz-4",
+     "headline": "Two in five in Northern Ireland cut heating over oil cost",
+     "source": "BBC",
+     "summary": "Consumer Council survey finds 56% struggle to pay for refills",
+     "pages": 1
+    },
+    {
+     "id": "biz-5",
+     "headline": "Mangione says he is 'not a hero' ahead of sentencing",
+     "source": "STAT News",
+     "summary": "His lawyers seek 25 years; prosecutors want life",
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Boise State is in the playoff as the No. 12 seed and Treasure Valley cities weigh kratom rules.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Boise State is in the CFP as No. 12 seed",
+     "source": "KTVB",
+     "summary": "Broncos face No. 5 Texas in Austin on Dec. 19",
+     "pages": 1
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Kratom rules in Treasure Valley cities draw challenge",
+     "source": "KTVB",
+     "summary": "Sen. Nichols and kratom group cite transparency",
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Quiet week ahead, with mountain snow midweek",
+     "source": "KTVB",
+     "summary": "Valleys mostly dry through Wednesday, stronger system Thursday",
+     "pages": 2
+    }
+   ]
+  }
+ ],
+ "briefing": "Chuck Schumer said he will not seek re-election in 2028, and Israel killed Hamas military chief Nafiz Subaih in Gaza. Apple may let Siri connect to apps bundled with AI agents, and Tidal will remove fully AI-made tracks. US stocks start 23/5 trading Sunday evening, while the WHO says violence is derailing the Ebola response in Congo. In Idaho, Boise State will play Texas in the College Football Playoff on Dec. 19."
+}

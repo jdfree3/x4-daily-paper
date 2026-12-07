@@ -1,48 +1,47 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-06",
- "weekday": "Sunday",
- "generated_at": "2026-12-06T13:10:00Z",
- "briefing": "A US F-16 went down in the Strait of Hormuz and its pilot was rescued, while Trump named Mike Waltz as press secretary and pardoned Billie Holiday. YouTube will cut fully AI tracks from music payouts, and Jensen Huang's House transcript shows 138 'I do not recall' answers. Patients are upset over a plan to rename hypermobile Ehlers-Danlos syndrome, and UK pension sites are back after a cyber-attack. In Idaho, Boise State beat San Diego State for the Pac-12 title.",
+ "date": "2026-12-07",
+ "weekday": "Monday",
+ "generated_at": "2026-12-07T13:10:00Z",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "A US F-16 went down near Hormuz and its pilot was rescued. Mike Waltz was named press secretary.",
+   "brief": "Schumer says he will not seek re-election in 2028 and Israel kills a Hamas military chief.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "US F-16 downed near Hormuz, pilot rescued",
-     "source": "BBC",
-     "summary": "A US pilot was picked up by a drone boat after the jet went down off Oman.",
+     "headline": "Schumer will not seek re-election in 2028",
+     "source": "NPR",
+     "summary": "Schumer to retire from Senate in 2028",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Trump pardons Billie Holiday and dozens more",
+     "headline": "Houthis hit Riyadh tower in Iran war escalation",
      "source": "NPR",
-     "summary": "Posthumous pardon for the jazz singer comes in a busy week of clemency grants.",
+     "summary": "Iran-backed Houthis claim a strike on Faisaliah Tower",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Eight killed in militant attack on Pakistan mine",
-     "source": "BBC",
-     "summary": "Three foreigners died at the Reko Diq copper project; hostages were taken.",
-     "pages": 2
+     "headline": "Israeli strike kills Hamas military wing chief",
+     "source": "NPR",
+     "summary": "Nafiz Subaih killed in Gaza City apartment strike",
+     "pages": 1
     },
     {
      "id": "world-4",
-     "headline": "Hezbollah launches political push after protests",
+     "headline": "Gambia's Barrow wins a third term",
      "source": "BBC",
-     "summary": "Leader Naim Qassem says the campaign will run indefinitely but not target the army.",
-     "pages": 2
+     "summary": "Barrow edges Darboe with 39.3% of the vote",
+     "pages": 1
     },
     {
      "id": "world-5",
-     "headline": "Mike Waltz named White House press secretary",
+     "headline": "Dozens reported killed in Nigeria's Plateau State",
      "source": "BBC",
-     "summary": "The UN ambassador will take the job on Jan. 1 after the last pick resigned in days.",
+     "summary": "Local group counts more than 80 bodies after village attacks",
      "pages": 2
     }
    ]
@@ -50,76 +49,83 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "YouTube will cut fully AI tracks from payouts. Huang's House transcript was released.",
+   "brief": "Apple may host AI agents, Tidal purges AI tracks and Steam cancels its February Next Fest.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "YouTube to cut fully AI tracks from music payouts",
-     "source": "TechCrunch",
-     "summary": "Music made entirely by AI will be excluded from subscription revenue to artists.",
+     "headline": "Apple may build an App Store for AI agents",
+     "source": "The Verge",
+     "summary": "Siri could hook into apps bundled with their own AI agents",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "California law will let customers demand a human",
-     "source": "Ars Technica",
-     "summary": "From Jan. 1, 2027, large firms must connect callers to a person within 15 minutes.",
+     "headline": "Tidal to remove tracks it deems fully AI-made",
+     "source": "Wired",
+     "summary": "About 29 million tracks to go starting December 9",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Transcript shows Huang said \"I do not recall\" 138 times",
-     "source": "TechCrunch",
-     "summary": "The House Foreign Affairs Committee released his closed-door testimony.",
+     "headline": "Steam cancels February Next Fest, indie studios hit",
+     "source": "Ars Technica",
+     "summary": "Valve cites demo review volume; small teams scramble",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Pebble Index 01 ring is built for voice notes",
+     "headline": "Pangram CEO says its AI detector is not infallible",
      "source": "TechCrunch",
-     "summary": "The $75 ring has a button and a mic, and no charging port.",
+     "summary": "Max Spero admits weakness on mixed human and AI text",
      "pages": 1
     },
     {
      "id": "tech-5",
-     "headline": "Vague posts fuel panic over AI and encryption",
-     "source": "Wired",
-     "summary": "A week of rumors about AI breaking encryption outran the actual findings.",
-     "pages": 2
+     "headline": "US official says China tested a weapon fired from space",
+     "source": "Ars Technica",
+     "summary": "Adm. Paparo calls the test brazen",
+     "pages": 1
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "Patients object to renaming hEDS. UK pension sites return after a hack.",
+   "brief": "US stocks move to 23/5 trading, Ebola response is hit by violence and Mangione apologizes.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Panel to rename hypermobile Ehlers-Danlos; patients upset",
-     "source": "STAT News",
-     "summary": "Many patients fear the move to hypermobility spectrum disorder minimizes their illness.",
+     "headline": "US stocks begin 23/5 trading Sunday evening",
+     "source": "NPR",
+     "summary": "Trading runs Sunday evening to Friday evening",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Shaq-backed firm won Medicaid work via contract shortcut",
-     "source": "KFF Health News",
-     "summary": "Missouri hired SteadyIQ by using another state's master contract.",
+     "headline": "Ebola response workers killed in Congo attack",
+     "source": "STAT News",
+     "summary": "WHO chief says fighting is derailing the response",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "UK pension and child maintenance sites back online after hack",
+     "headline": "UK minister warns against laws to slow AI",
      "source": "BBC",
-     "summary": "The DWP is restoring services slowly a week after a cyber-attack.",
+     "summary": "Reynolds says UK could lose access to frontier models",
      "pages": 1
     },
     {
      "id": "biz-4",
-     "headline": "UK moves 1.2bn pounds into miners' pension scheme",
+     "headline": "Two in five in Northern Ireland cut heating over oil cost",
      "source": "BBC",
-     "summary": "Weekly pensions rise about 18 pounds from April 2027, backdated to Nov. 2024.",
+     "summary": "Consumer Council survey finds 56% struggle to pay for refills",
+     "pages": 1
+    },
+    {
+     "id": "biz-5",
+     "headline": "Mangione says he is 'not a hero' ahead of sentencing",
+     "source": "STAT News",
+     "summary": "His lawyers seek 25 years; prosecutors want life",
      "pages": 1
     }
    ]
@@ -127,44 +133,31 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Boise State won the Pac-12 title. Boise proposes a 237 acre foothills purchase.",
+   "brief": "Boise State is in the playoff as the No. 12 seed and Treasure Valley cities weigh kratom rules.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Boise State beats San Diego State for Pac-12 title",
+     "headline": "Boise State is in the CFP as No. 12 seed",
      "source": "KTVB",
-     "summary": "The Broncos won 28-17 on a strong rushing game, avenging an earlier loss.",
+     "summary": "Broncos face No. 5 Texas in Austin on Dec. 19",
      "pages": 1
     },
     {
      "id": "idaho-2",
-     "headline": "Boise proposes buying 237 acres for foothills",
+     "headline": "Kratom rules in Treasure Valley cities draw challenge",
      "source": "KTVB",
-     "summary": "The land next to Mesa Reserve would cost just under $1 million.",
-     "pages": 1
+     "summary": "Sen. Nichols and kratom group cite transparency",
+     "pages": 2
     },
     {
      "id": "idaho-3",
-     "headline": "Melba farmer weighs El Nino winter after dry year",
+     "headline": "Quiet week ahead, with mountain snow midweek",
      "source": "KTVB",
-     "summary": "Short irrigation water cost one farm thousands in hay and raises beef price worries.",
-     "pages": 1
-    },
-    {
-     "id": "idaho-4",
-     "headline": "Boise State expert: holiday shipping costs are up",
-     "source": "Boise State Public Radio",
-     "summary": "Container rates have quadrupled but retailers stocked up, so shortages are unlikely.",
-     "pages": 1
-    },
-    {
-     "id": "idaho-5",
-     "headline": "Forest Service names new chief after Schultz exit",
-     "source": "Idaho Capital Sun",
-     "summary": "Jacqueline Buchanan replaces Idaho's Tom Schultz; no reason was given.",
+     "summary": "Valleys mostly dry through Wednesday, stronger system Thursday",
      "pages": 2
     }
    ]
   }
- ]
+ ],
+ "briefing": "Chuck Schumer said he will not seek re-election in 2028, and Israel killed Hamas military chief Nafiz Subaih in Gaza. Apple may let Siri connect to apps bundled with AI agents, and Tidal will remove fully AI-made tracks. US stocks start 23/5 trading Sunday evening, while the WHO says violence is derailing the Ebola response in Congo. In Idaho, Boise State will play Texas in the College Football Playoff on Dec. 19."
 }
