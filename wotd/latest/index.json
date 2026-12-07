@@ -1,17 +1,17 @@
 {
- "date": "2026-12-06",
- "weekday": "Sunday",
- "word": "strigine",
- "pron": "STRY-jyne",
- "pos": "adjective",
- "definition": "Of or like an owl; owlish, as in looks, manner or the family of owls.",
- "etymology": "From New Latin Strix, an owl genus, plus the English suffix -ine.",
- "image": "owl-wings-spread-whimsical",
- "connection": "The picture is a whimsical owl with wings spread, and strigine simply means owl-like.",
- "generated_at": "2026-12-06T12:23:51Z",
+ "date": "2026-12-07",
+ "weekday": "Monday",
+ "word": "pharology",
+ "pron": "fair-OL-uh-jee",
+ "pos": "noun",
+ "definition": "The study of lighthouses and other systems of signal lights, including how they are built and lit.",
+ "etymology": "From Pharos, the Greek name of a famous lighthouse, plus -logy.",
+ "image": "lighthouse-in-storm",
+ "connection": "The picture shows a lighthouse in a storm, and pharology is the study of lighthouses.",
+ "generated_at": "2026-12-07T12:23:44Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 258,
+  "w": 328,
   "h": 73
  }
 }
