@@ -1,131 +1,132 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-07",
- "weekday": "Monday",
- "generated_at": "2026-12-07T13:10:00Z",
+ "date": "2026-12-08",
+ "weekday": "Tuesday",
+ "generated_at": "2026-12-08T13:00:00Z",
+ "briefing": "Israel's Gadi Eisenkot is courting votes to unseat Netanyahu, and NYC prosecutors upgraded charges in a subway killing. Nvidia shares fell again after a delayed filing tied to CEO Jensen Huang's affairs, and Tesla and SpaceX ended merger talks. The UK set May 26 for its under-16 social media ban. In Idaho, Nampa intersection work resumed and a judge limited the state's action against Medicare Advantage insurers.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Schumer says he will not seek re-election in 2028 and Israel kills a Hamas military chief.",
+   "brief": "Charges rise to murder in NYC subway killing; Eisenkot seeks votes to unseat Netanyahu.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Schumer will not seek re-election in 2028",
-     "source": "NPR",
-     "summary": "Schumer to retire from Senate in 2028",
+     "headline": "Teens charged with murder in NYC subway killing",
+     "source": "BBC",
+     "summary": "Brooklyn prosecutors upgraded charges in the death of Liang Jie Cai.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Houthis hit Riyadh tower in Iran war escalation",
+     "headline": "Judge halts release of unredacted USAID files",
      "source": "NPR",
-     "summary": "Iran-backed Houthis claim a strike on Faisaliah Tower",
+     "summary": "A temporary order bars posting more internal USAID documents.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Israeli strike kills Hamas military wing chief",
+     "headline": "NASA shows first images from Roman telescope",
      "source": "NPR",
-     "summary": "Nafiz Subaih killed in Gaza City apartment strike",
-     "pages": 1
+     "summary": "Seven early images show nebulae, galaxies and the Milky Way core.",
+     "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Gambia's Barrow wins a third term",
+     "headline": "White House spends $300m in settlements on DC projects",
      "source": "BBC",
-     "summary": "Barrow edges Darboe with 39.3% of the vote",
-     "pages": 1
+     "summary": "Officials confirm legal settlement money is funding Trump's beautification work.",
+     "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Dozens reported killed in Nigeria's Plateau State",
+     "headline": "Eisenkot seeks wider coalition before Israel vote",
      "source": "BBC",
-     "summary": "Local group counts more than 80 bodies after village attacks",
-     "pages": 2
+     "summary": "The opposition leader needs more support to unseat Netanyahu.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Apple may host AI agents, Tidal purges AI tracks and Steam cancels its February Next Fest.",
+   "brief": "Nvidia's China deal under scrutiny, UK sets a social media ban date, Allstate calls its outage deliberate.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Apple may build an App Store for AI agents",
-     "source": "The Verge",
-     "summary": "Siri could hook into apps bundled with their own AI agents",
+     "headline": "Nvidia's deal with Beijing eyed in export probe",
+     "source": "TechCrunch",
+     "summary": "A nonpublic pact tied to the Mellanox purchase may have helped Chinese AI labs.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Tidal to remove tracks it deems fully AI-made",
-     "source": "Wired",
-     "summary": "About 29 million tracks to go starting December 9",
+     "headline": "UK social media ban for under-16s starts May 26",
+     "source": "BBC",
+     "summary": "Ministers confirmed the date but left platforms to decide if they are covered.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Steam cancels February Next Fest, indie studios hit",
-     "source": "Ars Technica",
-     "summary": "Valve cites demo review volume; small teams scramble",
+     "headline": "Allstate CEO says outage was deliberate",
+     "source": "TechCrunch",
+     "summary": "Tom Wilson told agents the shutdown was planned, without saying why.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Pangram CEO says its AI detector is not infallible",
-     "source": "TechCrunch",
-     "summary": "Max Spero admits weakness on mixed human and AI text",
+     "headline": "California lawmaker proposes limit on AI in lawmaking",
+     "source": "NPR",
+     "summary": "A constitutional amendment would keep humans in charge of writing laws.",
      "pages": 1
     },
     {
      "id": "tech-5",
-     "headline": "US official says China tested a weapon fired from space",
-     "source": "Ars Technica",
-     "summary": "Adm. Paparo calls the test brazen",
-     "pages": 1
+     "headline": "Suno plans label for songs with human input",
+     "source": "TechCrunch",
+     "summary": "The AI music startup wants to separate one-prompt songs from edited ones.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "US stocks move to 23/5 trading, Ebola response is hit by violence and Mangione apologizes.",
+   "brief": "Nvidia shares slide on a delayed filing; Tesla and SpaceX end merger talks.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "US stocks begin 23/5 trading Sunday evening",
-     "source": "NPR",
-     "summary": "Trading runs Sunday evening to Friday evening",
+     "headline": "Nvidia shares drop again as filing is delayed",
+     "source": "BBC",
+     "summary": "Control weaknesses tied to Huang's affairs hold up its quarterly report.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Ebola response workers killed in Congo attack",
-     "source": "STAT News",
-     "summary": "WHO chief says fighting is derailing the response",
+     "headline": "Tesla and SpaceX end merger talks",
+     "source": "NPR",
+     "summary": "Both firms cited disagreement on price and valuation.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "UK minister warns against laws to slow AI",
-     "source": "BBC",
-     "summary": "Reynolds says UK could lose access to frontier models",
-     "pages": 1
+     "headline": "Lilly obesity drug beats Zepbound in trial",
+     "source": "Ars Technica",
+     "summary": "Retatrutide produced larger weight loss than tirzepatide.",
+     "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Two in five in Northern Ireland cut heating over oil cost",
-     "source": "BBC",
-     "summary": "Consumer Council survey finds 56% struggle to pay for refills",
-     "pages": 1
+     "headline": "States weigh making firms pay for Medicaid workers",
+     "source": "KFF Health News",
+     "summary": "California and others eye fees on big employers with workers on Medicaid.",
+     "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Mangione says he is 'not a hero' ahead of sentencing",
+     "headline": "DEA restricts two kratom derivatives nationwide",
      "source": "STAT News",
-     "summary": "His lawyers seek 25 years; prosecutors want life",
+     "summary": "A temporary order sets Schedule I limits on 7-OH and MGPI.",
      "pages": 1
     }
    ]
@@ -133,31 +134,44 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Boise State is in the playoff as the No. 12 seed and Treasure Valley cities weigh kratom rules.",
+   "brief": "Nampa intersection work resumes; a judge blocks Idaho's insurer action.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Boise State is in the CFP as No. 12 seed",
+     "headline": "Nampa intersection work restarts with new contractor",
      "source": "KTVB",
-     "summary": "Broncos face No. 5 Texas in Austin on Dec. 19",
+     "summary": "Highway 45 and Locust Lane is expected to reopen in mid-January.",
      "pages": 1
     },
     {
      "id": "idaho-2",
-     "headline": "Kratom rules in Treasure Valley cities draw challenge",
-     "source": "KTVB",
-     "summary": "Sen. Nichols and kratom group cite transparency",
+     "headline": "Judge limits Idaho action on Medicare Advantage insurers",
+     "source": "Idaho Capital Sun",
+     "summary": "The state said commission cuts to brokers were unfair trade practices.",
      "pages": 2
     },
     {
      "id": "idaho-3",
-     "headline": "Quiet week ahead, with mountain snow midweek",
-     "source": "KTVB",
-     "summary": "Valleys mostly dry through Wednesday, stronger system Thursday",
+     "headline": "Farm bill draft would delay SNAP cost shift",
+     "source": "Idaho Capital Sun",
+     "summary": "A bipartisan draft pushes a state cost increase from 2028 to 2030.",
      "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Idaho families warned of jail bail scam calls",
+     "source": "KTVB",
+     "summary": "Scammers pose as bondsmen or officers and demand fees for release.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Meridian water main break closes Stratford Drive",
+     "source": "KTVB",
+     "summary": "The closure near Central Drive affects schools and businesses for days.",
+     "pages": 1
     }
    ]
   }
- ],
- "briefing": "Chuck Schumer said he will not seek re-election in 2028, and Israel killed Hamas military chief Nafiz Subaih in Gaza. Apple may let Siri connect to apps bundled with AI agents, and Tidal will remove fully AI-made tracks. US stocks start 23/5 trading Sunday evening, while the WHO says violence is derailing the Ebola response in Congo. In Idaho, Boise State will play Texas in the College Football Playoff on Dec. 19."
+ ]
 }
