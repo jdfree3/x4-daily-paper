@@ -1,17 +1,17 @@
 {
- "date": "2026-12-07",
- "weekday": "Monday",
- "word": "pharology",
- "pron": "fair-OL-uh-jee",
+ "date": "2026-12-08",
+ "weekday": "Tuesday",
+ "word": "cachinnation",
+ "pron": "kak-ih-NAY-shun",
  "pos": "noun",
- "definition": "The study of lighthouses and other systems of signal lights, including how they are built and lit.",
- "etymology": "From Pharos, the Greek name of a famous lighthouse, plus -logy.",
- "image": "lighthouse-in-storm",
- "connection": "The picture shows a lighthouse in a storm, and pharology is the study of lighthouses.",
- "generated_at": "2026-12-07T12:23:44Z",
+ "definition": "Loud, immoderate laughter, often harsh or unrestrained.",
+ "etymology": "",
+ "image": "oak-tree-sleeping-hyena",
+ "connection": "The hyena is famous for its laughing call, a natural cachinnation, even if this one is asleep.",
+ "generated_at": "2026-12-08T12:23:47Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 328,
-  "h": 73
+  "w": 326,
+  "h": 57
  }
 }
