@@ -1,17 +1,17 @@
 {
- "date": "2026-12-08",
- "weekday": "Tuesday",
- "word": "cachinnation",
- "pron": "kak-ih-NAY-shun",
- "pos": "noun",
- "definition": "Loud, immoderate laughter, often harsh or unrestrained.",
- "etymology": "",
- "image": "oak-tree-sleeping-hyena",
- "connection": "The hyena is famous for its laughing call, a natural cachinnation, even if this one is asleep.",
- "generated_at": "2026-12-08T12:23:47Z",
+ "date": "2026-12-09",
+ "weekday": "Wednesday",
+ "word": "grallatorial",
+ "pron": "gral-uh-TOR-ee-ul",
+ "pos": "adjective",
+ "definition": "Of or relating to long-legged wading birds such as herons, cranes and storks.",
+ "etymology": "From the Latin grallator, one who walks on stilts.",
+ "image": "crake-bird-wading",
+ "connection": "A crake picking its way through shallows on long legs is a wading bird, and grallatorial literally means stilt-walking.",
+ "generated_at": "2026-12-09T12:23:43Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 326,
-  "h": 57
+  "w": 328,
+  "h": 65
  }
 }
