@@ -1,90 +1,90 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-08",
- "weekday": "Tuesday",
- "generated_at": "2026-12-08T13:00:00Z",
- "briefing": "Israel's Gadi Eisenkot is courting votes to unseat Netanyahu, and NYC prosecutors upgraded charges in a subway killing. Nvidia shares fell again after a delayed filing tied to CEO Jensen Huang's affairs, and Tesla and SpaceX ended merger talks. The UK set May 26 for its under-16 social media ban. In Idaho, Nampa intersection work resumed and a judge limited the state's action against Medicare Advantage insurers.",
+ "date": "2026-12-09",
+ "weekday": "Wednesday",
+ "generated_at": "2026-12-09T13:00:00Z",
+ "briefing": "Steven Cheung will leave his post as White House communications director, and Rep. Alexandria Ocasio-Cortez will run for Senate in 2028. A far-right party won leadership of a German state for the first time since the Nazi era. In tech, Anthropic barred Claude from research on breaking encryption, and the DOJ widened its Nvidia chip diversion case. Tesla and SpaceX ended merger talks, and major exchanges began 23-hour weekday trading. In Idaho, new steelhead limits take effect and Boise weighs buying 237 foothills acres.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Charges rise to murder in NYC subway killing; Eisenkot seeks votes to unseat Netanyahu.",
+   "brief": "Cheung leaves White House; AOC eyes Senate; AfD wins Saxony-Anhalt.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Teens charged with murder in NYC subway killing",
+     "headline": "Trump communications chief Steven Cheung to leave",
      "source": "BBC",
-     "summary": "Brooklyn prosecutors upgraded charges in the death of Liang Jie Cai.",
+     "summary": "Cheung says he will exit in the new year; no successor named yet.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Judge halts release of unredacted USAID files",
-     "source": "NPR",
-     "summary": "A temporary order bars posting more internal USAID documents.",
+     "headline": "Chef killed on New York subway; teen charged with murder",
+     "source": "BBC",
+     "summary": "Liang Jie Cai died after a Nov. 25 attack in Brooklyn; three minors charged.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "NASA shows first images from Roman telescope",
+     "headline": "Ocasio-Cortez to run for Senate in 2028",
      "source": "NPR",
-     "summary": "Seven early images show nebulae, galaxies and the Milky Way core.",
-     "pages": 2
+     "summary": "She seeks the seat Chuck Schumer will leave when his term ends.",
+     "pages": 1
     },
     {
      "id": "world-4",
-     "headline": "White House spends $300m in settlements on DC projects",
-     "source": "BBC",
-     "summary": "Officials confirm legal settlement money is funding Trump's beautification work.",
+     "headline": "EEOC ends rule on reporting workers race and sex",
+     "source": "NPR",
+     "summary": "A 2-1 vote scraps the annual EEO-1 data collection begun in 1966.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Eisenkot seeks wider coalition before Israel vote",
-     "source": "BBC",
-     "summary": "The opposition leader needs more support to unseat Netanyahu.",
-     "pages": 1
+     "headline": "Far-right AfD takes leadership of a German state",
+     "source": "NPR",
+     "summary": "Ulrich Siegmund elected Saxony-Anhalt governor, a first since the Nazi era.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Nvidia's China deal under scrutiny, UK sets a social media ban date, Allstate calls its outage deliberate.",
+   "brief": "Anthropic limits crypto-breaking research; DOJ widens Nvidia chip case.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Nvidia's deal with Beijing eyed in export probe",
-     "source": "TechCrunch",
-     "summary": "A nonpublic pact tied to the Mellanox purchase may have helped Chinese AI labs.",
+     "headline": "Anthropic blocks Claude from research on breaking encryption",
+     "source": "The Verge",
+     "summary": "New safeguards cover Opus 5.5, Fable 5.2 and Mythos 5.2.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "UK social media ban for under-16s starts May 26",
-     "source": "BBC",
-     "summary": "Ministers confirmed the date but left platforms to decide if they are covered.",
+     "headline": "DOJ ties executive to Nvidia chip diversion to China",
+     "source": "The Verge",
+     "summary": "Prosecutors charge Shuwei Shao in the Megaspeed case.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Allstate CEO says outage was deliberate",
-     "source": "TechCrunch",
-     "summary": "Tom Wilson told agents the shutdown was planned, without saying why.",
+     "headline": "Microsoft president warns AI is slipping beyond control",
+     "source": "Ars Technica",
+     "summary": "Brad Smith calls for tighter rules on the most dangerous AI abilities.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "California lawmaker proposes limit on AI in lawmaking",
-     "source": "NPR",
-     "summary": "A constitutional amendment would keep humans in charge of writing laws.",
-     "pages": 1
+     "headline": "Judge says Utah can enforce gambling laws on Kalshi",
+     "source": "Ars Technica",
+     "summary": "Federal judge denies the US request to block Utah enforcement.",
+     "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Suno plans label for songs with human input",
-     "source": "TechCrunch",
-     "summary": "The AI music startup wants to separate one-prompt songs from edited ones.",
+     "headline": "US eases block on land-based wind power approvals",
+     "source": "Ars Technica",
+     "summary": "Approvals resume after months of Pentagon non-participation.",
      "pages": 2
     }
    ]
@@ -92,41 +92,41 @@
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "Nvidia shares slide on a delayed filing; Tesla and SpaceX end merger talks.",
+   "brief": "Tesla and SpaceX end merger talks; exchanges extend trading hours.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Nvidia shares drop again as filing is delayed",
-     "source": "BBC",
-     "summary": "Control weaknesses tied to Huang's affairs hold up its quarterly report.",
+     "headline": "Tesla and SpaceX call off merger talks",
+     "source": "NPR",
+     "summary": "Filings say the companies could not agree on price and terms.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Tesla and SpaceX end merger talks",
+     "headline": "White House cheers population decline; economists disagree",
      "source": "NPR",
-     "summary": "Both firms cited disagreement on price and valuation.",
-     "pages": 2
+     "summary": "A Brookings study sees about 1.7 million fewer people by 2029.",
+     "pages": 1
     },
     {
      "id": "biz-3",
-     "headline": "Lilly obesity drug beats Zepbound in trial",
-     "source": "Ars Technica",
-     "summary": "Retatrutide produced larger weight loss than tirzepatide.",
-     "pages": 2
+     "headline": "Major exchanges launch 23-hour weekday stock trading",
+     "source": "NPR",
+     "summary": "Nasdaq and NYSE now trade 23 hours a day, five days a week.",
+     "pages": 1
     },
     {
      "id": "biz-4",
-     "headline": "States weigh making firms pay for Medicaid workers",
-     "source": "KFF Health News",
-     "summary": "California and others eye fees on big employers with workers on Medicaid.",
-     "pages": 2
+     "headline": "HHS quietly remakes childhood vaccine injury panel",
+     "source": "STAT News",
+     "summary": "New members include several vaccine skeptics; seven of nine seats filled.",
+     "pages": 1
     },
     {
      "id": "biz-5",
-     "headline": "DEA restricts two kratom derivatives nationwide",
+     "headline": "Wyden memo sets Democratic health care goals",
      "source": "STAT News",
-     "summary": "A temporary order sets Schedule I limits on 7-OH and MGPI.",
+     "summary": "Incoming Finance chair warns against compromises with Republicans.",
      "pages": 1
     }
    ]
@@ -134,41 +134,34 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Nampa intersection work resumes; a judge blocks Idaho's insurer action.",
+   "brief": "New steelhead limits; Boise weighs 237 acres of foothills.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Nampa intersection work restarts with new contractor",
-     "source": "KTVB",
-     "summary": "Highway 45 and Locust Lane is expected to reopen in mid-January.",
+     "headline": "Idaho sets 2027 spring steelhead limits amid record lows",
+     "source": "KIVI",
+     "summary": "Clearwater basin is catch-and-release only; elsewhere two fish a day.",
      "pages": 1
     },
     {
      "id": "idaho-2",
-     "headline": "Judge limits Idaho action on Medicare Advantage insurers",
-     "source": "Idaho Capital Sun",
-     "summary": "The state said commission cuts to brokers were unfair trade practices.",
-     "pages": 2
+     "headline": "Boise weighs buying 237 acres of Southeast Foothills",
+     "source": "Boise State Public Radio",
+     "summary": "Harris family offers land near Table Rock for $980,000.",
+     "pages": 1
     },
     {
      "id": "idaho-3",
-     "headline": "Farm bill draft would delay SNAP cost shift",
+     "headline": "Idaho group plans supportive housing for people leaving prison",
      "source": "Idaho Capital Sun",
-     "summary": "A bipartisan draft pushes a state cost increase from 2028 to 2030.",
-     "pages": 2
+     "summary": "Working group seeks to cut recidivism and homelessness.",
+     "pages": 1
     },
     {
      "id": "idaho-4",
-     "headline": "Idaho families warned of jail bail scam calls",
-     "source": "KTVB",
-     "summary": "Scammers pose as bondsmen or officers and demand fees for release.",
-     "pages": 2
-    },
-    {
-     "id": "idaho-5",
-     "headline": "Meridian water main break closes Stratford Drive",
-     "source": "KTVB",
-     "summary": "The closure near Central Drive affects schools and businesses for days.",
+     "headline": "Boise health district offers free rat traps at Thursday meeting",
+     "source": "Idaho Capital Sun",
+     "summary": "Central District Health will teach rat control and hand out supplies.",
      "pages": 1
     }
    ]
