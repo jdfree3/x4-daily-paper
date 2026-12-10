@@ -1,17 +1,17 @@
 {
- "date": "2026-12-09",
- "weekday": "Wednesday",
- "word": "grallatorial",
- "pron": "gral-uh-TOR-ee-ul",
- "pos": "adjective",
- "definition": "Of or relating to long-legged wading birds such as herons, cranes and storks.",
- "etymology": "From the Latin grallator, one who walks on stilts.",
- "image": "crake-bird-wading",
- "connection": "A crake picking its way through shallows on long legs is a wading bird, and grallatorial literally means stilt-walking.",
- "generated_at": "2026-12-09T12:23:43Z",
+ "date": "2026-12-10",
+ "weekday": "Thursday",
+ "word": "volitation",
+ "pron": "vol-ih-TAY-shun",
+ "pos": "noun",
+ "definition": "The act or power of flying; flight.",
+ "etymology": "From Medieval Latin volitatio, from Latin volitare, to flutter.",
+ "image": "dragonfly",
+ "connection": "The dragonfly is a master of volitation, able to hover, dart and even fly backward.",
+ "generated_at": "2026-12-10T12:23:58Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 328,
-  "h": 65
+  "w": 317,
+  "h": 73
  }
 }
