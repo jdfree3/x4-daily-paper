@@ -1,170 +1,177 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-09",
- "weekday": "Wednesday",
- "generated_at": "2026-12-09T13:00:00Z",
- "briefing": "Steven Cheung will leave his post as White House communications director, and Rep. Alexandria Ocasio-Cortez will run for Senate in 2028. A far-right party won leadership of a German state for the first time since the Nazi era. In tech, Anthropic barred Claude from research on breaking encryption, and the DOJ widened its Nvidia chip diversion case. Tesla and SpaceX ended merger talks, and major exchanges began 23-hour weekday trading. In Idaho, new steelhead limits take effect and Boise weighs buying 237 foothills acres.",
+ "date": "2026-12-10",
+ "weekday": "Thursday",
+ "generated_at": "2026-12-10T12:49:50Z",
+ "briefing": "Israeli opposition leader Gadi Eisenkot expanded his coalition ahead of a Thursday confidence vote, and Congress faces a Friday funding deadline. The Fed raised interest rates for the second time this year and projects two more increases in 2027. Nvidia cut CEO Jensen Huang's salary to $1 and warned of possible fines. NASA's Mars Odyssey orbiter ended a 25-year mission. In Idaho, Commerce Director Tom Kealey will retire in January.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Cheung leaves White House; AOC eyes Senate; AfD wins Saxony-Anhalt.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Trump communications chief Steven Cheung to leave",
+     "headline": "Israeli opposition leader signs UTJ deal before confidence vote",
      "source": "BBC",
-     "summary": "Cheung says he will exit in the new year; no successor named yet.",
+     "summary": "Gadi Eisenkot adds seven seats and now controls 54 of 120 in the Knesset.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Chef killed on New York subway; teen charged with murder",
+     "headline": "Rubio calls Zelensky 'ungrateful' over US support remarks",
      "source": "BBC",
-     "summary": "Liang Jie Cai died after a Nov. 25 attack in Brooklyn; three minors charged.",
+     "summary": "The secretary of state responded to Zelensky's claim the US does not want Ukraine to win.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Ocasio-Cortez to run for Senate in 2028",
+     "headline": "House passes stopgap as Senate GOP stalls on mega-bill",
      "source": "NPR",
-     "summary": "She seeks the seat Chuck Schumer will leave when his term ends.",
-     "pages": 1
+     "summary": "Funding runs out Friday; the House voted 344 to 74 to fund the government through March 19.",
+     "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "EEOC ends rule on reporting workers race and sex",
-     "source": "NPR",
-     "summary": "A 2-1 vote scraps the annual EEO-1 data collection begun in 1966.",
+     "headline": "Far-right AfD takes charge of Saxony-Anhalt, Merz criticized",
+     "source": "BBC",
+     "summary": "It is the first far-right state government in Germany since World War Two.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Far-right AfD takes leadership of a German state",
+     "headline": "Hacks on water and industrial systems wider than known",
      "source": "NPR",
-     "summary": "Ulrich Siegmund elected Saxony-Anhalt governor, a first since the Nazi era.",
+     "summary": "Dragos says July attacks hit thousands of devices in more than two dozen countries.",
      "pages": 2
     }
-   ]
+   ],
+   "brief": "Israel's Eisenkot nears a confidence vote; Congress races a Friday funding deadline."
   },
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Anthropic limits crypto-breaking research; DOJ widens Nvidia chip case.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Anthropic blocks Claude from research on breaking encryption",
-     "source": "The Verge",
-     "summary": "New safeguards cover Opus 5.5, Fable 5.2 and Mythos 5.2.",
+     "headline": "Nvidia cuts Huang's salary to $1, warns of possible fines",
+     "source": "BBC",
+     "summary": "Filings show Huang gave up $189m in awards and Nvidia is reviewing chip shipments.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "DOJ ties executive to Nvidia chip diversion to China",
-     "source": "The Verge",
-     "summary": "Prosecutors charge Shuwei Shao in the Megaspeed case.",
+     "headline": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+     "source": "Ars Technica",
+     "summary": "The spacecraft set a longevity record and found ice deposits near the Martian poles.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Microsoft president warns AI is slipping beyond control",
-     "source": "Ars Technica",
-     "summary": "Brad Smith calls for tighter rules on the most dangerous AI abilities.",
+     "headline": "OpenAI adds ChatGPT limits for conversations about violence",
+     "source": "The Verge",
+     "summary": "New steps include in-chat warnings, ending chats and pausing account access.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Judge says Utah can enforce gambling laws on Kalshi",
-     "source": "Ars Technica",
-     "summary": "Federal judge denies the US request to block Utah enforcement.",
-     "pages": 2
+     "headline": "UK warns firms to patch exploited Microsoft .NET flaw",
+     "source": "BBC",
+     "summary": "The NCSC says a critical vulnerability is being actively exploited.",
+     "pages": 1
     },
     {
      "id": "tech-5",
-     "headline": "US eases block on land-based wind power approvals",
-     "source": "Ars Technica",
-     "summary": "Approvals resume after months of Pentagon non-participation.",
+     "headline": "Hargreaves Lansdown says client data stolen in cyber-attack",
+     "source": "BBC",
+     "summary": "National Insurance numbers were taken; the firm says money and investments are safe.",
      "pages": 2
     }
-   ]
+   ],
+   "brief": "Nvidia cuts Huang's pay to $1; NASA's Mars Odyssey ends its 25-year mission."
   },
   {
    "id": "biz",
    "name": "Business and Healthcare",
-   "brief": "Tesla and SpaceX end merger talks; exchanges extend trading hours.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Tesla and SpaceX call off merger talks",
+     "headline": "Fed raises rates again despite Trump pressure to cut",
      "source": "NPR",
-     "summary": "Filings say the companies could not agree on price and terms.",
-     "pages": 2
-    },
-    {
-     "id": "biz-2",
-     "headline": "White House cheers population decline; economists disagree",
-     "source": "NPR",
-     "summary": "A Brookings study sees about 1.7 million fewer people by 2029.",
+     "summary": "The quarter-point hike to 4 to 4.25 percent was unanimous; two more are projected for 2027.",
      "pages": 1
     },
     {
+     "id": "biz-2",
+     "headline": "ACA sign-ups expected to fall again amid new hurdles",
+     "source": "KFF Health News",
+     "summary": "Tougher identity checks and higher premiums are slowing healthcare.gov enrollment.",
+     "pages": 2
+    },
+    {
      "id": "biz-3",
-     "headline": "Major exchanges launch 23-hour weekday stock trading",
-     "source": "NPR",
-     "summary": "Nasdaq and NYSE now trade 23 hours a day, five days a week.",
+     "headline": "Older patients value telehealth, but its future is uncertain",
+     "source": "KFF Health News",
+     "summary": "Coverage gaps and licensing rules limit virtual care across state lines.",
      "pages": 1
     },
     {
      "id": "biz-4",
-     "headline": "HHS quietly remakes childhood vaccine injury panel",
-     "source": "STAT News",
-     "summary": "New members include several vaccine skeptics; seven of nine seats filled.",
+     "headline": "California wine industry hit by lower demand and trade wars",
+     "source": "BBC",
+     "summary": "Fewer Americans drink and Canada still blocks US wine.",
      "pages": 1
     },
     {
      "id": "biz-5",
-     "headline": "Wyden memo sets Democratic health care goals",
+     "headline": "AAP urges early measles shots for some infants",
      "source": "STAT News",
-     "summary": "Incoming Finance chair warns against compromises with Republicans.",
-     "pages": 1
+     "summary": "Babies 6 to 11 months old near outbreaks may get an early MMR dose.",
+     "pages": 2
     }
-   ]
+   ],
+   "brief": "The Fed raised rates a second time this year; AAP urges early measles shots for some infants."
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "New steelhead limits; Boise weighs 237 acres of foothills.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Idaho sets 2027 spring steelhead limits amid record lows",
-     "source": "KIVI",
-     "summary": "Clearwater basin is catch-and-release only; elsewhere two fish a day.",
-     "pages": 1
+     "headline": "Idaho Commerce director Tom Kealey to retire in January",
+     "source": "Idaho Capital Sun",
+     "summary": "Agriculture director Chanel Tewalt will oversee both agencies in the interim.",
+     "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "Boise weighs buying 237 acres of Southeast Foothills",
+     "headline": "Statesman reporters say AI mandate breaches union contract",
      "source": "Boise State Public Radio",
-     "summary": "Harris family offers land near Table Rock for $980,000.",
+     "summary": "The guild says staff were told to use an AI summary tool or face discipline.",
      "pages": 1
     },
     {
      "id": "idaho-3",
-     "headline": "Idaho group plans supportive housing for people leaving prison",
+     "headline": "US home sales fall to lowest level since 2010",
      "source": "Idaho Capital Sun",
-     "summary": "Working group seeks to cut recidivism and homelessness.",
+     "summary": "Realtors say high interest rates cut November existing-home sales almost 15 percent.",
      "pages": 1
     },
     {
      "id": "idaho-4",
-     "headline": "Boise health district offers free rat traps at Thursday meeting",
+     "headline": "Idaho prison records on abuse complaints now withheld",
      "source": "Idaho Capital Sun",
-     "summary": "Central District Health will teach rat control and hand out supplies.",
+     "summary": "New Correction Department rules exempt inmate grievance and incident reports.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Canyon County voters waited hours on Election Day",
+     "source": "Idaho Capital Sun",
+     "summary": "Officials say the county needs more polling sites and equipment before 2028.",
      "pages": 1
     }
-   ]
+   ],
+   "brief": "Commerce director Tom Kealey will retire; Statesman staff dispute an AI mandate."
   }
  ]
 }

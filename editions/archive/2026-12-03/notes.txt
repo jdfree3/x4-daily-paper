@@ -1,3 +1,0 @@
-2026-12-03: Idaho ran 4 of 5 articles. Remaining Idaho feed items were already published, were not Idaho specific, or were obituary or crime items excluded by config.
-Biz is light on markets: the feed had few unused business stories. The FDA radiology AI item is based on the free portion of a STAT+ article.
-The feed snapshot (generated 2026-12-02T09:02Z) was the same one used yesterday, so only stories not yet published were used.

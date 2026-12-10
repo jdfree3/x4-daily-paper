@@ -1,0 +1,177 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-10",
+ "weekday": "Thursday",
+ "generated_at": "2026-12-10T12:49:50Z",
+ "briefing": "Israeli opposition leader Gadi Eisenkot expanded his coalition ahead of a Thursday confidence vote, and Congress faces a Friday funding deadline. The Fed raised interest rates for the second time this year and projects two more increases in 2027. Nvidia cut CEO Jensen Huang's salary to $1 and warned of possible fines. NASA's Mars Odyssey orbiter ended a 25-year mission. In Idaho, Commerce Director Tom Kealey will retire in January.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Israeli opposition leader signs UTJ deal before confidence vote",
+     "source": "BBC",
+     "summary": "Gadi Eisenkot adds seven seats and now controls 54 of 120 in the Knesset.",
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Rubio calls Zelensky 'ungrateful' over US support remarks",
+     "source": "BBC",
+     "summary": "The secretary of state responded to Zelensky's claim the US does not want Ukraine to win.",
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "House passes stopgap as Senate GOP stalls on mega-bill",
+     "source": "NPR",
+     "summary": "Funding runs out Friday; the House voted 344 to 74 to fund the government through March 19.",
+     "pages": 2
+    },
+    {
+     "id": "world-4",
+     "headline": "Far-right AfD takes charge of Saxony-Anhalt, Merz criticized",
+     "source": "BBC",
+     "summary": "It is the first far-right state government in Germany since World War Two.",
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "Hacks on water and industrial systems wider than known",
+     "source": "NPR",
+     "summary": "Dragos says July attacks hit thousands of devices in more than two dozen countries.",
+     "pages": 2
+    }
+   ],
+   "brief": "Israel's Eisenkot nears a confidence vote; Congress races a Friday funding deadline."
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Nvidia cuts Huang's salary to $1, warns of possible fines",
+     "source": "BBC",
+     "summary": "Filings show Huang gave up $189m in awards and Nvidia is reviewing chip shipments.",
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+     "source": "Ars Technica",
+     "summary": "The spacecraft set a longevity record and found ice deposits near the Martian poles.",
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "OpenAI adds ChatGPT limits for conversations about violence",
+     "source": "The Verge",
+     "summary": "New steps include in-chat warnings, ending chats and pausing account access.",
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "UK warns firms to patch exploited Microsoft .NET flaw",
+     "source": "BBC",
+     "summary": "The NCSC says a critical vulnerability is being actively exploited.",
+     "pages": 1
+    },
+    {
+     "id": "tech-5",
+     "headline": "Hargreaves Lansdown says client data stolen in cyber-attack",
+     "source": "BBC",
+     "summary": "National Insurance numbers were taken; the firm says money and investments are safe.",
+     "pages": 2
+    }
+   ],
+   "brief": "Nvidia cuts Huang's pay to $1; NASA's Mars Odyssey ends its 25-year mission."
+  },
+  {
+   "id": "biz",
+   "name": "Business and Healthcare",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Fed raises rates again despite Trump pressure to cut",
+     "source": "NPR",
+     "summary": "The quarter-point hike to 4 to 4.25 percent was unanimous; two more are projected for 2027.",
+     "pages": 1
+    },
+    {
+     "id": "biz-2",
+     "headline": "ACA sign-ups expected to fall again amid new hurdles",
+     "source": "KFF Health News",
+     "summary": "Tougher identity checks and higher premiums are slowing healthcare.gov enrollment.",
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Older patients value telehealth, but its future is uncertain",
+     "source": "KFF Health News",
+     "summary": "Coverage gaps and licensing rules limit virtual care across state lines.",
+     "pages": 1
+    },
+    {
+     "id": "biz-4",
+     "headline": "California wine industry hit by lower demand and trade wars",
+     "source": "BBC",
+     "summary": "Fewer Americans drink and Canada still blocks US wine.",
+     "pages": 1
+    },
+    {
+     "id": "biz-5",
+     "headline": "AAP urges early measles shots for some infants",
+     "source": "STAT News",
+     "summary": "Babies 6 to 11 months old near outbreaks may get an early MMR dose.",
+     "pages": 2
+    }
+   ],
+   "brief": "The Fed raised rates a second time this year; AAP urges early measles shots for some infants."
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Idaho Commerce director Tom Kealey to retire in January",
+     "source": "Idaho Capital Sun",
+     "summary": "Agriculture director Chanel Tewalt will oversee both agencies in the interim.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Statesman reporters say AI mandate breaches union contract",
+     "source": "Boise State Public Radio",
+     "summary": "The guild says staff were told to use an AI summary tool or face discipline.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-3",
+     "headline": "US home sales fall to lowest level since 2010",
+     "source": "Idaho Capital Sun",
+     "summary": "Realtors say high interest rates cut November existing-home sales almost 15 percent.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Idaho prison records on abuse complaints now withheld",
+     "source": "Idaho Capital Sun",
+     "summary": "New Correction Department rules exempt inmate grievance and incident reports.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Canyon County voters waited hours on Election Day",
+     "source": "Idaho Capital Sun",
+     "summary": "Officials say the county needs more polling sites and equipment before 2028.",
+     "pages": 1
+    }
+   ],
+   "brief": "Commerce director Tom Kealey will retire; Statesman staff dispute an AI mandate."
+  }
+ ]
+}
