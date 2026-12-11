@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:53Z",
+ "generated_at": "2026-12-11T00:59Z",
  "feed_status": {
   "NPR": "ok 10",
   "BBC": "ok 36",
@@ -21,21 +21,55 @@
   "KTVB": "ok 20",
   "Idaho Press": "failed HTTPError",
   "Idaho Statesman": "failed TimeoutError",
-  "Marketplace": "failed HTTPError",
+  "Marketplace": "ok 27",
   "CNBC": "ok 13",
   "Reuters Business": "ok 100",
-  "Good News Network": "ok 15",
-  "Positive News": "failed HTTPError",
+  "Good News Network": "ok 0",
+  "Positive News": "ok 4",
   "Reasons to be Cheerful": "ok 2",
   "Optimist Daily": "ok 4",
   "Ars Technica Gaming": "ok 1",
   "Polygon": "ok 10",
   "Eurogamer": "ok 18",
   "PC Gamer": "ok 50",
-  "GamesIndustry.biz": "ok 14",
+  "GamesIndustry.biz": "ok 13",
   "Rock Paper Shotgun": "ok 33"
  },
  "items": [
+  {
+   "section": "tech",
+   "source": "TechCrunch",
+   "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "published": "2026-12-11T00:55Z",
+   "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+   "published": "2026-12-11T00:53Z",
+   "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states AP News",
+   "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+   "published": "2026-12-11T00:53Z",
+   "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states AP News",
+   "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
   {
    "section": "world",
    "source": "BBC US",
@@ -74,6 +108,30 @@
    "published": "2026-12-11T00:34Z",
    "summary": "Florida carries out last scheduled execution of year, putting 80-year-old convicted killer to death AP News",
    "feed_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmxFeDN0U09WQWlLdThySWRDT0xGQTk4VjRKRGlMeWlpTDhyeXNyTExNOFRPbDA3NmZ1YVRfaFpiSzFjNEhTUjlWblhWUWVFUG5wZGNlUHdVX1VnX2VVVnc2R0NYMk1WOC00OEM0RFNQeFM2RkZ1NWlaQ190N0ZoWXlDREQzeEg4X2o4VWU0VXV4VkJiZGFMRVRPQV8?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Reuters",
+   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+   "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+   "published": "2026-12-11T00:32Z",
+   "summary": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Reuters Business",
+   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+   "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/",
+   "published": "2026-12-11T00:32Z",
+   "summary": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
    "url_resolved": true,
    "text_status": "site blocks automated fetch; headline only",
    "has_text": false
@@ -191,6 +249,18 @@
    "has_text": true
   },
   {
+   "section": "world",
+   "source": "Reuters",
+   "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
+   "url": "https://www.reuters.com/world/middle-east/israels-new-leader-offers-trump-openings-gaza-iran-diplomacy-2026-12-10/",
+   "published": "2026-12-11T00:11Z",
+   "summary": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
    "section": "idaho",
    "source": "KTVB",
    "title": "Hearing delayed, suspect taken into custody in deadly Boise e-bike crash case",
@@ -293,28 +363,28 @@
    "has_text": true
   },
   {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
-   "published": "2026-12-10T23:42Z",
-   "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Finding work in a remote Alaskan village",
+   "url": "https://www.marketplace.org/story/2026/12/10/a-new-app-helps-alaskans-in-remote-villages-find-work",
+   "published": "2026-12-10T23:48Z",
+   "summary": "Finding work in a remote Alaskan village Marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTB4VGl2TGtPd2dnS3ZNYl9UejNONHVKSElTN0RwTVBQZm5UREJWc1hvSjZDX015cXpFclJpaWdZTnRNTTI3TzI1NThGaGZ5eW82c1NLbHR0SDlhMWtuS1NWZmFFZFB5bzg5OV95VTRiYUx2Q2F2eW93Y3RzX3VGZnRkTkFpbEtxa3RyTmdIQVNoZTNoQUtMdW5kZFI5NHM?oc=5",
    "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "biz",
-   "source": "AP Business",
-   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
-   "published": "2026-12-10T23:42Z",
-   "summary": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+   "source": "Marketplace",
+   "title": "This small business is still waiting on its full tariff refund",
+   "url": "https://www.marketplace.org/story/2026/12/10/this-colorado-small-business-wants-its-tariff-refund",
+   "published": "2026-12-10T23:46Z",
+   "summary": "This small business is still waiting on its full tariff refund Marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjUzMkhZaEpOT2RCYVpZM1NmaEhiRXBBcHVhdmE2MHdWdmMxYV9ETkxMZnJyTGN3c2FId0Q2VjZDbFNhbmpiOWlyby10R202ZjBtSU4wSGxxb19maGs2djYweFJIVW01X3otTjBvREFhRDg3YmJSaDE1Qjg0ZVZiT2ZHMXA5clRSRXQ5X1JWNVZFZXpVMmxPaGJrc3dCQQ?oc=5",
    "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -356,24 +426,18 @@
    "section": "world",
    "source": "Reuters",
    "title": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-   "url": "https://www.reuters.com/world/china/megaspeed-disavowed-indicted-chinese-exec-records-show-business-dealings-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5",
    "published": "2026-12-10T23:29Z",
    "summary": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
    "section": "world",
    "source": "Reuters",
    "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill",
-   "url": "https://www.reuters.com/legal/government/divided-us-congress-lurches-toward-weekend-government-shutdown-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
    "published": "2026-12-10T23:29Z",
    "summary": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -487,6 +551,18 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "What'll it take to un-stick inflation?",
+   "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation",
+   "published": "2026-12-10T23:22Z",
+   "summary": "What'll it take to un-stick inflation? marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTdNM085VkphZVNyVUFOdFNxX2xzNUJoZFd3eGFvSFdZVDNTOElwMHpCdjkyWDlMSHd6UjQyeWV5U3lkRVI1SUpxdEl6WjdrUG9YX1dHR2hvQk9heHJ6RExIZnFBMjFwbUF2TXZqRjN2QVp5a09lZi1jVHhaZVJQdEVfeGFfVXNLeXc?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
    "section": "tech",
    "source": "Wired",
    "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee",
@@ -578,6 +654,18 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Reuters Business",
+   "title": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards",
+   "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
+   "published": "2026-12-10T22:57Z",
+   "summary": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
    "section": "tech",
    "source": "TechCrunch",
    "title": "StrictlyVC\u2019s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
@@ -644,6 +732,15 @@
    "feed_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpiQngzbE5VZzBRY2t4TXpLcmFYZnBGc2JGLVVNLWt1cGlhaE1fYVN0T1ptYksta19rQ3EwQWw4T21mV3J1X2t3R3E2VUM4MUZiekNlSUJ3X1JmMTk0QzdyS1RkSS1fMFQ0M2pRQ1ZqM2dXa3NLSWo0ZWIyVzFGLVRBR3JTSjRfU3NfOFF2UEkzZWMzVmtUcjF4Y1laNGQ5Rmc?oc=5",
    "url_resolved": true,
    "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Nigerian accused of causing US teen\u2019s death through sextortion scam pleads guilty",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHlBd1h5NmxjS0owUEdiRUlSUEpaeTMzRmFmdjR2Z2ExbEY2ZnRfbXV3cG9jbWhESDhJYWhHaDZndnEyQnpWeDI4RFFqRll1c19aY2p6aWtLaWsxeFhNeGpfek5Eei15a3J2RTVUTmFnT1RaallsOFBjMk5ZellpbWoxSE05Q3I1Y2E5Wk92dkxpTUY0emNkc0VMbFZ3UHNlSkI4a3I3S2pCTGVm?oc=5",
+   "published": "2026-12-10T22:32Z",
+   "summary": "Nigerian accused of causing US teen\u2019s death through sextortion scam pleads guilty AP News",
    "has_text": false
   },
   {
@@ -731,12 +828,9 @@
    "section": "biz",
    "source": "AP Business",
    "title": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort",
-   "url": "https://apnews.com/article/college-sports-overhaul-trump-f4119dc9de58bda3e380b92ec1dd31a4",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXFMQnM4QUkxMUN1ZGJtRUFrX093cHliQy1NODVaOHVnT2FlYUVCeGotdnpuRG1abkNsUExxM1c2OGs1by1GZVdaNjVOMmpuZFhZNkNzM04zUms2UldiZUQ3N1lVMDU2RVplTThuZmZFZVZFXy1ua1RoV0dxTWxjMDFkaUF1cWNmX1ljT1c1S0R5M2M?oc=5",
    "published": "2026-12-10T22:18Z",
    "summary": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXFMQnM4QUkxMUN1ZGJtRUFrX093cHliQy1NODVaOHVnT2FlYUVCeGotdnpuRG1abkNsUExxM1c2OGs1by1GZVdaNjVOMmpuZFhZNkNzM04zUms2UldiZUQ3N1lVMDU2RVplTThuZmZFZVZFXy1ua1RoV0dxTWxjMDFkaUF1cWNmX1ljT1c1S0R5M2M?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -772,12 +866,9 @@
    "section": "biz",
    "source": "AP Business",
    "title": "Gadi Eisenkot wins vote to become Israel\u2019s prime minister, unseating Benjamin Netanyahu",
-   "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
    "published": "2026-12-10T22:13Z",
    "summary": "Gadi Eisenkot wins vote to become Israel\u2019s prime minister, unseating Benjamin Netanyahu AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -844,8 +935,7 @@
    "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
    "published": "2026-12-10T21:58Z",
    "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "tech",
@@ -861,21 +951,9 @@
    "section": "biz",
    "source": "AP Business",
    "title": "The top photos of the week by AP photojournalists",
-   "url": "https://apnews.com/photo-gallery/top-photos-week-ap-photojournalists-3eb1e781d1424b5eb0da89d037e9bca2",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEI5NFFVRXNKczdEbmRONHNFTVV3Y1pIam9lTUpfWEV5dVdMTm5jOE4tUVNyUVMxclhaXzJFUkJ3dGFjc1lKelJ4ZUtUcEFHVi1ONG1OYThUckk2OUVDN1lVX2dXZ1NtVi1Xd0drZE9Pd2F0ZTJFcElFS0xMaWpVYXJ4Zlg5MnV4V09wejBGNE5Na21sU0FvNW04anRxN01nVGZN?oc=5",
    "published": "2026-12-10T21:47Z",
    "summary": "The top photos of the week by AP photojournalists AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUEI5NFFVRXNKczdEbmRONHNFTVV3Y1pIam9lTUpfWEV5dVdMTm5jOE4tUVNyUVMxclhaXzJFUkJ3dGFjc1lKelJ4ZUtUcEFHVi1ONG1OYThUckk2OUVDN1lVX2dXZ1NtVi1Xd0drZE9Pd2F0ZTJFcElFS0xMaWpVYXJ4Zlg5MnV4V09wejBGNE5Na21sU0FvNW04anRxN01nVGZN?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Reuters",
-   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-   "published": "2026-12-10T21:46Z",
-   "summary": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen Reuters",
    "has_text": false
   },
   {
@@ -887,6 +965,18 @@
    "summary": "Fans looking to attend Boise State's College Football Playoff game on Dec. 19 will now have direct flight options.",
    "text_status": "fetch failed HTTPError",
    "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Core inflation is sticky. Will the latest rate hike help?",
+   "url": "https://www.marketplace.org/story/2026/12/10/will-the-feds-rate-hike-help-relieve-core-inflation",
+   "published": "2026-12-10T21:46Z",
+   "summary": "Core inflation is sticky. Will the latest rate hike help? Marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkVRSnp3ZzVKMVZnOFctSDBWbHdQeG9NWXNDVGhtVGdMM25zeVRrenVfeUNUU1JGdTl4U1NFN01DN0MyeTdnSllnVVkxaHBCOEkwWkhselZmM1RZNFlaZ1VkQjVybUhFY1gzeE1CSU9XejRZUmotd1IzVFYyYmdiZWpVaXZkMXF1Qzd2cndSQWFlLXNQWEthcG1QQzE?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -909,6 +999,18 @@
    "url_resolved": true,
    "text_status": "site blocks automated fetch; headline only",
    "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "From pandemic boom to cautious spending, outdoor businesses look for new ways to adapt",
+   "url": "https://www.marketplace.org/story/2026/12/10/outdoor-businesses-adapt-to-postpandemic-slowdown",
+   "published": "2026-12-10T21:31Z",
+   "summary": "From pandemic boom to cautious spending, outdoor businesses look for new ways to adapt Marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWJjUmJyVFNxYWgzUGtXR2ladzNyV21UdXRNZ0RqQUZ5aXJFVFdWM1BpSDVvWGlmSmJUc0drOG9NbDBRb1FxbDlRcWdXdUNBZlQwSGZyaUF4Zk9oWV9GN1VJbkhIMlpRZFBtalpGMFdwbGFKTkYyM2xGNzJiRVo1TGNNUFp2czBUUDZBNVBuLW81YWFaVEZDcDlR?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "tech",
@@ -952,12 +1054,9 @@
    "section": "biz",
    "source": "AP Business",
    "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-   "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
    "published": "2026-12-10T21:25Z",
    "summary": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -993,24 +1092,18 @@
    "section": "biz",
    "source": "AP Business",
    "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
-   "url": "https://apnews.com/article/iran-war-drone-strike-port-shuaiba-frank-fe66308cce7718d85c6b8539b615dace",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjNGMkpQYzlEckpnd3ZTT01zTUpsbEF0X29DZl9JVUE0YUxyMW8xNGkxVGNjcXVPNmxNLUExQWxCcEpLeFhUZXRRaWhUcHFuLTM2MDcyMWNMczNRb3NKUGhkTUFPcGRLNENSaWVhYnVyMVJfLXJrZ3BkZXY1Mm5WSXBkV2VSZ0oyY1RGeXg4MEEwRHFiU1NoMDBCQUx2SUhIc3c?oc=5",
    "published": "2026-12-10T21:17Z",
    "summary": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjNGMkpQYzlEckpnd3ZTT01zTUpsbEF0X29DZl9JVUE0YUxyMW8xNGkxVGNjcXVPNmxNLUExQWxCcEpLeFhUZXRRaWhUcHFuLTM2MDcyMWNMczNRb3NKUGhkTUFPcGRLNENSaWVhYnVyMVJfLXJrZ3BkZXY1Mm5WSXBkV2VSZ0oyY1RGeXg4MEEwRHFiU1NoMDBCQUx2SUhIc3c?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
    "section": "biz",
    "source": "AP Business",
    "title": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death",
-   "url": "https://apnews.com/article/liang-jiecai-brooklyn-subway-beating-0957818169cbb579ef4f7de23dc515ed",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOal9IWEkyR3FhY3ZWcUswRkMxNWEycGlHTFFyWTVPOW1QeEVRcG8yLXRZMTBoOFVTa0ZKUEFvVE1IVkFEU0N0dnlrcFM0MGtOMzByRUplVTNkUUQ5d1JHS3dUZDRzS3ZJamszdWFBUnRaZ21WSHpSY3lvQVFsX3IwVGYtVXVVbS1oamZadFZvMzlIQlVHTEhXdEx4bjA?oc=5",
    "published": "2026-12-10T21:17Z",
    "summary": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOal9IWEkyR3FhY3ZWcUswRkMxNWEycGlHTFFyWTVPOW1QeEVRcG8yLXRZMTBoOFVTa0ZKUEFvVE1IVkFEU0N0dnlrcFM0MGtOMzByRUplVTNkUUQ5d1JHS3dUZDRzS3ZJamszdWFBUnRaZ21WSHpSY3lvQVFsX3IwVGYtVXVVbS1oamZadFZvMzlIQlVHTEhXdEx4bjA?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1026,12 +1119,9 @@
    "section": "biz",
    "source": "AP Business",
    "title": "Players reject MLB\u2019s proposal to shorten season in first meeting since lockout",
-   "url": "https://apnews.com/article/mlb-lockout-shorter-season-9e052b325a3f019a11c10d6582a7121e",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUFqOER3dGdUQ2ZuOXh6OWliVHM4M0Rtc3l3NzdLbnp6QzJuU1BKZFpSRDhtZi1RVmxaMkh3SzFKNFliOHhGYjduNnQ5cE1VaVkyR2RHMklDSmVxR2dwR3F2SzZWMzZIV2VRdnRvZTVqMUNhckx3NVl5dmppVW9KTm84RnVhU09iWldGN0RyMA?oc=5",
    "published": "2026-12-10T21:14Z",
    "summary": "Players reject MLB\u2019s proposal to shorten season in first meeting since lockout AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUFqOER3dGdUQ2ZuOXh6OWliVHM4M0Rtc3l3NzdLbnp6QzJuU1BKZFpSRDhtZi1RVmxaMkh3SzFKNFliOHhGYjduNnQ5cE1VaVkyR2RHMklDSmVxR2dwR3F2SzZWMzZIV2VRdnRvZTVqMUNhckx3NVl5dmppVW9KTm84RnVhU09iWldGN0RyMA?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1047,13 +1137,22 @@
    "section": "biz",
    "source": "AP Business",
    "title": "Man detained by ICE for two years severely burns hands while doing electrical work",
-   "url": "https://apnews.com/article/mississippi-ice-detention-facility-work-program-immigration-geo-group-corecivic-86676cf2839c56772af01f50de6aa32e",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWdMUFBTSEpSQXM3akk3MGUybWRKTF9GTkxmekVkYmFVcDAwUEdaN1h6ZEF4ZTl2NnZWV2RnVk1DdHNEbHhrdy1RY00yWmhPMjFjVjNxMXJSd1lfUHRyekVOYmFIVjdWTDRfMGZCVGlibGNpV2FTUXVYWTlraG91RUlFZUFtOERXZmFRcnFoQUFLSG9Tb3A1TjFVaERSdW51NjFnZjZoeHVMR3lRSlpyNng2SHdlNmt1c0piLWhobHZPVF90VTBRbGFtSHl5UUdWMlVadnBB?oc=5",
    "published": "2026-12-10T21:12Z",
    "summary": "Man detained by ICE for two years severely burns hands while doing electrical work AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWdMUFBTSEpSQXM3akk3MGUybWRKTF9GTkxmekVkYmFVcDAwUEdaN1h6ZEF4ZTl2NnZWV2RnVk1DdHNEbHhrdy1RY00yWmhPMjFjVjNxMXJSd1lfUHRyekVOYmFIVjdWTDRfMGZCVGlibGNpV2FTUXVYWTlraG91RUlFZUFtOERXZmFRcnFoQUFLSG9Tb3A1TjFVaERSdW51NjFnZjZoeHVMR3lRSlpyNng2SHdlNmt1c0piLWhobHZPVF90VTBRbGFtSHl5UUdWMlVadnBB?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "This holiday season's spending hangover could get even more expensive",
+   "url": "https://www.marketplace.org/story/2026/12/10/higher-interest-rates-could-bloat-holiday-shopping-costs",
+   "published": "2026-12-10T21:12Z",
+   "summary": "This holiday season's spending hangover could get even more expensive Marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkdWd1JUY0FHeFpocnNLLVJPRjFmQ1lXU0xKRF9yQXFNLUljak1kRWprUVpPcDRuVTJvMDdfUGVyMWZZQUtpa25PVm9aYW5WaDVuNVNjU2FWSW05NnNvTjdGVXJLQ2ZuWEhfa3Zob1kzcE1WOU5Mbm14RnRNSlVwTWx3Sl9mNGFodlllbklvS19SMzc0T2NOTWdlcEpUaDFJd3g0?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "tech",
@@ -1086,12 +1185,9 @@
    "section": "biz",
    "source": "AP Business",
    "title": "Eisenkot wins vote to become Israel\u2019s new prime minister, and other Mideast news",
-   "url": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-parliament-1c3b9f1c064a12c1201854726bd83789",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5",
    "published": "2026-12-10T21:06Z",
    "summary": "Eisenkot wins vote to become Israel\u2019s new prime minister, and other Mideast news AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1232,12 +1328,9 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "NATO's Rutte and senior diplomats visit French nuclear base",
-   "url": "https://www.reuters.com/business/aerospace-defense/natos-rutte-senior-diplomats-visit-french-nuclear-base-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmdwYkFod09aLUVMV2VFRkNmQWQtSWZMbFdELXU3UEc0SjdQdVY2VVFZVHMtdjkxcDI5WTgzaEtoZkp4VWhNTE9TdnlaeDB4UFJ0OFU5d1Z5VVBfSU1iZC1SVzhWWnJhdEkxVlFJYVVxZGxydGdSR1B2LVdqbGxuLS1YcktuM2lzSG91a194dndibGlBTXJraFFIZ3lVUWdGV3dTY2FDaFpOVEUydExtc24yT3pCY2st?oc=5",
    "published": "2026-12-10T20:39Z",
    "summary": "NATO's Rutte and senior diplomats visit French nuclear base Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmdwYkFod09aLUVMV2VFRkNmQWQtSWZMbFdELXU3UEc0SjdQdVY2VVFZVHMtdjkxcDI5WTgzaEtoZkp4VWhNTE9TdnlaeDB4UFJ0OFU5d1Z5VVBfSU1iZC1SVzhWWnJhdEkxVlFJYVVxZGxydGdSR1B2LVdqbGxuLS1YcktuM2lzSG91a194dndibGlBTXJraFFIZ3lVUWdGV3dTY2FDaFpOVEUydExtc24yT3pCY2st?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1263,23 +1356,10 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "US inflation remains high, but lower gasoline prices offer some relief",
-   "url": "https://www.reuters.com/business/lower-gasoline-prices-likely-provided-some-relief-us-inflation-november-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
    "published": "2026-12-10T20:30Z",
    "summary": "US inflation remains high, but lower gasoline prices offer some relief Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
-  },
-  {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Rangers Rescue Elephant Calf from Elephant Calf-Sized Crevice, Reuniting it with Mom",
-   "url": "https://www.goodnewsnetwork.org/rangers-rescue-elephant-calf-from-elephant-calf-sized-crevice-reuniting-it-with-mom/",
-   "published": "2026-12-10T20:30Z",
-   "summary": "Rangers in Thailand managed to rescue an elephant calf stuck in a fissure that was just its size, after being separated from its mother. Unable to move in any direction, it could only cry out for help to the herd, which lingered nearby. Wildlife authorities at the Phu Wua Wildlife Sanctuary in northeast Thailand had [\u2026] The post Rangers Rescue Elephant Calf from Elephant Calf-Sized Crevice, Reuniting it with Mom appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
   },
   {
    "section": "world",
@@ -1313,12 +1393,9 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Oil settles higher as tanker attacks outweigh oversupply concerns",
-   "url": "https://www.reuters.com/business/energy/oil-drifts-down-supply-outlook-stronger-dollar-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5",
    "published": "2026-12-10T20:20Z",
    "summary": "Oil settles higher as tanker attacks outweigh oversupply concerns Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1373,12 +1450,9 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-   "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
    "published": "2026-12-10T20:10Z",
    "summary": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1429,24 +1503,6 @@
    "has_text": true
   },
   {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmJ3b3FVUF9OMDdub0ZSY0Q4M1NVV0QyNk9WWFlHcUl2c2FwaFJkVUp2ajBZY1VjRUdxX2hDai1acEF1dzlFVlNDczdKNGljRENZV3daSHgwc0dBX0pkeXA1THBjSnVSN2hNZ1EyTWFQZE55b3JNNmN6NzhwRzBqOG5DaFYwVDg4MXJ1NXVnTUc4VFpWYUdSZHdCcWExenNTZWF0dUE5RnVwV1I2NXc?oc=5",
-   "published": "2026-12-10T19:52Z",
-   "summary": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmJ3b3FVUF9OMDdub0ZSY0Q4M1NVV0QyNk9WWFlHcUl2c2FwaFJkVUp2ajBZY1VjRUdxX2hDai1acEF1dzlFVlNDczdKNGljRENZV3daSHgwc0dBX0pkeXA1THBjSnVSN2hNZ1EyTWFQZE55b3JNNmN6NzhwRzBqOG5DaFYwVDg4MXJ1NXVnTUc4VFpWYUdSZHdCcWExenNTZWF0dUE5RnVwV1I2NXc?oc=5",
-   "published": "2026-12-10T19:52Z",
-   "summary": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution AP News",
-   "has_text": false
-  },
-  {
    "section": "tech",
    "source": "Ars Technica",
    "title": "Amazon will release mobile AI gadgets in 2027. Customers \u201cwant it,\u201d Panay says.",
@@ -1455,6 +1511,15 @@
    "summary": "Panos Panay hints at smart glasses and various form factors.",
    "text_status": "ok",
    "has_text": true
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWU9LVE9IbENwQ3E1b21vLTNXOHZTcDFBejN3LUVoenU2YkNFNmxTZmdTdkg4TUJETDRETUNyWU41OFpjdGI1UGxVQ01iVmdpRkxDN25hcGhYUGhPRWtBb0FnSXlpeldpTWU2ZGw1VnE2SWhOVjJrUXV0UDF0MXppRW5NMXlqQUFzejBDazNhZHZvbXhQaEtVSWhOQTJIQQ?oc=5",
+   "published": "2026-12-10T19:43Z",
+   "summary": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks AP News",
+   "has_text": false
   },
   {
    "section": "idaho",
@@ -1663,8 +1728,8 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Reuters",
+   "section": "biz",
+   "source": "Reuters Business",
    "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
    "published": "2026-12-10T18:48Z",
@@ -1775,12 +1840,9 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "US forecaster says strong-to-very-strong El Nino likely through Jan-March",
-   "url": "https://www.reuters.com/business/environment/us-forecaster-says-strong-to-very-strong-el-nino-likely-through-jan-march-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVd2U3NtY0h0QW9IbjJtV0NiZUNLSFpMRFNrMkEzQVRualhzbGpFNTljMjBsMDBUZXV1VFFXcFFhVlJaNk1hTVB6VjZWY042Y25ud3BvRURWandNOUt2SHlaNnBzZnNzTkYxXzdHZW5EaFdueWtXUENIazZ4TEtaM1FGYUU5MW50c1hQclo5TEVrMEFrNnptb2U3b29DckxYQ1BQaE51Z3RPVUpVQTVFUVRWMkFvYXlEWk9mb1pmb3FvV3JTY19oR213?oc=5",
    "published": "2026-12-10T18:11Z",
    "summary": "US forecaster says strong-to-very-strong El Nino likely through Jan-March Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVd2U3NtY0h0QW9IbjJtV0NiZUNLSFpMRFNrMkEzQVRualhzbGpFNTljMjBsMDBUZXV1VFFXcFFhVlJaNk1hTVB6VjZWY042Y25ud3BvRURWandNOUt2SHlaNnBzZnNzTkYxXzdHZW5EaFdueWtXUENIazZ4TEtaM1FGYUU5MW50c1hQclo5TEVrMEFrNnptb2U3b29DckxYQ1BQaE51Z3RPVUpVQTVFUVRWMkFvYXlEWk9mb1pmb3FvV3JTY19oR213?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -2035,15 +2097,6 @@
   },
   {
    "section": "world",
-   "source": "Associated Press",
-   "title": "The New Jersey Devils are the NHL's hottest team and it's not just because of Connor Hellebuyck",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNmMtRlJzTUxqWFNVLUEzR0FMa3FUaEo2eFRjRjYyZ05feFpUeW9saEp3Nl9hSEZKMWpNRkpuMjI3azV5WVJnaGthV3lFYlBWNUR4a2dFSHVHaVBiR0d2OW0xb2xOLWhybm9iOTN1aERTbThyVUotR2tTMnZYeEFIQVNUT0lvdExrTjF3TklnUGRaVWFORnVJQUMyZUg?oc=5",
-   "published": "2026-12-10T17:28Z",
-   "summary": "The New Jersey Devils are the NHL's hottest team and it's not just because of Connor Hellebuyck AP News",
-   "has_text": false
-  },
-  {
-   "section": "world",
    "source": "NPR",
    "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
    "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
@@ -2074,12 +2127,9 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "New York set to pass Amazon delivery worker bill",
-   "url": "https://www.reuters.com/business/retail-consumer/new-york-set-pass-amazon-delivery-worker-bill-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlZDNFI1NDdKcTZ6cWRrYnhFLVpBVEx0WUZqNkZ4aFRnRE9lOHNhQ1FTc3Z6dnlCbXFHOXhpLTJOS1FJUVBkbzNCeXdkZThwc1pBUmdoandZTS1EVVVlNDhhQURueHdiQ18wX3VaRzZGZUhIbXBic0hGSUx6Y2MyWDlGQ3A2MlJaRlREOUxDTVpBMGlBdEJXWEVQQUswSVJIamtxUDdrZml4Zw?oc=5",
    "published": "2026-12-10T17:24Z",
    "summary": "New York set to pass Amazon delivery worker bill Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlZDNFI1NDdKcTZ6cWRrYnhFLVpBVEx0WUZqNkZ4aFRnRE9lOHNhQ1FTc3Z6dnlCbXFHOXhpLTJOS1FJUVBkbzNCeXdkZThwc1pBUmdoandZTS1EVVVlNDhhQURueHdiQ18wX3VaRzZGZUhIbXBic0hGSUx6Y2MyWDlGQ3A2MlJaRlREOUxDTVpBMGlBdEJXWEVQQUswSVJIamtxUDdrZml4Zw?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -2113,12 +2163,9 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "France's EDF approves \u20ac100 billion plan to build six nuclear reactors",
-   "url": "https://www.reuters.com/business/energy/frances-edf-approves-100-billion-plan-build-six-nuclear-reactors-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzM5YnhJOTJ1SGplekxhazhna1NsX3pIZ3pJZDdPeGRZYVFmRHhCd3Ntb21QbmNzcHJqaVhCMFluVFMyLVE2b3VVcEZEVHFuams4aTI3UGE1bDFrVXBHbkNIVnprTlhtR2tFYXVyWVdVTXRpajdGRkZXdFRON2VQN2ZfSG01WE9tQ3FCdld1bF9wYXFiY2ZCU3ZyVXJuLXNfNkFTZndqM2h2VXdmU21ici1Gelk4Wnc?oc=5",
    "published": "2026-12-10T17:06Z",
    "summary": "France's EDF approves \u20ac100 billion plan to build six nuclear reactors Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzM5YnhJOTJ1SGplekxhazhna1NsX3pIZ3pJZDdPeGRZYVFmRHhCd3Ntb21QbmNzcHJqaVhCMFluVFMyLVE2b3VVcEZEVHFuams4aTI3UGE1bDFrVXBHbkNIVnprTlhtR2tFYXVyWVdVTXRpajdGRkZXdFRON2VQN2ZfSG01WE9tQ3FCdld1bF9wYXFiY2ZCU3ZyVXJuLXNfNkFTZndqM2h2VXdmU21ici1Gelk4Wnc?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -2232,6 +2279,15 @@
   },
   {
    "section": "world",
+   "source": "Associated Press",
+   "title": "The New Jersey Devils are the NHL's hottest team and it's not just because of Connor Hellebuyck",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNmMtRlJzTUxqWFNVLUEzR0FMa3FUaEo2eFRjRjYyZ05feFpUeW9saEp3Nl9hSEZKMWpNRkpuMjI3azV5WVJnaGthV3lFYlBWNUR4a2dFSHVHaVBiR0d2OW0xb2xOLWhybm9iOTN1aERTbThyVUotR2tTMnZYeEFIQVNUT0lvdExrTjF3TklnUGRaVWFORnVJQUMyZUg?oc=5",
+   "published": "2026-12-10T16:42Z",
+   "summary": "The New Jersey Devils are the NHL's hottest team and it's not just because of Connor Hellebuyck AP News",
+   "has_text": false
+  },
+  {
+   "section": "world",
    "source": "Reuters",
    "title": "Birkenstock's clog glut, growth slowdown force US strategy revamp as shares tumble",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZXSU9wZEhKT3ZCbzdyR2QzSVktYnZrel9iSjYyQkVtRWNPVHpTYWhxSWhDd2dvVGJLbG5jVXFUT1BIbEZWWjBfazd3MVVjaXdVZXcyTWFjTWx3RHA2M1ZCaEZoV1hzaGQxYUdGcWRKUkVteWhyU1lGdEJfamNKX04tUlpYNlJXNTAydloxbXlENmZzUFdGMC1RQVBSSDNQcmF6aVFMZmh5TkUxS3A4eg?oc=5",
@@ -2243,24 +2299,18 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Birkenstock's clog glut, growth slowdown force US strategy revamp as shares tumble",
-   "url": "https://www.reuters.com/business/retail-consumer/birkenstock-forecasts-sales-profit-below-estimates-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZXSU9wZEhKT3ZCbzdyR2QzSVktYnZrel9iSjYyQkVtRWNPVHpTYWhxSWhDd2dvVGJLbG5jVXFUT1BIbEZWWjBfazd3MVVjaXdVZXcyTWFjTWx3RHA2M1ZCaEZoV1hzaGQxYUdGcWRKUkVteWhyU1lGdEJfamNKX04tUlpYNlJXNTAydloxbXlENmZzUFdGMC1RQVBSSDNQcmF6aVFMZmh5TkUxS3A4eg?oc=5",
    "published": "2026-12-10T16:41Z",
    "summary": "Birkenstock's clog glut, growth slowdown force US strategy revamp as shares tumble Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZXSU9wZEhKT3ZCbzdyR2QzSVktYnZrel9iSjYyQkVtRWNPVHpTYWhxSWhDd2dvVGJLbG5jVXFUT1BIbEZWWjBfazd3MVVjaXdVZXcyTWFjTWx3RHA2M1ZCaEZoV1hzaGQxYUdGcWRKUkVteWhyU1lGdEJfamNKX04tUlpYNlJXNTAydloxbXlENmZzUFdGMC1RQVBSSDNQcmF6aVFMZmh5TkUxS3A4eg?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
    "section": "biz",
    "source": "Reuters Business",
    "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-   "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
    "published": "2026-12-10T16:40Z",
    "summary": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -2343,12 +2393,18 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Nvidia filing calms investor fears over restatement, but worries linger",
-   "url": "https://www.reuters.com/business/nvidia-filing-calms-investor-fears-over-restatement-worries-linger-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdlc2NTdfVDlLcUQ2SERrLXVVbnh4WlV2Z0hERHhyazJnbFRqNUxKVTlSaTR3R19WNC11c2t0bXhFQzZveFZ2dndUZlRGeGs2LXRpeF9aZng4aUhnbUxiajhhQnFmODBOQ01wajRiWTNJb2V1ejhpT1RLMXl6cVludkhBZlladXQzR1VrNzNxZC1hRVhCbll1d2ljdFFLSjF3ZE9LemoyRHR5OHgzRHF1eg?oc=5",
    "published": "2026-12-10T16:24Z",
    "summary": "Nvidia filing calms investor fears over restatement, but worries linger Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdlc2NTdfVDlLcUQ2SERrLXVVbnh4WlV2Z0hERHhyazJnbFRqNUxKVTlSaTR3R19WNC11c2t0bXhFQzZveFZ2dndUZlRGeGs2LXRpeF9aZng4aUhnbUxiajhhQnFmODBOQ01wajRiWTNJb2V1ejhpT1RLMXl6cVludkhBZlladXQzR1VrNzNxZC1hRVhCbll1d2ljdFFLSjF3ZE9LemoyRHR5OHgzRHF1eg?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Inflation fell but remains too high",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1ZYbzhZeEFJenZ5UkZsM2xyc3ZqWnhQR25PMU9DQ01oMGxEZXVmNXJkbzEzQUpEZ1BhSy1rc1lVbktvcE5qN1d2YkNlWTllc2tRYlpPMGFibGF5bFJuQTJXaFlqQloyLV9uMWt3ajAxVlpLRC1QZ0xMbmJUV0s2eGVVWnhLQ3E4a0NZ?oc=5",
+   "published": "2026-12-10T16:20Z",
+   "summary": "Inflation fell but remains too high marketplace.org",
    "has_text": false
   },
   {
@@ -2373,12 +2429,9 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy",
-   "url": "https://www.reuters.com/legal/litigation/harley-davidsons-electric-motorcycle-business-livewire-files-bankruptcy-2026-12-10/",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHljZlZlQkNwZ2R3RmFtckphaUlHT1JjOU94U2k0U3BsemVKTVFQX29sR1ZBbVZ5UldRc2NJOVp6bTI5ZEV6M2pqTU9wM0haaWVjZDVxYlpjTzcwNFRQalpEcVlRMGdqYzJZODJEaEpROElTQ0laQ2xiVURZRnNMdHhiZGVZYkNvenZ6a1RsX0k0ajVDWlFiRnFkdGI3blZFSmd5N2Y3ZDB0Q0laTGFwQ3JRRlNGTXpiZmZqeW9KRjRNdw?oc=5",
    "published": "2026-12-10T16:16Z",
    "summary": "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHljZlZlQkNwZ2R3RmFtckphaUlHT1JjOU94U2k0U3BsemVKTVFQX29sR1ZBbVZ5UldRc2NJOVp6bTI5ZEV6M2pqTU9wM0haaWVjZDVxYlpjTzcwNFRQalpEcVlRMGdqYzJZODJEaEpROElTQ0laQ2xiVURZRnNMdHhiZGVZYkNvenZ6a1RsX0k0ajVDWlFiRnFkdGI3blZFSmd5N2Y3ZDB0Q0laTGFwQ3JRRlNGTXpiZmZqeW9KRjRNdw?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -2473,16 +2526,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Country\u2019s Few Remaining Old-Growth Oak Forests Protected from Logging After Rapid Fundraiser",
-   "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
-   "published": "2026-12-10T16:00Z",
-   "summary": "Activists have successfully protected one of the precious few remaining areas of old-growth woodland in Lithuania after an incredibly successful fundraising campaign. The acquisition will ensure the long-term flourishing of mature oaks aged 130-140 years, as well as an array of fantastic wildlife, such as the Ural owl, capercaillie, and grey-headed woodpecker, which call them [\u2026] The post Country\u2019s Few Remaining Old-Growth Oak Forests Protected from Logging After Rapid Fundraiser appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
-  },
-  {
    "section": "world",
    "source": "Reuters",
    "title": "Chinese executive charged in US Nvidia chip case says company operating normally",
@@ -2558,24 +2601,6 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkh3QmhRN2pZYTE4RjlYZ21PaF9hWHpfVWJCNXI4MDZLRnZvLW1qZUZKektFNGtNczVaZUNaSGVMcDRUSHdlR1IwSnpLNGRFSmFqQTdHYkdfMDdhVUJBaWE3WnJ2T2wyTkFzczg1UmJsekJpR3QtNTdwbE90b3cyQkczRGxobGVMYy1leDQ2VElVbVd4RkM0ckxqRlJMSnp0RHR1dXR3cl9Sdw?oc=5",
-   "published": "2026-12-10T15:30Z",
-   "summary": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkh3QmhRN2pZYTE4RjlYZ21PaF9hWHpfVWJCNXI4MDZLRnZvLW1qZUZKektFNGtNczVaZUNaSGVMcDRUSHdlR1IwSnpLNGRFSmFqQTdHYkdfMDdhVUJBaWE3WnJ2T2wyTkFzczg1UmJsekJpR3QtNTdwbE90b3cyQkczRGxobGVMYy1leDQ2VElVbVd4RkM0ckxqRlJMSnp0RHR1dXR3cl9Sdw?oc=5",
-   "published": "2026-12-10T15:30Z",
-   "summary": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump AP News",
-   "has_text": false
-  },
-  {
    "section": "biz",
    "source": "Reuters Business",
    "title": "Germany's AfD moves to end regional public broadcasting agreement",
@@ -2628,6 +2653,15 @@
    "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
    "published": "2026-12-10T15:18Z",
    "summary": "Brilliantly offbeat action-RPG Control Resonant is now the proud owner of a sizeable Steam demo , which developers Remedy Entertainment launched today alongside the game's also-not-insubstantial 1.5 update. Given Resonant launched right in the middle of that unreasonably busy late September/early October period, and that I've spent much time since then telling friends and colleagues they should play it, I'm delighted to update that nagging imperative from should to can . Read more",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Reuters",
+   "title": "Britain publishes draft AI safety standards before G20 talks",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTdaYjg0TWxDaklySDNNOE1HZXV1amNfd0t3NXJyMzdTUGk2WDFuRGd3RHNuZkl0dEkxTDlpZHVfWkNuMUlXME1HeC1TVkhDNVdLY1I2Z0dTODVsX010V21ZUnQwZVlWVEozYlgweUJSSURIZmRTYm9TT0pQaUxTWk5NYmVDeENoWEVMV3lDV2ZPQWVZS3NwWDRzVnRqTGxKMjIwUQ?oc=5",
+   "published": "2026-12-10T15:16Z",
+   "summary": "Britain publishes draft AI safety standards before G20 talks Reuters",
    "has_text": false
   },
   {
@@ -2785,8 +2819,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
    "published": "2026-12-10T14:37Z",
    "summary": "US inflation eased slightly in November due to lower petrol prices.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -2889,22 +2922,21 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Michael Jordan Gives $20 Million to Change the Game for Former NBA Players",
-   "url": "https://www.goodnewsnetwork.org/michael-jordan-20-million-nba-players-legacy-fund/",
-   "published": "2026-12-10T14:07Z",
-   "summary": "Michael Jordan has donated $20 million to the NBA Players Legacy Fund to help former players transition to new careers and get support if they face medical or financial difficulties. The fund has existed for more than 40 years and is jointly supported by the NBA and the players\u2019 association. It has already helped roughly [\u2026] The post Michael Jordan Gives $20 Million to Change the Game for Former NBA Players appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
-  },
-  {
    "section": "world",
    "source": "Associated Press",
    "title": "EU delays budget talks until January after Spain says it can\u2019t approve a deal",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVJiLWUxblhJXy1wNHJ4SG9RYkZ4ZjllLW45QS1CQnRjeG1FZHNiRy1YRE0tT0U2b0dWLXVEck1XNkRpMFo4b3hXTkk5djFoX2w4b29FWDNQUDFfb2JnSTZXSWhBMllBbFh4RlhKMExlQkF3dm5WYnA3dHlRTzlfazFoZ09JQXEtQV9NLS1hMmJMc3FaVkhNLQ?oc=5",
    "published": "2026-12-10T14:06Z",
    "summary": "EU delays budget talks until January after Spain says it can\u2019t approve a deal AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Solar power is providing a large part of new electricity this year",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT0N6RVhSVS10UVJlYm93c3BweGJaUkFqeVR2X0p0a0tCbHhwcmt5alhRQWZyNlNIUkV4UWxXME9pTkVnSGJWZTFEeEctNHYxdFJ1WjJGRUJIM3NBRi1wV21KVXE4cmEwd1RCYWxyeS1qRzl1dGUzUkNpNjB2YUdoaXRzX1A5dm9UOXJlR3hESnRlUHRDRTNQRUFhRGE4d2VIRXBzOHpRRXF6SjdGUVVkSA?oc=5",
+   "published": "2026-12-10T14:03Z",
+   "summary": "Solar power is providing a large part of new electricity this year Marketplace.org",
    "has_text": false
   },
   {
@@ -3010,6 +3042,15 @@
    "has_text": true
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Energy demand surges, and solar power booms",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVNPOUhoYVdfMHk4b0tJWmQxLVZoUFZtY3BDWENTSWNOWHBkYWg0LU5UVWg4cUt3OFh0Vzh5cGNkajgzVXdDZmMxazVnRWpIeGJmV1U5MjJjRUU2MGNkT3dmNDFSTnFnVC1Tdlc0aFVqRmRHanJZSnQxYmd6bkk5ZlVZME9jSkRaQTA0T3lRVUV6Sm8?oc=5",
+   "published": "2026-12-10T13:32Z",
+   "summary": "Energy demand surges, and solar power booms marketplace.org",
+   "has_text": false
+  },
+  {
    "section": "gaming",
    "source": "Rock Paper Shotgun",
    "title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
@@ -3074,16 +3115,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Life-Size Statue of Mysterious Woman Unearthed in Ruins of Roman Empire\u2019s Sculpture Capital",
-   "url": "https://www.goodnewsnetwork.org/life-size-statue-of-mysterious-woman-unearthed-in-ruins-of-roman-empires-sculpture-capital/",
-   "published": "2026-12-10T13:12Z",
-   "summary": "A remarkably well-preserved marble statue of a noble woman has emerged from the ruins of an ancient Turkish city once called the \u201cSculptural Capital\u201d of the Roman world. Carved from fine-grained white marble, the sculpture depicts a woman wearing a flowing tunic and cloak, historians believe it may depict a wealthy benefactress of the artform [\u2026] The post Life-Size Statue of Mysterious Woman Unearthed in Ruins of Roman Empire\u2019s Sculpture Capital appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
-  },
-  {
    "section": "biz",
    "source": "BBC Business",
    "title": "Politicians approve budget 'to steady ship'",
@@ -3120,15 +3151,6 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Reuters",
-   "title": "New giant reserve unveiled to protect jaguar habitat in Brazil",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmtaLVQ3TzJJMU40ZWpzaW5iYWpsOEF5WDc2NDRZU1drQzdiTWpYVFJVaGpsOEhweHBleFlaRTUydUgtYnhuN05Bc09GX1RpUTlULUU1dlYwbjhRQ1dtS19PWWhhRlBmQ3dlblhGaEJIM3pIWXhYTjRHWTEtb2kzbzRucDdPSDNDX1hjYWNYbGNrdFFvN0xiWjRIU3c2WkU?oc=5",
-   "published": "2026-12-10T13:00Z",
-   "summary": "New giant reserve unveiled to protect jaguar habitat in Brazil Reuters",
-   "has_text": false
-  },
-  {
    "section": "tech",
    "source": "TechCrunch",
    "title": "Government immigration systems around the world exposed millions of people\u2019s passports and travel data",
@@ -3144,15 +3166,6 @@
    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
    "published": "2026-12-10T13:00Z",
    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-   "has_text": false
-  },
-  {
-   "section": "tech",
-   "source": "TechCrunch",
-   "title": "Uber launches EV charging features to get more drivers to go electric",
-   "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-   "published": "2026-12-10T13:00Z",
-   "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
    "has_text": false
   },
   {
@@ -3493,6 +3506,24 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "When synthetic empathy keeps you chatting with AI",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaU5FSjNYOWFzSURCU0MzQ0lCWWx6SHYwZEphZm52NDNyZkdTZnYxamR5TWdRWWlJaVVGNGc2X0h3ZDZQdk1GdG56bUNBU1dtdUZwOW5WNVh4T2xhNmkwV3lkcThkaWxOdF9FTUM0ZTdGS1NvNm5KR0owbkRkOUI3UldOek1CSnE4SjBJdHRNYXFMTmdoQld5a2hXZ20?oc=5",
+   "published": "2026-12-10T11:02Z",
+   "summary": "When synthetic empathy keeps you chatting with AI Marketplace.org",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Is homeownership right for me?",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzkwMWpFUnlQM01MMzhRRG1zM2wzYUZHT2VmZWRHVUVVWlRsbExxTl9aTDNVek9sMUF4blo2QllpX053clNlZm44SzZpcTZLSzZ0RXNveUxuTW5JdXF5cWZEUk5iUWFMaTNhRmxJTmxyeWZUZFloak85QVRuNzlIMVh3?oc=5",
+   "published": "2026-12-10T11:02Z",
+   "summary": "Is homeownership right for me? Marketplace.org",
+   "has_text": false
+  },
+  {
    "section": "idaho",
    "source": "Idaho Capital Sun",
    "title": "Commentary: On Human Rights Day, Idahoans can help make universal rights a local reality",
@@ -3803,15 +3834,6 @@
   {
    "section": "tech",
    "source": "Wired",
-   "title": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
-   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-   "published": "2026-12-10T08:00Z",
-   "summary": "Black Forest Labs made its name building AI models that generate images. It\u2019s betting it can use that technology to power robots\u2014and return Europe to its former industrial glory.",
-   "has_text": false
-  },
-  {
-   "section": "tech",
-   "source": "Wired",
    "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
    "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
    "published": "2026-12-10T08:00Z",
@@ -3819,14 +3841,13 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Good News in History, December 10",
-   "url": "https://www.goodnewsnetwork.org/events061210/",
+   "section": "tech",
+   "source": "Wired",
+   "title": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
+   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
    "published": "2026-12-10T08:00Z",
-   "summary": "64 years ago today, Lawrence of Arabia, the great film on the life of T. E. Lawrence, debuted at the Odeon Leicester Square. Widely regarded as one of the best films ever made, Peter O\u2019Toole and Alec Guinness star in the struggles of rebellious Arabians during the First World War, in particular with the battles of [\u2026] The post Good News in History, December 10 appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
+   "summary": "Black Forest Labs made its name building AI models that generate images. It\u2019s betting it can use that technology to power robots\u2014and return Europe to its former industrial glory.",
+   "has_text": false
   },
   {
    "section": "world",
@@ -3889,6 +3910,35 @@
    "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o",
    "published": "2026-12-10T07:08Z",
    "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmJ3b3FVUF9OMDdub0ZSY0Q4M1NVV0QyNk9WWFlHcUl2c2FwaFJkVUp2ajBZY1VjRUdxX2hDai1acEF1dzlFVlNDczdKNGljRENZV3daSHgwc0dBX0pkeXA1THBjSnVSN2hNZ1EyTWFQZE55b3JNNmN6NzhwRzBqOG5DaFYwVDg4MXJ1NXVnTUc4VFpWYUdSZHdCcWExenNTZWF0dUE5RnVwV1I2NXc?oc=5",
+   "published": "2026-12-10T07:06Z",
+   "summary": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmJ3b3FVUF9OMDdub0ZSY0Q4M1NVV0QyNk9WWFlHcUl2c2FwaFJkVUp2ajBZY1VjRUdxX2hDai1acEF1dzlFVlNDczdKNGljRENZV3daSHgwc0dBX0pkeXA1THBjSnVSN2hNZ1EyTWFQZE55b3JNNmN6NzhwRzBqOG5DaFYwVDg4MXJ1NXVnTUc4VFpWYUdSZHdCcWExenNTZWF0dUE5RnVwV1I2NXc?oc=5",
+   "published": "2026-12-10T07:06Z",
+   "summary": "Judge says Mangione\u2019s federal guilty plea doesn\u2019t block New York murder prosecution AP News",
+   "has_text": false
+  },
+  {
+   "section": "inspiring",
+   "source": "Positive News",
+   "title": "\u2018The opportunities are enormous\u2019: why York\u2019s social economy could be on the cusp of a boom",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0tjYk95QllBTHdNaEpZanhhNUVKOVVyS1dJYzdJVDFtRkIxWEFYbDRxeWRSMGtDQWxEd1M2djRFYldVSlFuS0UwYmlSVWNaN0JESENqNGY5ZWRuMEt0UWlPaFVwdHJNbGFleFdKYlV4SlFveTBSaUdCOVlqZmFxc2V1YzRselFXdXlpVG9EcGp1YklZeUxJbUY1OWlobXFaLTVaVGozM25JSkJrcEZIS2xKSTdkLXJCTzkwWEFn?oc=5",
+   "published": "2026-12-10T07:06Z",
+   "summary": "\u2018The opportunities are enormous\u2019: why York\u2019s social economy could be on the cusp of a boom Positive News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -4002,6 +4052,42 @@
   {
    "section": "tech",
    "source": "Wired",
+   "title": "Chirp Discount Codes: 67% Off",
+   "url": "https://www.wired.com/story/chirp-discount-code/",
+   "published": "2026-12-10T06:00Z",
+   "summary": "Use these verified Chirp coupon codes and shopping tips to score up to 67% off wheels, up to 50% off refurbished products, and more.",
+   "has_text": false
+  },
+  {
+   "section": "tech",
+   "source": "Wired",
+   "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
+   "url": "https://www.wired.com/story/barkbox-promo-code/",
+   "published": "2026-12-10T06:00Z",
+   "summary": "Save on Barkbox subscriptions, including monthly themed collections of plush toys, tough chews, and healthy snacks designed to keep your pup\u2019s tail wagging.",
+   "has_text": false
+  },
+  {
+   "section": "tech",
+   "source": "Wired",
+   "title": "Breville Promo Code: $700 Off | December 2026",
+   "url": "https://www.wired.com/story/breville-promo-code/",
+   "published": "2026-12-10T06:00Z",
+   "summary": "Discover the top Breville coupons and discount codes for coffee machines, kitchen appliances, and fresh coffee beans, with deals up to $700 off.",
+   "has_text": false
+  },
+  {
+   "section": "tech",
+   "source": "Wired",
+   "title": "Visible Promo Codes and Coupons for December 2026",
+   "url": "https://www.wired.com/story/visible-promo-code/",
+   "published": "2026-12-10T06:00Z",
+   "summary": "Find great deals and promo codes for Visible at WIRED and save big, whether you're a long-time customer or a newbie.",
+   "has_text": false
+  },
+  {
+   "section": "tech",
+   "source": "Wired",
    "title": "Factor Promo Code: 50% Off Off Meal Prep",
    "url": "https://www.wired.com/story/factor-promo-code/",
    "published": "2026-12-10T06:00Z",
@@ -4036,39 +4122,21 @@
    "has_text": false
   },
   {
-   "section": "tech",
-   "source": "Wired",
-   "title": "Chirp Discount Codes: 67% Off",
-   "url": "https://www.wired.com/story/chirp-discount-code/",
-   "published": "2026-12-10T06:00Z",
-   "summary": "Use these verified Chirp coupon codes and shopping tips to score up to 67% off wheels, up to 50% off refurbished products, and more.",
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkh3QmhRN2pZYTE4RjlYZ21PaF9hWHpfVWJCNXI4MDZLRnZvLW1qZUZKektFNGtNczVaZUNaSGVMcDRUSHdlR1IwSnpLNGRFSmFqQTdHYkdfMDdhVUJBaWE3WnJ2T2wyTkFzczg1UmJsekJpR3QtNTdwbE90b3cyQkczRGxobGVMYy1leDQ2VElVbVd4RkM0ckxqRlJMSnp0RHR1dXR3cl9Sdw?oc=5",
+   "published": "2026-12-10T05:52Z",
+   "summary": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump AP News",
    "has_text": false
   },
   {
-   "section": "tech",
-   "source": "Wired",
-   "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
-   "url": "https://www.wired.com/story/barkbox-promo-code/",
-   "published": "2026-12-10T06:00Z",
-   "summary": "Save on Barkbox subscriptions, including monthly themed collections of plush toys, tough chews, and healthy snacks designed to keep your pup\u2019s tail wagging.",
-   "has_text": false
-  },
-  {
-   "section": "tech",
-   "source": "Wired",
-   "title": "Breville Promo Code: $700 Off | December 2026",
-   "url": "https://www.wired.com/story/breville-promo-code/",
-   "published": "2026-12-10T06:00Z",
-   "summary": "Discover the top Breville coupons and discount codes for coffee machines, kitchen appliances, and fresh coffee beans, with deals up to $700 off.",
-   "has_text": false
-  },
-  {
-   "section": "tech",
-   "source": "Wired",
-   "title": "Visible Promo Codes and Coupons for December 2026",
-   "url": "https://www.wired.com/story/visible-promo-code/",
-   "published": "2026-12-10T06:00Z",
-   "summary": "Find great deals and promo codes for Visible at WIRED and save big, whether you're a long-time customer or a newbie.",
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkh3QmhRN2pZYTE4RjlYZ21PaF9hWHpfVWJCNXI4MDZLRnZvLW1qZUZKektFNGtNczVaZUNaSGVMcDRUSHdlR1IwSnpLNGRFSmFqQTdHYkdfMDdhVUJBaWE3WnJ2T2wyTkFzczg1UmJsekJpR3QtNTdwbE90b3cyQkczRGxobGVMYy1leDQ2VElVbVd4RkM0ckxqRlJMSnp0RHR1dXR3cl9Sdw?oc=5",
+   "published": "2026-12-10T05:52Z",
+   "summary": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump AP News",
    "has_text": false
   },
   {
@@ -4426,6 +4494,24 @@
    "has_text": false
   },
   {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
+   "published": "2026-12-10T00:27Z",
+   "summary": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
+   "published": "2026-12-10T00:27Z",
+   "summary": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance AP News",
+   "has_text": false
+  },
+  {
    "section": "biz",
    "source": "AP Business",
    "title": "Ex-NBA player Malik Beasley pleads guilty to allegations he altered his play to help gamblers",
@@ -4574,6 +4660,24 @@
   },
   {
    "section": "biz",
+   "source": "Marketplace",
+   "title": "After a Fed rate hike, what happens to borrowers?",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNEpkdHdqZmJfRlJ2NUhJSlQtU2laT05BSDdtQlFBVERqby1VY1QxdGNOZ2hLTTZ2dU9mNGhua2d3UUtBbUtfT2lLVkFzZVVMaER1VzAtZldXRXlkbFRlVkhaQTlqSWIzQ3Jwell6anFGQ3paRUQ4dEZxUXdTWG1LdUZJMC04TE5oSTNuN0xtNml3blBCVElmSklR?oc=5",
+   "published": "2026-12-09T23:34Z",
+   "summary": "After a Fed rate hike, what happens to borrowers? marketplace.org",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "If wholesale electricity prices fall, your utilities bill isn't likely to follow suit",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFsaXdIaHh2a0ZXLUMtRHNPcXZmejA0SjJYQ0pjS2JFX3FvVnNEc2NxTVk4T3JQZ252Xy1pYktidW1EaXY0WXZFVGtxeEJkRmJDRGhYNDJfWmRJVHZYcW8yNnRHTTB6ZE9ZRG93WEZ6ZUU2ZnRuY0xSVU5YZTEydVJkNmhpWkNGclk3NU5CdDlLcE91WHY5YlFod0Q?oc=5",
+   "published": "2026-12-09T23:30Z",
+   "summary": "If wholesale electricity prices fall, your utilities bill isn't likely to follow suit Marketplace.org",
+   "has_text": false
+  },
+  {
+   "section": "biz",
    "source": "CNBC",
    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
@@ -4600,6 +4704,15 @@
    "summary": "Ten years ago, the Moapa Band of Paiutes became the first reservation in the U.S. to host a utility-scale solar farm. It can power up to 111,000 homes. The project shows both potential and challenges.",
    "text_status": "ok",
    "has_text": true
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "After a slow summer, Utah baker hopes for a rush of holiday orders",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRE9jNWxlZHpHV2FqV1FFeVNPUldoZTViRnJzS0JjdkdCbTIzVjA5RE04bnJoM2FzUWJYeFVkakc3R1cwRC1CU3R5SHg4TW5HOEN4NW1IN3VMNG1lMm4yX0FfN1JSVGNZWkdvd3QtdHNvbUIyck1JLTRia1V5STJoajZiQldHNDlnTklzMmNsSGx5RGNLX3VuYWxyX2ZfRHM?oc=5",
+   "published": "2026-12-09T23:15Z",
+   "summary": "After a slow summer, Utah baker hopes for a rush of holiday orders Marketplace.org",
+   "has_text": false
   },
   {
    "section": "world",
@@ -4653,6 +4766,15 @@
    "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
    "published": "2026-12-09T23:04Z",
    "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Manufacturing construction spending has dipped, but don't count it out",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUdJRDFyMzBNa3BxRjFjdnRTc3JKVWl2LWJKMFQzbVR1ckluQ2JNMVVNR3hId0FHV0owY1E1c3ZrNXVPODdvVk52RmxEeFg3a2pLUU4tOFNIY0MwYncxaVBMU0lodlUxSVpHSnV1Q1BnaTJZSXNZd0M2WmlXby1KX3dTSTdXOUxydmpsZElYX0VPVWtVcUE?oc=5",
+   "published": "2026-12-09T23:00Z",
+   "summary": "Manufacturing construction spending has dipped, but don't count it out Marketplace.org",
    "has_text": false
   },
   {
@@ -4777,6 +4899,15 @@
   },
   {
    "section": "biz",
+   "source": "Marketplace",
+   "title": "The quest to make a century-old SoCal home safer against wildfires",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOczB2T3ZqcE5YVFljbVV6TVJsak1tUE1HVGVjZnkwNS04Z2xDZWM0V3lVN2JIX3pITDRrU1lPbUI2YkhZNjI2b2d6UWxQZ1VFd3h3Vk9NRUVCT2g1YVJaakxncy1EaU00VktQV2JLVFdsc1JFcE00ZmQ5aDZ4NHdGT3NGLTVwZlp6a2FpZnZ5NlQ4V3RGQ1NKS2JQeHNhUQ?oc=5",
+   "published": "2026-12-09T22:30Z",
+   "summary": "The quest to make a century-old SoCal home safer against wildfires www.marketplace.org",
+   "has_text": false
+  },
+  {
+   "section": "biz",
    "source": "Reuters Business",
    "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
@@ -4809,6 +4940,15 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVJSNS1iR3JQMVBSa2M0M3Bqd0l3U2wzU3dWVzRIQ3hnMFRJdks3WHA0MFIwMVRzUkZCVTIwcjR6ekxBWVMwakNVZGUybXNRU3FQRGE5SDNRbVNYVG5ULWJiYjh0dVcxR0d5dWZZc29saW5lb2pjWGVHWlZpdllBY24wWG4yWnlkM0xCd3FNVERiV3V5MXhYMG1QcHY?oc=5",
    "published": "2026-12-09T22:12Z",
    "summary": "Princess Diana\u2019s iconic black \u2018revenge dress\u2019 sells at auction for $7.2 million AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Moms and money worries",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WVUxoTjJnYWczdGVuT3FVUEpubmpwRFNnY0dpbGdQZE5STFI4MUlwTEZTc0pmc2FIbjczbWkybEJaM3o0NHB1OVpKWWR3UXJWbVJoMFNwcVJ6RnRkQ29EMkJnZEZyVFJmWGh1dm9HOWN6MEhqSGFMNA?oc=5",
+   "published": "2026-12-09T22:02Z",
+   "summary": "Moms and money worries marketplace.org",
    "has_text": false
   },
   {
@@ -4885,11 +5025,29 @@
   },
   {
    "section": "biz",
+   "source": "Marketplace",
+   "title": "Two working parents, little or no childcare: How two households make it work",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONlRyRFhJR25fT2p6LW5odzNWdjhQU3YyMmgwUVU4NzhlVXN2MkdRamFVWm5pQVpjd2c5V0dZc0RyVHJGVGYzMERGY2lXYzFHQ0pOQlJCM2M3MGpra2xORVZ6Uk1rNFFvVk8wZjI3Q1Z0MFBvUkNvVXNNOEE0elpOa3g5Z21KRjByQURhb3JSTnpTak9WcFRF?oc=5",
+   "published": "2026-12-09T21:45Z",
+   "summary": "Two working parents, little or no childcare: How two households make it work Marketplace.org",
+   "has_text": false
+  },
+  {
+   "section": "biz",
    "source": "Reuters Business",
    "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5",
    "published": "2026-12-09T21:42Z",
    "summary": "US dollar jumps against yen after Fed delivers hawkish rate hike Reuters",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Reuters Business",
+   "title": "Boeing says layoffs will not affect 737 MAX production",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
+   "published": "2026-12-09T21:42Z",
+   "summary": "Boeing says layoffs will not affect 737 MAX production Reuters",
    "has_text": false
   },
   {
@@ -5093,6 +5251,15 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "The Fed is raising interest rates again. How does that impact demand for bank loans?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONGVLLVBSZkpJT0FZNHY4aFhPWkpHMi1USVBDd0ZLV1JkMThic0xnSGlRRXBROC1TNkZSMFg3ZzZDOV9jWW9xTVg1OU5aM3M1ZTk0U044bFBjTTRVc3YyZXE2LU5keURfcDhkRW9pR0pQaHliOHFrWXlUUG5xWlJ6WnNBZjlGZDUwMEFfbS1Nc3h6cjQ2M1NnTjFRdmF1Zw?oc=5",
+   "published": "2026-12-09T21:00Z",
+   "summary": "The Fed is raising interest rates again. How does that impact demand for bank loans? Marketplace.org",
+   "has_text": false
+  },
+  {
    "section": "gaming",
    "source": "Rock Paper Shotgun",
    "title": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future",
@@ -5138,24 +5305,6 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
-   "published": "2026-12-09T20:26Z",
-   "summary": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
-   "published": "2026-12-09T20:26Z",
-   "summary": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance AP News",
-   "has_text": false
-  },
-  {
    "section": "tech",
    "source": "Ars Technica",
    "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
@@ -5192,15 +5341,6 @@
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "Venezuela warns Guyana against resuming exploration in offshore oil block",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmR5U2V6ZXB1YnQ2bC1KVnFwSDdIZE93aWQ0NmRucUN2MDU0UmVCR3hFaDJOR25IdF92M0dObVdzcERBR2hTclhUX3JUalFTamJ2MlU0cEx4NUxNRVpiUUpfb2NNV0V3ZnA1REtIaDlNclpWQU9meDVmWE13VTJtUjhGdUpTRHRQUGk4VHRWd3JGZnpFbXBqX3A3OUVCNWJIU2FDRWVXcGlWQ1NLVWRrd0V2NFQxNkEzWmN1MDBRVQ?oc=5",
-   "published": "2026-12-09T20:23Z",
-   "summary": "Venezuela warns Guyana against resuming exploration in offshore oil block Reuters",
-   "has_text": false
-  },
-  {
    "section": "gaming",
    "source": "Eurogamer",
    "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
@@ -5216,8 +5356,7 @@
    "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
    "published": "2026-12-09T20:15Z",
    "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "world",
@@ -5245,6 +5384,17 @@
    "published": "2026-12-09T20:09Z",
    "summary": "The trooper's K-9 partner, Moose, is also retiring. | \u201cOur days look different in retirement, but he is my partner until the end.\"",
    "text_status": "fetch failed HTTPError",
+   "has_text": false
+  },
+  {
+   "section": "inspiring",
+   "source": "Positive News",
+   "title": "The Long Return",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41a2RFaXBMdTRWamJlOGZRcGs1ejVKeXlKaF9MTWxDQjdUTS0tMUxTT1lCajNhRmx4ZzlXUGFDZHFPdXJSQXJzUks1dHFmX3AxOE52Zg?oc=5",
+   "published": "2026-12-09T19:59Z",
+   "summary": "The Long Return Positive News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -5311,16 +5461,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "14-Year-Old Who Raised Chickens to Feed his Family Turned Egg Business into Cash for Schools in Zimbabwe",
-   "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/",
-   "published": "2026-12-09T19:34Z",
-   "summary": "14-year-old Masimba Nathan Masenda has spent two years raising chickens and selling the eggs. The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots. The Fort Worth high school student started the project simply to provide eggs for his own household. \u201cIt was just going to [\u2026] The post 14-Year-Old Who Raised Chickens to Feed his Family Turned Egg Business into Cash for Schools in Zimbabwe appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
-  },
-  {
    "section": "idaho",
    "source": "KTVB",
    "title": "How to watch Ultimate Boise Sports Show streaming on KTVB",
@@ -5355,6 +5495,15 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXZkRURmRDV2Z013WExxMVZfMmhaNWNKLW1NSmpZRXN5MzRycThkWXdvNVJ0Umd4OFh6MWxzY2RiRHp5Z3E2bE5iU1B6Y0JZSXpSYWVYdzJjV1AwR3FqRmRCNWpxRktOMHgteE9aOGtuYmEyZnBWM1E2SkdwMm8xTFhCTXByTGhPU3dHQUV3a0dCY0ZyQkhpY1ZfcjduT24yMHlVeA?oc=5",
    "published": "2026-12-09T19:24Z",
    "summary": "Fed rate hike will hit those with credit card debt hardest AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Federal Reserve lifts key interest rate, despite Trump\u2019s pressure",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFl2NHNmeUFpY1ZvZHNTUVJQekVFTzBaUkUzd0N1czRETGFIRXV4MXRTemlES2czRFh2TFpRR3c2elNEMl9OYXRfT0VXSThrRmthWXlZTUpUZXJuVXdIRzJ0cW1Ea2ptNmdFeV9WdkFmVjA5SV9zRGxDd0xwRUlhQjEyQ01adUVlYmpUM3NBdUNkdV9uVGRuYTU0aTRnXzNMLW9kUjQ5M0hvajY4?oc=5",
+   "published": "2026-12-09T19:23Z",
+   "summary": "Federal Reserve lifts key interest rate, despite Trump\u2019s pressure Marketplace.org",
    "has_text": false
   },
   {
@@ -5481,8 +5630,7 @@
    "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
    "published": "2026-12-09T19:05Z",
    "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -5891,16 +6039,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024",
-   "url": "https://www.goodnewsnetwork.org/man-saves-2-drowning-women-in-the-same-canal-where-he-saved-2-drowning-men-in-2024/",
-   "published": "2026-12-09T16:30Z",
-   "summary": "A man has once again plunged into a canal to save people from drowning, rescuing a mother and daughter from a submerged car in the very same waters where he had saved 2 other young men in 2024. Francisco Casas, 39, grew up swimming in that very canal\u2014Canal de Las Pilas, in Sonora\u2014and knows its [\u2026] The post Man Saves 2 Drowning Women in the Same Canal Where He Saved 2 Drowning Men in 2024 appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
-  },
-  {
    "section": "world",
    "source": "Associated Press",
    "title": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis",
@@ -5962,15 +6100,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5",
    "published": "2026-12-09T16:06Z",
    "summary": "Yemen\u2019s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "US-Mexico meeting at G20 hinges on trade deal, Sheinbaum says",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb3phUDJtejF5UmFhMkZZakFZRWRoWE1DRzc5eUt3dWlxMnhZc3hlUmgxTGdVU2kzOFg1V0JvMy1tTVZQQWk3NHpEeEJvRDdxRm1zNFl0YmxoSXpNd2xYX2FSdFh5M09SNlljaDBWVl8xV3RvamVkbXJQRll0eEhiVXBqdERXZHYtdnFwZE9KUWdEd202Zl9IZlhrdVE4NXY4bGtHRXpaZVZxQ1hLeEljdFliUXNRSFFFQ1JOTw?oc=5",
-   "published": "2026-12-09T16:00Z",
-   "summary": "US-Mexico meeting at G20 hinges on trade deal, Sheinbaum says Reuters",
    "has_text": false
   },
   {
@@ -6111,6 +6240,15 @@
   },
   {
    "section": "biz",
+   "source": "Marketplace",
+   "title": "How much would a Fed rate hike affect credit card borrowing costs?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWdNNW5wZTNkd3doclJVV1FxckxhSXp1Z2wyLTlhcm05V3RQQUQxRXJRem1XNUxHZkpSU1k1OEM5cFJqc2JvZzZoYWxoblBZU3hxS0lzdzdDbU5uUDlOQ2pLY05DRDd5TzRabzdtTEg0bzdmOTFGMUhiOHlPbVp6eUVYZTBXbUpUR185Snc2VGJRQjd4elRGUGdNbTloU0owYWpZSTNuVTA?oc=5",
+   "published": "2026-12-09T14:30Z",
+   "summary": "How much would a Fed rate hike affect credit card borrowing costs? Marketplace.org",
+   "has_text": false
+  },
+  {
+   "section": "biz",
    "source": "Reuters Business",
    "title": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVFBTE1rRjFjV2pTVVNyNzA4LXR1SDlCTnE0QnFxLXZ6c1VvMUZ5OVMyNE42NENEa3JWR2Jxa2p4VTV6bDdJU1pEaHoyX2tzbDhhaG5CaW01ck92QjJ6eUozOHN4QzVCd3U0QnhpbnlHcE5pNjRuZk41TUl3c0dST2ppRHEtY29UcnR3eE04U2dsSWRNLUlsSkYxT0h3NjFTendFVjJjWHlYbmlPN2E3a2xXczhRVVRiTlk4eVcxVXpSRXFWdEw3aHJRR1I?oc=5",
@@ -6155,16 +6293,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Jelly Roll Gives $500,000 to St. Jude in the Name of the Teen Patient Who Inspired Him",
-   "url": "https://www.goodnewsnetwork.org/jelly-roll-st-jude-donation/",
-   "published": "2026-12-09T14:08Z",
-   "summary": "Jelly Roll has donated half a million dollars to St. Jude Children\u2019s Research Hospital and dedicated the gift to Faith, a 17-year-old who has spent nine months there being treated for Ewing sarcoma, a rare bone cancer.\u2060 The country star met Faith in 2025 at the Country Radio Seminar in Nashville, where she spoke about [\u2026] The post Jelly Roll Gives $500,000 to St. Jude in the Name of the Teen Patient Who Inspired Him appeared first on Good News Network .",
-   "text_status": "ok",
-   "has_text": true
-  },
-  {
    "section": "tech",
    "source": "Wired",
    "title": "The UK Plans to Arm Police With \u00a3120 Million Worth of Weapons",
@@ -6174,21 +6302,21 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "The implications of temporarily halting higher education \u2014 and still carrying debt",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNFh3c1lQV2tKYk9lQjB5N0NVMEs1QXpJZDF1a3BvZUdHdFppcVhGOWZVeG5SLWR3Q3RVZXUwa1NDTDRoZnp6RGNCb1hXT0RvdGRodEl4MEI0Z1YtSlZJakR3TzdJMjRiNF93Y2I1VDgyZkF1dXpjeE4wem55WDMxeHdZbFhOckcta3pKYzhSQlNiWlA4eDNaQTBpbm8yRGNiek83M19WcmdpNDRB?oc=5",
+   "published": "2026-12-09T14:02Z",
+   "summary": "The implications of temporarily halting higher education \u2014 and still carrying debt Marketplace.org",
+   "has_text": false
+  },
+  {
    "section": "tech",
    "source": "Wired",
    "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
    "url": "https://www.wired.com/review/amazon-bee-eclipse/",
    "published": "2026-12-09T14:00Z",
    "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.",
-   "has_text": false
-  },
-  {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Most Spectacular Meteor Shower of the Year to Peak This Weekend\u2013See 120 Shooting Stars per Hour",
-   "url": "https://www.goodnewsnetwork.org/most-spectacular-meteor-shower-of-the-year-to-peak-this-weekend-see-120-shooting-stars-per-hour/",
-   "published": "2026-12-09T14:00Z",
-   "summary": "One of the most spectacular meteor showers of the year is going to peak this weekend on the nights of December 13th and 14th. Called the Geminids, and will be visible around the globe. They produce as many as 120 shooting stars per hour, or 2 per minute, leading some stargazing guides to suggest going [\u2026] The post Most Spectacular Meteor Shower of the Year to Peak This Weekend\u2013See 120 Shooting Stars per Hour appeared first on Good News Network .",
    "has_text": false
   },
   {
@@ -6291,6 +6419,15 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "The White House has some thoughts on interest rates",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazhqdmpEWXctSGliVlZHcE56R213RW41VHFfd3hiQUJtNTdhc1BHemVRcEJrNlJORl9PVER2OUJlSXE4MGg4cTF0ckVMWVRaalhmUGxYN0VQTk5OZVVrQ0ZVT0hObHJ1U1dxOFc1SDhvc0tEZk5rdlQxWS1NaTFhcTZlOFFUT3I5WTc5WjJ6dnJPWWdES0hwaEx0eTdrRXc?oc=5",
+   "published": "2026-12-09T12:55Z",
+   "summary": "The White House has some thoughts on interest rates marketplace.org",
+   "has_text": false
+  },
+  {
    "section": "world",
    "source": "Associated Press",
    "title": "A tiger on the run has commandos, drones and elephants on its trail in India",
@@ -6315,15 +6452,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOekM0eUZXb0VXMUNSdXRyX01kWG5rQVRrUG9IU3pWSm5BVkNzMTJiRDhIUWhVWDctc1ZXY0dJVEZCb0xRWnB4QU0xM1QxTGtZQXJDNFZIN01rakFYZXFoSFI5Tjdnb2UwRGRYZEZKbTZscGttcC11QlJjVzlpeEVrUEJ6emFuMUc2ZWg4eTdVZXhFWnhR?oc=5",
    "published": "2026-12-09T12:32Z",
    "summary": "Spain\u2019s Supreme Court upholds acquittal of ex-Brazil defender Alves after sexual assault conviction AP News",
-   "has_text": false
-  },
-  {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year",
-   "url": "https://www.goodnewsnetwork.org/atlanta-hospital-becomes-first-in-us-history-to-perform-1000-transplants-in-a-single-year/",
-   "published": "2026-12-09T12:30Z",
-   "summary": "Emory University Hospital\u2019s Transplant Center has become the first in US history to perform 1,000 successful organ transplants in a single year. With a smile on his face and a whisper of \u201cI love you momma,\u201d Jarquavis Goober became Emory Healthcare\u2019s 1,000th transplant patient after receiving a new kidney. At age 31, he was diagnosed [\u2026] The post Atlanta Hospital Becomes First in US History to Perform 1,000 Transplants in a Single Year appeared first on Good News Network .",
    "has_text": false
   },
   {
@@ -6473,19 +6601,19 @@
   {
    "section": "tech",
    "source": "Wired",
-   "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
-   "url": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
+   "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+   "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
    "published": "2026-12-09T11:45Z",
-   "summary": "Cyber Monday is over, but these top-tier earbuds have quietly remained at $150, their lowest price ever.",
+   "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
    "has_text": false
   },
   {
    "section": "tech",
    "source": "Wired",
-   "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-   "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+   "title": "AirPods Pro 3 Are Still at Their Black Friday Price",
+   "url": "https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/",
    "published": "2026-12-09T11:45Z",
-   "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
+   "summary": "Cyber Monday is over, but these top-tier earbuds have quietly remained at $150, their lowest price ever.",
    "has_text": false
   },
   {
@@ -6504,15 +6632,6 @@
    "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
    "published": "2026-12-09T11:28Z",
    "summary": "Simple commerce.",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Kia Carnival Hybrid vs Toyota Sienna, an Edmunds minivan comparison",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFlDcUt6N2NvQ2hKNHVsOGRrRlMyM09qNWhfZ0FfTFhyUnBER3lIaVU0TXRxUGdPbkpWdkgyQkE3OGUxMW83QmZlbTRxRDVhZy1pQUZNN1FuaS02X2V2N2Jpdk9wOTZMcm41ZjAwSzViaHp0c2lLMVhlSDdoZlRJOHpGT0lIUEJOWHR0ME5lUzJ6T1phLXBQQ2NzTjdNdWFscmpvNA?oc=5",
-   "published": "2026-12-09T11:24Z",
-   "summary": "Kia Carnival Hybrid vs Toyota Sienna, an Edmunds minivan comparison AP News",
    "has_text": false
   },
   {
@@ -6624,6 +6743,24 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Some AI toys may be unsafe for kids, report finds",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFBzNDdmd2NKSVF2ZDE2dDdPWUJTSkVycE5aYWhiNGJtWTNXQUZBOXVBNUVzWV91Y3JrcnQyWkluMi1XdlRuMnpTaElNNzhOSWtCOHRKSWhGRXhhLXk2ZzQ4MHR3MVdoTVFBay1RVGlTS3h3dHllVWxrRDFDR0hFQ3FobEt0UV9NaFB6Q2N1U2VUSmZzX1doakJlNA?oc=5",
+   "published": "2026-12-09T11:00Z",
+   "summary": "Some AI toys may be unsafe for kids, report finds Marketplace.org",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Disaster recovery is risky business. Private equity is cashing in.",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcVMzT24zTmg1TWVjZ2ZUWXFzZGdkTlNlRkpMOV9KTkxDM2ZFTWhQY2l3MlVJbEVndkZqS0EtdWFCZXhKcXNQeHdRM3Vmd2FUZFJwZVFkOWpwM2lPR0EtNFZvU01wdkRKRUd5RzB0VktUU251SGFXUTlyOG1BdjlrUWV0Qnlfcjl6UVRjNlJzVXJySmEzRzJyUHdWc0Jsa2dFM21JWW1ZSzdYS1F2Z0F3Tg?oc=5",
+   "published": "2026-12-09T11:00Z",
+   "summary": "Disaster recovery is risky business. Private equity is cashing in. marketplace.org",
+   "has_text": false
+  },
+  {
    "section": "gaming",
    "source": "GamesIndustry.biz",
    "title": "\"The market hasn't disappeared; it's become more selective\" \u2013 the signs of hope in games recruitment",
@@ -6657,6 +6794,15 @@
    "url": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
    "published": "2026-12-09T10:52Z",
    "summary": "Compulsion Games' music-infused Deep South action adventure game, South of Midnight , is being made into a TV show. Read more",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Worker compensation lags behind productivity",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR21ORzA2alIxYzlvSkNBeUJIbU9qZnRVYTdsaFkzSE4zaXBodVZQYnktcDM3YlhnckhMSERFNHFaX2cweU96Ti1DeVB0QnhTWGNOMDlMS0F4emNUYUVra3ZZR3QzdnpMdkhIM2hMYVI5bDc2bVBJRkZ1UW9mTnp3RlhvMlI3UmpWWjdVV1VvTjJNNjBIYkE?oc=5",
+   "published": "2026-12-09T10:50Z",
+   "summary": "Worker compensation lags behind productivity marketplace.org",
    "has_text": false
   },
   {
@@ -6702,6 +6848,17 @@
    "url": "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
    "published": "2026-12-09T10:30Z",
    "summary": "In this economy, who knows if and when Elder Scrolls 6 is ever going to come out (a game you should be staying well clear of anyway considering the ongoing boycott against Microsoft and Xbox as called for by BDS ). You know what is coming out that should satisfy all your needs for such an RPG, though? Ardenfall ! A game that both Alice Bell and Nic liked many moons ago that now has an early access release date. For real, this time, ignore the headline for Nic's story. Read more",
+   "has_text": false
+  },
+  {
+   "section": "inspiring",
+   "source": "Positive News",
+   "title": "How to think long term in a short-term world",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNazVQcXFMUXA2Y0JwUnhtUUhqZ0tDMzN6cERMSGRCaXYwMUxfZk1hNGxBMWJXV3dqWVEtcEIwcVE4Q3BKM2xKNXQ1eTJXcVQ2c2t0MERoZlBYMTVsVGpWaU1yWS1UNGVvbjhFLXB1SnNPQVRqbkVnSGV3QWxrcGJEcndQc2Jmb2VrT3VrX2ozelZkaGc?oc=5",
+   "published": "2026-12-09T10:21Z",
+   "summary": "How to think long term in a short-term world Positive News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -6843,6 +7000,15 @@
    "has_text": false
   },
   {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "Potential for holiday travel disruptions",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVJoX2psdDgyME9na292Nll4V0NuQ1YyblRIM0pBaUF2NllRbzRuMmhUMmt0ZVJJeW1McUVILUhqRFhFNllLc1V6aXFvT0ZoUVZvUnpVZG00OUZOUnBFS2ZqSTF3S3BnOVhtWlJ4SFJoTlE5YlJCQ1ZZek5BaC00UUU0UUZLVTg1RFJpcTZZTDQ?oc=5",
+   "published": "2026-12-09T08:30Z",
+   "summary": "Potential for holiday travel disruptions marketplace.org",
+   "has_text": false
+  },
+  {
    "section": "gaming",
    "source": "GamesIndustry.biz",
    "title": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions",
@@ -6867,15 +7033,6 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXlrdmFzT19KeFVTTjJ1NUVhQkZ6eWRZcVg5UlUxbkhUUDBnM0ozeWxkTGtYLUQxNDFjSUpEQWc2OGhqQnR4czBSSWVjeGVzTUg3QzhfRDNzOTA0YnVjaHZuWWFSS1lxakpXRWlabnlyWEdIVHdJZVI0NVJqUzJ3VWZ3YnBSdzBQWkJhbXhnVzBUSlQycm1jS3Q3UnVMWUgwai1TUUlYdEJVN0pGSHNreHFTLTBHZ3IwcXo2bHVQeXJQVExXZkxXQ1ZGQQ?oc=5",
    "published": "2026-12-09T08:05Z",
    "summary": "EXCLUSIVE: KKR, Blackstone lead race for Tepco assets in landmark foreign-backed power deal, people say Reuters",
-   "has_text": false
-  },
-  {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Good News in History, December 9",
-   "url": "https://www.goodnewsnetwork.org/events061209/",
-   "published": "2026-12-09T08:00Z",
-   "summary": "61 years ago today, A Charlie Brown Christmas premiered on American television. The first animated special based on the Peanuts comic strip by Charles Schulz, it was produced on a small budget in six months, using all child actors. The program\u2019s lack of a laugh track (a staple in TV animation, until that day), in [\u2026] The post Good News in History, December 9 appeared first on Good News Network .",
    "has_text": false
   },
   {
@@ -6957,24 +7114,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHVmcXZyY2pNRUF4bDdLbGkyRnE2SHhkM2ktSndzZ0haamZsUEZoQ0diVTFxTkp1YnUtdk1jWWc1M3JvVG9zcHBnR0ZXTllLYVFLanhKYVFhcTZGYUtfYWdxdW44TURmbDJKRVdfeXdCYi1DSDNPNWIzQVJZeHdUZ2pVYWp3ZkZISVN3ZlJPTmlEOFhBcmIyejBsTzc4UWFTRmx4Nk5tb0x6eVR1SzJsb21vbUh4Zw?oc=5",
    "published": "2026-12-09T06:38Z",
    "summary": "Nigeria's Dangote group plans $68 billion expansion across Africa Reuters",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "Morning Bid: Poised for 25 basis points",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZUVQyblc3YjNKWnZndW5jbGN6UW5tazh2T3ZrRUFySG5TVnp6d2xOQXhZcU9OVFFYMEtpVEVvenhCSTBncnlYSWZiY2tEQnp1NWloUlAtcVEtelFKel82RTl3ZEdwQlFwWFhKRGFlT054SjN6M2pYSDNWRU1rVkU?oc=5",
-   "published": "2026-12-09T06:35Z",
-   "summary": "Morning Bid: Poised for 25 basis points Reuters",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "Britain to boost offensive cyber capabilities with \u00a32.5 billion investment",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZzJ3ZlZRUmNHNjRNTnB5QjNqX19wMThIamF6UDRQZHI2M0JubVBrOVl0NmpJcmpMbERJUTI0RVdJc1dnWkhyLTlRZU9qZmxzeVMwMWdwbDQ4N1lCbC10TTJ6M2l2V0lWdnYzLWUtUVBlZUVJR2p5VFp0VzFrRGp2ZHlDQ0Rxb0ZmQVpaWFZ2NWtWM29JbXNSWVp6VDU2MmhVMmh6dFp6Qkt5YnozcUlneTkxVk55MzN1Ty1JWWFLOA?oc=5",
-   "published": "2026-12-09T06:10Z",
-   "summary": "Britain to boost offensive cyber capabilities with \u00a32.5 billion investment Reuters",
    "has_text": false
   },
   {
@@ -7105,6 +7244,15 @@
   },
   {
    "section": "biz",
+   "source": "AP Business",
+   "title": "Why only 1 youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlFGSFppblBVa1hQbjlsV0xqb29hRXlNQlBkQVk4T25iNUZuUW5Td3JKUk9sbEhmZWxkQzBlVGJSVDNPUmRYZGxudmJfZzc3bkRQSG9JMlc4UTQ1WnlPYjNuWnN5V0N2cTVxcDRLUTQ3ekloTXRESHUtLUpsVTlZazdqdGU3c2xhYnVwMlhWa3hpakRySnhpVGNkdWY?oc=5",
+   "published": "2026-12-09T05:00Z",
+   "summary": "Why only 1 youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
    "source": "Reuters Business",
    "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA?oc=5",
@@ -7128,15 +7276,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5",
    "published": "2026-12-09T04:19Z",
    "summary": "Authorities race to contain spread of Nipah virus in southern India Reuters",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Spurs-Grizzlies NBA Cup game delayed between quarters after medical emergency in the stands",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTBlWWt0Mm0zNmc5ZTh6eWN6dG9zdndyaTZfRlQ2WGVFbU9zeUFXZVROLThKR3NkTEFBcm93bTlNMS16bFZfSEp5OTZPcFZMLUVRUjZIYmRGcHAxVktHa1lpaXF0OVNjT0l3anp5OXpzWEtLMVFHUHNhaEpsVnNPazkyWENwOXdq?oc=5",
-   "published": "2026-12-09T03:43Z",
-   "summary": "Spurs-Grizzlies NBA Cup game delayed between quarters after medical emergency in the stands AP News",
    "has_text": false
   },
   {
@@ -7175,15 +7314,6 @@
    "published": "2026-12-09T03:20Z",
    "summary": "Boise's historic Safeway/Rite Aid building on State Street faces a redevelopment proposal, sparking debate over preserving its unique mid-century design.",
    "text_status": "fetch failed HTTPError",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFowTUJndV9wb1NDOGkzYVZueHNCR2d5cEY5enlYWVoybm9MSmM5d3VKV0FYTEVIaUxOUTZCSm1XU0haNm9OR1BLN3NEaGpqZGhrNTV1dmxzcm9wNk5oM0NZU05NV0pBTk9KbEU3MV9jUHJxNGNwLVJpdkQzbldjX0ZpUFZLcTM3djhGd25BUTQzVVh3RnVHQmlWQkR5SHlGWEl3?oc=5",
-   "published": "2026-12-09T03:19Z",
-   "summary": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void? AP News",
    "has_text": false
   },
   {
@@ -7580,15 +7710,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
-   "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
-   "published": "2026-12-08T19:30Z",
-   "summary": "A remarkable 193,664 acorns have been collected across the southern Appalachians to help restore native oak woodlands destroyed during 2024\u2019s Hurricane Helene. The October collection drive saw dozens of hands scouring state forests, parks, and private properties for seeds that could help grow the next generation of trees. The effort brought together US Forest Service [\u2026] The post Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene appeared first on Good News Network .",
-   "has_text": false
-  },
-  {
    "section": "gaming",
    "source": "Rock Paper Shotgun",
    "title": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
@@ -7680,15 +7801,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Celebrity Designer for Bravo Stars, Taylor Swift, Beyonc\u00e9 Steps in After Viral Couple Loses Engagement Ring",
-   "url": "https://www.goodnewsnetwork.org/celebrity-jeweler-replaces-lost-engagement-ring/",
-   "published": "2026-12-08T17:19Z",
-   "summary": "A picture-perfect sunset proposal turned into what the groom-to-be later called \u201cour perfect disaster\u201d when a powerful El Ni\u00f1o-fueled wave swept the 4-carat diamond engagement ring into the Pacific. But that story has a sparkling happy ending, thanks to the generosity of Los Angeles celebrity jewelry designer Kyle Chan. On the evening of November 15, [\u2026] The post Celebrity Designer for Bravo Stars, Taylor Swift, Beyonc\u00e9 Steps in After Viral Couple Loses Engagement Ring appeared first on Good News Network .",
-   "has_text": false
-  },
-  {
    "section": "idaho",
    "source": "KTVB",
    "title": "Boise accepts Bluebird Social's concert venue permit",
@@ -7743,15 +7855,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries",
-   "url": "https://www.goodnewsnetwork.org/244522-2/",
-   "published": "2026-12-08T16:30Z",
-   "summary": "Oklahoma City police officers went grocery shopping for a family in need after a child called 911 saying she was hungry. \u201cShe knew that you\u2019re supposed to call 911 when you need help, so that\u2019s exactly what she did,\u201d Fox 25 reported those involved as having said. It was last week when the call came [\u2026] The post After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries appeared first on Good News Network .",
-   "has_text": false
-  },
-  {
    "section": "gaming",
    "source": "PC Gamer",
    "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
@@ -7776,6 +7879,17 @@
    "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
    "published": "2026-12-08T15:48Z",
    "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+   "has_text": false
+  },
+  {
+   "section": "inspiring",
+   "source": "Positive News",
+   "title": "Could you give someone a different relationship with the news this Christmas?",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYW1UVVhuVVAyMndNUWpHZGNIRXRkdGdzdkNrajVkdloyTTF2SjlrTE05SS1YU1drRkQxb2lzbVduOGVnalB2eXRnY1Nna3M2Q3ZYc091dlg1QXBzLVZfQjRoazR4NVlXU25Ha2ZuNWxQTkpPQndTbVhnMWNiY2F0eW5KRkUwN1ZYRUFKT2lyczhUUFZjNGhUaHJ0Wm5hQU5QN0xJZHI0R2U1VDlwYTUtNQ?oc=5",
+   "published": "2026-12-08T15:16Z",
+   "summary": "Could you give someone a different relationship with the news this Christmas? Positive News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -7833,15 +7947,6 @@
    "has_text": false
   },
   {
-   "section": "inspiring",
-   "source": "Good News Network",
-   "title": "Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa",
-   "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
-   "published": "2026-12-08T14:00Z",
-   "summary": "Stretching across Africa along the southern edge of the Sahara, the Sahel region has long been synonymous with drought, famine, and advancing desert sands. But decades of growth in annual rainfall have catalyzed a remarkable revival of the region\u2019s hydrology, replenishing water supplies across rivers, lakes, and underground reserves. Endangered wildlife is benefiting from the [\u2026] The post Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa appeared first on Good News Network .",
-   "has_text": false
-  },
-  {
    "section": "biz",
    "source": "BBC Business",
    "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
@@ -7866,15 +7971,6 @@
    "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
    "published": "2026-12-08T13:00Z",
    "summary": "A new major update has kicked Helldivers 2 's galactic war into high gear again, this time by unleashing waves of Automaton ships in a fresh robo-offensive. The bots have new enemies among them and ships you'll have to take out in new missions set in megacities, which've been made bigger and more destructible than the shooter 's urban areas used to be. Read more",
-   "has_text": false
-  },
-  {
-   "section": "gaming",
-   "source": "GamesIndustry.biz",
-   "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
-   "url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
-   "published": "2026-12-08T12:55Z",
-   "summary": "The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube. Read more",
    "has_text": false
   }
  ]
