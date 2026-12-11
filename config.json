@@ -18,10 +18,17 @@
     },
     {
       "id": "biz",
-      "name": "Business and Healthcare",
+      "name": "Business",
       "articles": 5,
-      "focus": "markets, the economy, healthcare industry and policy",
+      "focus": "markets, the economy, major companies, jobs, trade and prices",
       "avoid": "stock tips, press releases without news value"
+    },
+    {
+      "id": "inspiring",
+      "name": "Inspiring",
+      "articles": 5,
+      "focus": "uplifting true stories: acts of kindness, community wins, scientific and medical breakthroughs, conservation successes, people overcoming odds",
+      "avoid": "celebrity and viral fluff, sponsored content, anything that is mostly an advertisement or a fundraiser plea"
     },
     {
       "id": "idaho",
@@ -29,6 +36,13 @@
       "articles": 5,
       "focus": "Boise, Nampa, Meridian, Treasure Valley and Idaho state government",
       "avoid": "crime blotter, obituaries"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "articles": 5,
+      "focus": "video game industry news, major releases and updates, platform and handheld news, notable indie and strategy or colony sim news",
+      "avoid": "rumors and leaks, deal listings, affiliate roundups, review score roundups"
     }
   ],
   "preferred_sources": [
@@ -40,7 +54,12 @@
     "Idaho Capital Sun",
     "Boise State Public Radio",
     "Ars Technica",
-    "STAT News"
+    "Marketplace",
+    "Good News Network",
+    "Positive News",
+    "Polygon",
+    "Eurogamer",
+    "PC Gamer"
   ],
   "article_style": {
     "words_per_article": "120 to 220",
@@ -53,7 +72,7 @@
     "summary_chars": 140,
     "headline_chars": 80,
     "briefing_chars": 600,
-    "section_brief_chars": 120
+    "section_brief_chars": 60
   },
   "fetch_domains": [
     "aiweekly.co",
@@ -62,23 +81,32 @@
     "bbc.co.uk",
     "bbc.com",
     "boisestatepublicradio.org",
+    "cnbc.com",
     "democracynow.org",
     "dropsitenews.com",
+    "eurogamer.net",
     "feeds.arstechnica.com",
     "feeds.bbci.co.uk",
     "feeds.npr.org",
+    "gamesindustry.biz",
+    "goodnewsnetwork.org",
     "idahocapitalsun.com",
     "idahonews.com",
     "idahostatesman.com",
     "justsecurity.org",
-    "kffhealthnews.org",
     "kivitv.com",
     "ktvb.com",
+    "marketplace.org",
     "news.google.com",
     "npr.org",
+    "optimistdaily.com",
+    "pcgamer.com",
+    "polygon.com",
+    "positive.news",
     "raw.githubusercontent.com",
+    "reasonstobecheerful.world",
     "reuters.com",
-    "statnews.com",
+    "rockpapershotgun.com",
     "techcrunch.com",
     "theneuron.ai",
     "theverge.com",
@@ -86,8 +114,8 @@
   ],
   "briefing": {
     "label": "Today in brief",
-    "length": "4 to 6 short sentences, about 60 to 90 words",
-    "style": "neutral, covers each section's top story, only facts that appear in the day's articles"
+    "length": "5 to 7 short sentences, about 70 to 95 words, and under limits.briefing_chars characters",
+    "style": "neutral, covers each section's top story (one clause each), only facts that appear in the day's articles"
   },
   "seed_urls": {
     "world": [
@@ -103,20 +131,32 @@
     ],
     "biz": [
       "https://apnews.com/hub/financial-markets",
-      "https://kffhealthnews.org/morning-briefing/",
-      "https://www.statnews.com/"
+      "https://www.marketplace.org/",
+      "https://www.npr.org/sections/business/",
+      "https://www.bbc.com/news/business"
+    ],
+    "inspiring": [
+      "https://www.goodnewsnetwork.org/",
+      "https://www.positive.news/",
+      "https://reasonstobecheerful.world/",
+      "https://www.optimistdaily.com/"
     ],
     "idaho": [
       "https://idahocapitalsun.com/",
       "https://www.boisestatepublicradio.org/",
       "https://www.idahostatesman.com/",
       "https://www.kivitv.com/news/local-news"
+    ],
+    "gaming": [
+      "https://arstechnica.com/gaming/",
+      "https://www.polygon.com/",
+      "https://www.eurogamer.net/",
+      "https://www.gamesindustry.biz/"
     ]
   },
   "roundup_sources": [
     "https://www.theneuron.ai/digest/",
     "https://www.justsecurity.org/",
-    "https://kffhealthnews.org/morning-briefing/",
     "https://aiweekly.co/"
   ],
   "feeds": [
@@ -172,16 +212,6 @@
     },
     {
       "section": "biz",
-      "name": "KFF Health News",
-      "url": "https://kffhealthnews.org/feed/"
-    },
-    {
-      "section": "biz",
-      "name": "STAT News",
-      "url": "https://www.statnews.com/feed/"
-    },
-    {
-      "section": "biz",
       "name": "AP Business",
       "url": "https://news.google.com/rss/search?q=site:apnews.com+business+when:2d&hl=en-US&gl=US&ceid=US:en"
     },
@@ -233,6 +263,71 @@
       "name": "Idaho Statesman",
       "url": "https://www.idahostatesman.com/news/local/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
       "keyword_filter": "idaho"
+    },
+    {
+      "section": "biz",
+      "name": "Marketplace",
+      "url": "https://www.marketplace.org/feed/"
+    },
+    {
+      "section": "biz",
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html"
+    },
+    {
+      "section": "biz",
+      "name": "Reuters Business",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+business+when:2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "section": "inspiring",
+      "name": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/feed/"
+    },
+    {
+      "section": "inspiring",
+      "name": "Positive News",
+      "url": "https://www.positive.news/feed/"
+    },
+    {
+      "section": "inspiring",
+      "name": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/feed/"
+    },
+    {
+      "section": "inspiring",
+      "name": "Optimist Daily",
+      "url": "https://www.optimistdaily.com/feed/"
+    },
+    {
+      "section": "gaming",
+      "name": "Ars Technica Gaming",
+      "url": "https://feeds.arstechnica.com/arstechnica/gaming"
+    },
+    {
+      "section": "gaming",
+      "name": "Polygon",
+      "url": "https://www.polygon.com/rss/index.xml"
+    },
+    {
+      "section": "gaming",
+      "name": "Eurogamer",
+      "url": "https://www.eurogamer.net/feed"
+    },
+    {
+      "section": "gaming",
+      "name": "PC Gamer",
+      "url": "https://www.pcgamer.com/rss/"
+    },
+    {
+      "section": "gaming",
+      "name": "GamesIndustry.biz",
+      "url": "https://www.gamesindustry.biz/feed"
+    },
+    {
+      "section": "gaming",
+      "name": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/feed"
     }
   ],
   "idaho_keywords": [

@@ -2,6 +2,14 @@
 
 You are the editor of a small daily newspaper that is read on an Xteink X4 Pro e-ink reader (480x800, plain text, tiny memory). Follow these steps each morning. Edit this file or config.json to change how the paper works; the scheduled task just says "read TASK.md and follow it".
 
+## Sections
+
+The paper has six sections, in this order: World and US (world), Tech and AI (tech), Business (biz), Inspiring (inspiring), Idaho (idaho), Gaming (gaming), five stories each. config.json is the source of truth for names, counts and focus. Notes for the newer sections:
+
+- Inspiring: true, recent, uplifting stories (kindness, community wins, breakthroughs, conservation, people overcoming odds). Skip fundraisers, ads and viral fluff. Keep the tone plain and factual, not gushing.
+- Gaming: industry and release news, updates, platform and handheld news, notable indie, strategy and colony sim news. Skip rumors, leaks and deals.
+- Section briefs are at most 60 characters (one short sentence) so the front page fits six rows on the device.
+
 ## Sourcing rules (learned from testing)
 
 - Get today's date and weekday first (run `date` or use a current time tool) and use it as the edition date.
@@ -51,7 +59,7 @@ All text must be plain ASCII. Replace curly quotes with straight quotes, em and 
   "date": "2026-11-19",
   "weekday": "Thursday",
   "generated_at": "2026-11-19T13:05:00Z",
-  "briefing": "Four to six short sentences summarizing the day, plain ASCII.",
+  "briefing": "Five to seven short sentences summarizing the day, one clause per section, plain ASCII.",
   "sections": [
     {
       "id": "world",

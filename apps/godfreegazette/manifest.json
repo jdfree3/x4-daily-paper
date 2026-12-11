@@ -1,9 +1,9 @@
 {
   "app_id": "godfreegazette",
   "display_name": "Godfrey Gazette",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "Josh",
-  "description": "A daily newspaper written each morning: a short brief, four sections, readable pages, QR links, and the last 7 editions.",
+  "description": "A daily newspaper written each morning: a short brief, six sections, readable pages, QR links, and the last 7 editions.",
   "entry": "index.lua",
   "api": "2.18",
   "permissions": ["net"]

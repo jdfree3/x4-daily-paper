@@ -595,8 +595,9 @@ local function draw_home(g)
     local TW = W - 2 * MX - 56                         -- text column, clear of the number and chevron
     local plan = { 'medium', 'small' }
     local plans = { { 'large', 'medium' }, { 'medium', 'medium' }, { 'medium', 'small' } }
+    local BL = #secs > 4 and 2 or 8                    -- six sections: at most two brief lines each, so all rows fit
     local function need_of(sec, pl)
-      return 6 + LH[pl[1]] + 2 + #wrap(sec.brief, pl[2], TW, 8) * LH[pl[2]] + 8
+      return 6 + LH[pl[1]] + 2 + #wrap(sec.brief, pl[2], TW, BL) * LH[pl[2]] + 8
     end
     local heights = {}
     if briefs then
@@ -616,7 +617,7 @@ local function draw_home(g)
       text(g, MX + 4, y + 6, sec.name, briefs and plan[1] or 'medium')
       if briefs then
         local by = y + 6 + LH[plan[1]] + 2
-        for _, ln in ipairs(wrap(sec.brief, plan[2], TW, 8)) do text(g, MX + 4, by, ln, plan[2]); by = by + LH[plan[2]] end
+        for _, ln in ipairs(wrap(sec.brief, plan[2], TW, BL)) do text(g, MX + 4, by, ln, plan[2]); by = by + LH[plan[2]] end
         local n = tostring(#(sec.articles or {}))        -- the story count, a number beside the arrow
         text(g, W - MX - 28 - tw('large', n), y + fl((bh - LH.large) / 2), n, 'large')
       else
