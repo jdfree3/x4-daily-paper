@@ -267,7 +267,7 @@
     {
       "section": "biz",
       "name": "Marketplace",
-      "url": "https://www.marketplace.org/feed/"
+      "url": "https://news.google.com/rss/search?q=site:marketplace.org+when:2d&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "section": "biz",
@@ -287,7 +287,7 @@
     {
       "section": "inspiring",
       "name": "Positive News",
-      "url": "https://www.positive.news/feed/"
+      "url": "https://news.google.com/rss/search?q=site:positive.news+when:7d&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "section": "inspiring",
