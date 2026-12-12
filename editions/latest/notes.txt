@@ -1,1 +1,1 @@
-Idaho section thin (3 of 5): Idaho Press and Statesman feeds failed (HTTPError, TimeoutError); remaining Idaho feed items were national stories or lacked local Idaho content.
+Inspiring section thin (2 of 5): feeds only had 5 items, most were tips or repeats of earlier stories, and Good News Network and Positive News returned nothing usable. Add feeds or fetch domains for more uplifting sources.

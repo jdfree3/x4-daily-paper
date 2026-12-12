@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-11",
- "weekday": "Friday",
- "generated_at": "2026-12-11T12:55:00Z",
- "briefing": "Gadi Eisenkot was sworn in as Israel's prime minister after a confidence vote. A critical ASP.NET flaw is under mass attack, and Nvidia will keep ownership of chips sold to regional clouds. US inflation held at 3.7% in November, and the House passed a bill to ban Chinese vehicles. Mexico passed its first national animal welfare law. In Idaho, officials previewed the 2027 legislative session. GTA 6 won Game of the Year at The Game Awards.",
+ "date": "2026-12-12",
+ "weekday": "Saturday",
+ "generated_at": "2026-12-12T12:55:00Z",
+ "briefing": "The Senate passed a funding bill that averts a shutdown, and a gunman killed one person at a Milwaukee mosque. Ukraine and Russia signaled support for holiday ceasefires. In tech, Google's AI detector now reads C2PA credentials and Ryanair reported a breach. Oil fell to its lowest since August, a 401(k) provider outage reached nine days, and the FDA approved Foundayo for Type 2 diabetes. Inspiring covers sun-heated homes in Ladakh. Idaho's attorney general backed a census change. Silksong's free update drew over 250,000 players.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Eisenkot sworn in as Israel PM; Nvidia hearing.",
+   "brief": "Senate averts shutdown; Milwaukee mosque attack.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Eisenkot sworn in as Israel's prime minister",
+     "headline": "Senate passes funding bill, averting shutdown",
      "source": "BBC",
-     "summary": "Gadi Eisenkot won a Knesset confidence vote 58 votes and chaired his first cabinet meeting.",
+     "summary": "An 82-14 vote funds most agencies until March 19.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Lawmakers call Nvidia scandal a counterintelligence catastrophe",
+     "headline": "Gunman kills one at Milwaukee mosque, police say",
      "source": "NPR",
-     "summary": "After a classified hearing, House members said Nvidia CEO Jensen Huang left many questions unanswered.",
+     "summary": "A 19-year-old was shot by an armed bystander.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Gunmen kill teacher, abduct students in Nigeria school raid",
+     "headline": "Bus strikes kill 20 in Ukraine as ceasefires float",
      "source": "BBC",
-     "summary": "Police say at least 25 children were taken from a Kogi State school and three have been rescued.",
+     "summary": "Russia and Ukraine back holiday truces after phone calls with Trump.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Trump administration strips ABA of law school accreditation role",
-     "source": "NPR",
-     "summary": "The Education Department ended the bar association's 74-year status as accreditor, effective immediately.",
+     "headline": "US ban on most hemp THC products takes effect",
+     "source": "BBC",
+     "summary": "Gummies, drinks and vapes face a 0.4mg per package limit.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Putin projects calm in annual year-end phone-in",
-     "source": "BBC",
-     "summary": "Russia's president predicted victory in Ukraine without a timeframe and talked of nuclear arms.",
+     "headline": "Indonesia elects new vice president",
+     "source": "NPR",
+     "summary": "Agriculture minister chosen as Prabowo consolidates power.",
      "pages": 2
     }
    ]
@@ -50,195 +50,188 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Critical Windows flaw exploited; Nvidia rethinks sales.",
+   "brief": "Google widens AI media checks; breaches mount.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Critical ASP.NET flaw under mass exploitation",
-     "source": "Ars Technica",
-     "summary": "Dozens of attacker groups are hitting unpatched Windows servers a day after Microsoft's fix.",
+     "headline": "Google's SynthID Detector now reads C2PA credentials",
+     "source": "The Verge",
+     "summary": "The tool can now show how media was made and edited.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Nvidia to keep ownership of chips sold to regional clouds",
-     "source": "Wired",
-     "summary": "Jensen Huang told lawmakers the new model starts with Vera Rubin, to track where systems end up.",
+     "headline": "Discord begins testing a Rust-based client",
+     "source": "Ars Technica",
+     "summary": "Phoenix promises faster startup and lighter resource use.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Amazon plans mobile AI gadgets for 2027",
-     "source": "Ars Technica",
-     "summary": "Devices chief Panos Panay says new devices are coming and did not rule out smart glasses.",
-     "pages": 2
+     "headline": "Ryanair says data breach hit up to 500,000 passengers",
+     "source": "BBC",
+     "summary": "Gumtree and Wizz Air also report security incidents.",
+     "pages": 1
     },
     {
      "id": "tech-4",
-     "headline": "Polymarket sues Utah on free speech grounds",
-     "source": "Ars Technica",
-     "summary": "The prediction market says the state's gambling ban violates the First Amendment.",
+     "headline": "SpaceX to build 64-foot wall around Mississippi data site",
+     "source": "TechCrunch",
+     "summary": "Neighbors have sued over noise from the power plant.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "UK investigates breach said to expose royals' passports",
-     "source": "BBC",
-     "summary": "A researcher says flaws in six countries' immigration systems exposed millions of records.",
-     "pages": 2
+     "headline": "Australia's under-16 social media ban shows modest effect",
+     "source": "NPR",
+     "summary": "Account use among kids 10 to 15 fell to about 42 percent.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business",
-   "brief": "Inflation holds at 3.7%; House votes to bar Chinese cars.",
+   "brief": "401(k) outage drags on; oil hits Aug low.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Inflation stays at 3.7% in November as gas prices fall",
+     "headline": "Millions locked out of Principal retirement accounts",
      "source": "NPR",
-     "summary": "Consumer prices rose 3.7% from a year ago, little changed from September.",
+     "summary": "The 401(k) outage is in its ninth day.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "House passes bill to ban Chinese vehicles in the US",
+     "headline": "FDA approves Lilly's Foundayo pill for Type 2 diabetes",
      "source": "CNBC",
-     "summary": "The Connected Vehicle Security Act would bar cars from China and other adversaries until 2042.",
-     "pages": 2
+     "summary": "The GLP-1 pill was cleared for weight loss in April.",
+     "pages": 1
     },
     {
      "id": "biz-3",
-     "headline": "Michigan auto industry warns it is losing ground",
-     "source": "CNBC",
-     "summary": "A MichAuto report says Michigan built about 25% fewer vehicles in 2024 than in 2004.",
-     "pages": 2
+     "headline": "Oil falls to lowest since August on Iran peace hopes",
+     "source": "BBC",
+     "summary": "Brent dropped as much as 6 percent to below $85.",
+     "pages": 1
     },
     {
      "id": "biz-4",
-     "headline": "Skydance signs exclusive deal with James Cameron's Lightstorm",
+     "headline": "Nissan to invest $1.4 billion in US plants",
      "source": "CNBC",
-     "summary": "Cameron will write, produce and direct two event-scale films for the studio.",
-     "pages": 2
+     "summary": "The plan adds about 1,500 jobs and new hybrid models.",
+     "pages": 1
     },
     {
      "id": "biz-5",
-     "headline": "Stellantis unveils Maserati turnaround plan with Chinese partners",
-     "source": "CNBC",
-     "summary": "The plan names a new CEO and says partnerships will cut costs and investment.",
-     "pages": 1
+     "headline": "Chicago Fed's Goolsbee calls inflation persistence disturbing",
+     "source": "Marketplace",
+     "summary": "He backed this week's quarter-point rate rise.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "inspiring",
    "name": "Inspiring",
-   "brief": "Mexico animal law; Thai calf rescue; saved oaks.",
+   "brief": "Sun-heated Himalayan homes; fast job training.",
    "articles": [
     {
      "id": "inspiring-1",
-     "headline": "Mexico passes first national animal welfare law",
-     "source": "Optimist Daily",
-     "summary": "Lawmakers voted 470 to 0 for a law that treats animals, including farmed ones, as sentient.",
-     "pages": 1
+     "headline": "Architect builds Himalayan homes that heat with sunlight",
+     "source": "Reasons to be Cheerful",
+     "summary": "Passive solar design keeps Ladakh homes warm in snow.",
+     "pages": 2
     },
     {
      "id": "inspiring-2",
-     "headline": "Rangers rescue elephant calf from rocky crevice in Thailand",
-     "source": "Good News Network",
-     "summary": "Overnight monitoring led officials to a trapped calf, which was returned to its mother.",
+     "headline": "Montana program trains workers for jobs in months",
+     "source": "Reasons to be Cheerful",
+     "summary": "Short credentials aim to get students into jobs quickly.",
      "pages": 2
-    },
-    {
-     "id": "inspiring-3",
-     "headline": "Lithuanian old-growth oaks saved from logging",
-     "source": "Good News Network",
-     "summary": "A nonprofit raised 150,000 euros in a month to buy the Balbieriskis forest.",
-     "pages": 1
-    },
-    {
-     "id": "inspiring-4",
-     "headline": "Bristol aims to become the UK's first wetland city",
-     "source": "Optimist Daily",
-     "summary": "A five-year trust project plans more than 200 ways to soak up floods and bring back wildlife.",
-     "pages": 2
-    },
-    {
-     "id": "inspiring-5",
-     "headline": "Mexican man rescues two women from canal, again",
-     "source": "Good News Network",
-     "summary": "Francisco Casas pulled a mother and daughter from a submerged car in the canal where he saved two men in 2024.",
-     "pages": 1
     }
    ]
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "2027 session preview; Pomerelle sold; Nampa rescue.",
+   "brief": "Census stance, Medicaid costs, valley snow.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Idaho officials preview 2027 session: tax cuts or investments",
+     "headline": "Idaho attorney general backs census change on noncitizens",
      "source": "Idaho Capital Sun",
-     "summary": "Agencies filed lean budgets as Health and Welfare asks to end Medicaid provider pay cuts.",
+     "summary": "Labrador joins 21 other GOP attorneys general.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "Longtime manager buys Pomerelle ski area",
-     "source": "KIVI",
-     "summary": "Zack Alexander is the first new owner in over 50 years and promises affordable skiing.",
+     "headline": "Ex-Fish and Game commissioner's sentencing moved to Jan. 4",
+     "source": "Idaho Capital Sun",
+     "summary": "The judge stepped aside over an outside conversation.",
      "pages": 1
     },
     {
      "id": "idaho-3",
-     "headline": "Nampa animal rescuer seeks property to expand work",
+     "headline": "State Medicaid spending to keep rising as enrollment falls",
+     "source": "Idaho Capital Sun",
+     "summary": "A KFF survey finds nearly half of states see shortfall risk.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Light snow likely in Treasure Valley on Sunday",
      "source": "KIVI",
-     "summary": "Michelle's Muttley Crew wants agricultural land in Canyon County to house injured animals.",
-     "pages": 2
+     "summary": "Valley totals stay low; mountains could see several inches.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Yellowstone's winter season starts December 15",
+     "source": "Idaho Capital Sun",
+     "summary": "Most roads close to cars; snowcoaches and snowmobiles run.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "gaming",
    "name": "Gaming",
-   "brief": "GTA 6 sweeps The Game Awards; new reveals.",
+   "brief": "Silksong update; Humankind 2 date; Duskbloods.",
    "articles": [
     {
      "id": "gaming-1",
-     "headline": "GTA 6 wins Game of the Year at The Game Awards",
-     "source": "Polygon",
-     "summary": "Rockstar's game won every category it was nominated in except Best Art Direction.",
+     "headline": "Silksong's Sea of Sorrow update tops 250,000 players",
+     "source": "PC Gamer",
+     "summary": "The free update sent the game back into Steam's top 10.",
      "pages": 1
     },
     {
      "id": "gaming-2",
-     "headline": "Resident Evil Veronica set for fall 2027",
-     "source": "PC Gamer",
-     "summary": "Capcom showed a longer trailer and gave a release window for the Code Veronica remake.",
+     "headline": "Humankind 2 sets early access date of March 16",
+     "source": "Rock Paper Shotgun",
+     "summary": "A trailer shows its climate simulation, Mother Nature.",
      "pages": 1
     },
     {
      "id": "gaming-3",
-     "headline": "Injustice 3 revealed for April 2027",
-     "source": "Eurogamer",
-     "summary": "NetherRealm's DC fighting game launches April 27 on PC, PS5, Xbox Series X/S and Switch 2.",
+     "headline": "BioShock remake aims to fully realize Rapture",
+     "source": "PC Gamer",
+     "summary": "Developers say modern tech lifts limits of the 2007 original.",
      "pages": 1
     },
     {
      "id": "gaming-4",
-     "headline": "FromSoftware announces Armored Core: Prisoner's Vigil",
-     "source": "PC Gamer",
-     "summary": "The follow-up to Armored Core 6 arrives in 2027 and includes crossplay multiplayer.",
+     "headline": "The Duskbloods gets March 18 date and Switch 2 bundle",
+     "source": "Eurogamer",
+     "summary": "A limited edition console costs $519.99.",
      "pages": 1
     },
     {
      "id": "gaming-5",
-     "headline": "Star Wars: Knights of the Old Republic remake gets official reveal",
-     "source": "Polygon",
-     "summary": "Saber Interactive's action RPG appeared in a new trailer after a troubled development.",
+     "headline": "Hitman reaches 88 million players",
+     "source": "GamesIndustry.biz",
+     "summary": "IO Interactive targets 100 million with new Elusive Targets.",
      "pages": 1
     }
    ]
