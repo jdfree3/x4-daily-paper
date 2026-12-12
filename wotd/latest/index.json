@@ -1,17 +1,17 @@
 {
- "date": "2026-12-11",
- "weekday": "Friday",
- "word": "pulvillio",
- "pron": "pul-VIL-ee-oh",
- "pos": "noun",
- "definition": "An old word for scented powder, once used to perfume the body, clothes and wigs.",
- "etymology": "From Italian polviglio, from Spanish polvillo, a diminutive of polvo, powder.",
- "image": "portrait-man-powdered-wig",
- "connection": "Powdered wigs were dusted with scented powder, and pulvillio is the old name for that perfumed powder.",
- "generated_at": "2026-12-11T12:24:06Z",
+ "date": "2026-12-12",
+ "weekday": "Saturday",
+ "word": "pomiferous",
+ "pron": "poh-MIF-er-us",
+ "pos": "adjective",
+ "definition": "Bearing pomes, the fleshy fruits of trees such as the apple and the pear.",
+ "etymology": "From the Latin pomifer, fruitbearing, from pomum, fruit, plus -ferous.",
+ "image": "pear-branch",
+ "connection": "A pear is a classic pome, so a pear branch heavy with fruit is pomiferous.",
+ "generated_at": "2026-12-12T12:23:48Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 269,
-  "h": 73
+  "w": 328,
+  "h": 65
  }
 }
