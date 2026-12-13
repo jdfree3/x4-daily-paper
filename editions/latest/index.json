@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-12",
- "weekday": "Saturday",
- "generated_at": "2026-12-12T12:55:00Z",
- "briefing": "The Senate passed a funding bill that averts a shutdown, and a gunman killed one person at a Milwaukee mosque. Ukraine and Russia signaled support for holiday ceasefires. In tech, Google's AI detector now reads C2PA credentials and Ryanair reported a breach. Oil fell to its lowest since August, a 401(k) provider outage reached nine days, and the FDA approved Foundayo for Type 2 diabetes. Inspiring covers sun-heated homes in Ladakh. Idaho's attorney general backed a census change. Silksong's free update drew over 250,000 players.",
+ "date": "2026-12-13",
+ "weekday": "Sunday",
+ "generated_at": "2026-12-13T12:50:30Z",
+ "briefing": "Deadly blasts at a Serbian explosives factory near Belgrade killed 11 and injured more than 1,700. A Milwaukee mosque shooting was ruled a targeted attack, and Belgium's prime minister resigned. AI-linked cyberattacks hit state unemployment and payroll systems, prompting a Maryland emergency. A Principal 401(k) outage disrupted employers, and Lego's owner agreed to buy Merlin Entertainments. Snow arrives in Idaho on Sunday, with about an inch expected in the Treasure Valley. In gaming, 007 First Light passed 5 million sales. Inspiring is not covered today.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Senate averts shutdown; Milwaukee mosque attack.",
+   "brief": "Serbia blasts, Milwaukee mosque attack, Belgium crisis.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Senate passes funding bill, averting shutdown",
+     "headline": "Serbia explosives factory blasts kill 11, injure more than 1,700",
      "source": "BBC",
-     "summary": "An 82-14 vote funds most agencies until March 19.",
+     "summary": "Blasts near Belgrade prompted evacuations and three days of mourning.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Gunman kills one at Milwaukee mosque, police say",
+     "headline": "Milwaukee mosque shooting was a targeted attack, police say",
      "source": "NPR",
-     "summary": "A 19-year-old was shot by an armed bystander.",
+     "summary": "A 19-year-old gunman killed one person before an armed bystander shot him.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Bus strikes kill 20 in Ukraine as ceasefires float",
+     "headline": "Rallies across US honor chef Liang Jie Cai killed in subway attack",
      "source": "BBC",
-     "summary": "Russia and Ukraine back holiday truces after phone calls with Trump.",
+     "summary": "Family called for unity at a Brooklyn vigil as marches spread nationwide.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "US ban on most hemp THC products takes effect",
-     "source": "BBC",
-     "summary": "Gummies, drinks and vapes face a 0.4mg per package limit.",
+     "headline": "Catalan separatist Puigdemont returns to Spain after nine years",
+     "source": "NPR (AP)",
+     "summary": "The former Catalan leader came home after a warrant was withdrawn.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Indonesia elects new vice president",
-     "source": "NPR",
-     "summary": "Agriculture minister chosen as Prabowo consolidates power.",
+     "headline": "Belgian prime minister De Wever resigns after budget talks fail",
+     "source": "BBC",
+     "summary": "King accepted the resignation; De Wever stays on as caretaker.",
      "pages": 2
     }
    ]
@@ -50,104 +50,83 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Google widens AI media checks; breaches mount.",
+   "brief": "AI cyberattacks hit state systems; OpenAI energy data.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Google's SynthID Detector now reads C2PA credentials",
-     "source": "The Verge",
-     "summary": "The tool can now show how media was made and edited.",
+     "headline": "AI-linked cyberattacks hit state payroll and unemployment systems",
+     "source": "NPR",
+     "summary": "Seventeen states took unemployment sites offline; Maryland declared an emergency.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Discord begins testing a Rust-based client",
-     "source": "Ars Technica",
-     "summary": "Phoenix promises faster startup and lighter resource use.",
+     "headline": "Researchers distract AI hacking agents with video games",
+     "source": "The Verge",
+     "summary": "Security firm Tracebit used Tetris, NetHack and others as traps.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Ryanair says data breach hit up to 500,000 passengers",
-     "source": "BBC",
-     "summary": "Gumtree and Wizz Air also report security incidents.",
-     "pages": 1
+     "headline": "OpenAI publishes per-query energy and water figures for ChatGPT",
+     "source": "The Verge",
+     "summary": "The numbers are small per prompt but say little about data center impact.",
+     "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "SpaceX to build 64-foot wall around Mississippi data site",
+     "headline": "Former Anthropic and OpenAI safety staff turn to lawmakers",
      "source": "TechCrunch",
-     "summary": "Neighbors have sued over noise from the power plant.",
+     "summary": "Two ex-employees joined Encode to push for AI safety legislation.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Australia's under-16 social media ban shows modest effect",
-     "source": "NPR",
-     "summary": "Account use among kids 10 to 15 fell to about 42 percent.",
-     "pages": 1
+     "headline": "Google reportedly pauses work with AI data labeler Mercor",
+     "source": "TechCrunch",
+     "summary": "The report follows a dispute over claims about Chinese customers.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business",
-   "brief": "401(k) outage drags on; oil hits Aug low.",
+   "brief": "Principal 401(k) outage; Lego owner buys Merlin.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Millions locked out of Principal retirement accounts",
-     "source": "NPR",
-     "summary": "The 401(k) outage is in its ninth day.",
+     "headline": "Principal 401(k) outage disrupts employers including American Express",
+     "source": "CNBC",
+     "summary": "Multiday outage has locked some workers out of retirement accounts.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "FDA approves Lilly's Foundayo pill for Type 2 diabetes",
-     "source": "CNBC",
-     "summary": "The GLP-1 pill was cleared for weight loss in April.",
-     "pages": 1
+     "headline": "Lego owner Kirkbi agrees to take full control of Merlin Entertainments",
+     "source": "BBC",
+     "summary": "Deal covers Alton Towers, Legoland, Warwick Castle and Thorpe Park.",
+     "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Oil falls to lowest since August on Iran peace hopes",
-     "source": "BBC",
-     "summary": "Brent dropped as much as 6 percent to below $85.",
-     "pages": 1
+     "headline": "Federal limits on hemp-derived THC take effect",
+     "source": "CNBC",
+     "summary": "The ban hits many THC drinks and gummies sold outside dispensaries.",
+     "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Nissan to invest $1.4 billion in US plants",
+     "headline": "Manheim says it is not worried about Carvana and online rivals",
      "source": "CNBC",
-     "summary": "The plan adds about 1,500 jobs and new hybrid models.",
-     "pages": 1
+     "summary": "The largest US wholesale car auction leans on scale and physical sites.",
+     "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Chicago Fed's Goolsbee calls inflation persistence disturbing",
-     "source": "Marketplace",
-     "summary": "He backed this week's quarter-point rate rise.",
-     "pages": 2
-    }
-   ]
-  },
-  {
-   "id": "inspiring",
-   "name": "Inspiring",
-   "brief": "Sun-heated Himalayan homes; fast job training.",
-   "articles": [
-    {
-     "id": "inspiring-1",
-     "headline": "Architect builds Himalayan homes that heat with sunlight",
-     "source": "Reasons to be Cheerful",
-     "summary": "Passive solar design keeps Ladakh homes warm in snow.",
-     "pages": 2
-    },
-    {
-     "id": "inspiring-2",
-     "headline": "Montana program trains workers for jobs in months",
-     "source": "Reasons to be Cheerful",
-     "summary": "Short credentials aim to get students into jobs quickly.",
+     "headline": "Last-mile delivery firms gain ground as retailers diversify carriers",
+     "source": "CNBC",
+     "summary": "Retailers are shifting some volume away from FedEx and UPS.",
      "pages": 2
     }
    ]
@@ -155,84 +134,70 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Census stance, Medicaid costs, valley snow.",
+   "brief": "Snow arrives Sunday; ISU rural health training.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Idaho attorney general backs census change on noncitizens",
-     "source": "Idaho Capital Sun",
-     "summary": "Labrador joins 21 other GOP attorneys general.",
+     "headline": "Winter weather arrives in Idaho on Sunday",
+     "source": "KIVI",
+     "summary": "Treasure Valley may see its first stick of snow, about an inch.",
      "pages": 2
     },
     {
      "id": "idaho-2",
-     "headline": "Ex-Fish and Game commissioner's sentencing moved to Jan. 4",
+     "headline": "ISU uses rural health funds to expand training closer to home",
      "source": "Idaho Capital Sun",
-     "summary": "The judge stepped aside over an outside conversation.",
-     "pages": 1
+     "summary": "Idaho State University plans programs for rural nursing and medical staff.",
+     "pages": 2
     },
     {
      "id": "idaho-3",
-     "headline": "State Medicaid spending to keep rising as enrollment falls",
-     "source": "Idaho Capital Sun",
-     "summary": "A KFF survey finds nearly half of states see shortfall risk.",
-     "pages": 1
-    },
-    {
-     "id": "idaho-4",
-     "headline": "Light snow likely in Treasure Valley on Sunday",
-     "source": "KIVI",
-     "summary": "Valley totals stay low; mountains could see several inches.",
-     "pages": 1
-    },
-    {
-     "id": "idaho-5",
-     "headline": "Yellowstone's winter season starts December 15",
-     "source": "Idaho Capital Sun",
-     "summary": "Most roads close to cars; snowcoaches and snowmobiles run.",
-     "pages": 1
+     "headline": "Nez Perce wildlife commissioner studies bison and traditional knowledge",
+     "source": "Boise State Public Radio",
+     "summary": "A University of Idaho student blends tribal teachings with research.",
+     "pages": 2
     }
    ]
   },
   {
    "id": "gaming",
    "name": "Gaming",
-   "brief": "Silksong update; Humankind 2 date; Duskbloods.",
+   "brief": "007 First Light tops 5M; Cyberpunk credits modders.",
    "articles": [
     {
      "id": "gaming-1",
-     "headline": "Silksong's Sea of Sorrow update tops 250,000 players",
-     "source": "PC Gamer",
-     "summary": "The free update sent the game back into Steam's top 10.",
-     "pages": 1
+     "headline": "Cyberpunk 2077 patch 2.51 credits 18 community modders",
+     "source": "Eurogamer",
+     "summary": "CD Projekt Red honored modders who built tools and documentation.",
+     "pages": 2
     },
     {
      "id": "gaming-2",
-     "headline": "Humankind 2 sets early access date of March 16",
-     "source": "Rock Paper Shotgun",
-     "summary": "A trailer shows its climate simulation, Mother Nature.",
-     "pages": 1
+     "headline": "Crimson Desert patch 2.07 raises Greymane hires to 100",
+     "source": "Eurogamer",
+     "summary": "The update also adds wedding guests and housing changes.",
+     "pages": 2
     },
     {
      "id": "gaming-3",
-     "headline": "BioShock remake aims to fully realize Rapture",
-     "source": "PC Gamer",
-     "summary": "Developers say modern tech lifts limits of the 2007 original.",
-     "pages": 1
+     "headline": "007 First Light passes 5 million copies sold",
+     "source": "Eurogamer",
+     "summary": "IO Interactive says the Bond game is its fastest-selling title.",
+     "pages": 2
     },
     {
      "id": "gaming-4",
-     "headline": "The Duskbloods gets March 18 date and Switch 2 bundle",
-     "source": "Eurogamer",
-     "summary": "A limited edition console costs $519.99.",
-     "pages": 1
+     "headline": "Bungie details new Marathon PvP modes and March update",
+     "source": "Rock Paper Shotgun",
+     "summary": "Free-for-all, Deadeye and Bring Your Own Gear modes are planned.",
+     "pages": 2
     },
     {
      "id": "gaming-5",
-     "headline": "Hitman reaches 88 million players",
-     "source": "GamesIndustry.biz",
-     "summary": "IO Interactive targets 100 million with new Elusive Targets.",
-     "pages": 1
+     "headline": "Probably Stolen gets its first major update, The Junker",
+     "source": "Rock Paper Shotgun",
+     "summary": "The update adds a new starting scenario, recycling and crafting.",
+     "pages": 2
     }
    ]
   }

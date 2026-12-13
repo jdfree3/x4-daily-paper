@@ -1,1 +1,2 @@
-Inspiring section thin (2 of 5): feeds only had 5 items, most were tips or repeats of earlier stories, and Good News Network and Positive News returned nothing usable. Add feeds or fetch domains for more uplifting sources.
+Inspiring not covered: feeds had only 2 items (a podcast transcript and a houseplant tip), Good News Network and Positive News returned nothing usable, and seed pages could not be fetched without provenance.
+Idaho thin (3 of 5): Idaho Capital Sun items were mostly national wire stories without an Idaho angle, and the Statesman and Idaho Press feeds failed. Add more Idaho sources to config.json.

@@ -1,0 +1,205 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-13",
+ "weekday": "Sunday",
+ "generated_at": "2026-12-13T12:50:30Z",
+ "briefing": "Deadly blasts at a Serbian explosives factory near Belgrade killed 11 and injured more than 1,700. A Milwaukee mosque shooting was ruled a targeted attack, and Belgium's prime minister resigned. AI-linked cyberattacks hit state unemployment and payroll systems, prompting a Maryland emergency. A Principal 401(k) outage disrupted employers, and Lego's owner agreed to buy Merlin Entertainments. Snow arrives in Idaho on Sunday, with about an inch expected in the Treasure Valley. In gaming, 007 First Light passed 5 million sales. Inspiring is not covered today.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Serbia blasts, Milwaukee mosque attack, Belgium crisis.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Serbia explosives factory blasts kill 11, injure more than 1,700",
+     "source": "BBC",
+     "summary": "Blasts near Belgrade prompted evacuations and three days of mourning.",
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Milwaukee mosque shooting was a targeted attack, police say",
+     "source": "NPR",
+     "summary": "A 19-year-old gunman killed one person before an armed bystander shot him.",
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "Rallies across US honor chef Liang Jie Cai killed in subway attack",
+     "source": "BBC",
+     "summary": "Family called for unity at a Brooklyn vigil as marches spread nationwide.",
+     "pages": 2
+    },
+    {
+     "id": "world-4",
+     "headline": "Catalan separatist Puigdemont returns to Spain after nine years",
+     "source": "NPR (AP)",
+     "summary": "The former Catalan leader came home after a warrant was withdrawn.",
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "Belgian prime minister De Wever resigns after budget talks fail",
+     "source": "BBC",
+     "summary": "King accepted the resignation; De Wever stays on as caretaker.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "AI cyberattacks hit state systems; OpenAI energy data.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "AI-linked cyberattacks hit state payroll and unemployment systems",
+     "source": "NPR",
+     "summary": "Seventeen states took unemployment sites offline; Maryland declared an emergency.",
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "Researchers distract AI hacking agents with video games",
+     "source": "The Verge",
+     "summary": "Security firm Tracebit used Tetris, NetHack and others as traps.",
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "OpenAI publishes per-query energy and water figures for ChatGPT",
+     "source": "The Verge",
+     "summary": "The numbers are small per prompt but say little about data center impact.",
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Former Anthropic and OpenAI safety staff turn to lawmakers",
+     "source": "TechCrunch",
+     "summary": "Two ex-employees joined Encode to push for AI safety legislation.",
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "Google reportedly pauses work with AI data labeler Mercor",
+     "source": "TechCrunch",
+     "summary": "The report follows a dispute over claims about Chinese customers.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Principal 401(k) outage; Lego owner buys Merlin.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Principal 401(k) outage disrupts employers including American Express",
+     "source": "CNBC",
+     "summary": "Multiday outage has locked some workers out of retirement accounts.",
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Lego owner Kirkbi agrees to take full control of Merlin Entertainments",
+     "source": "BBC",
+     "summary": "Deal covers Alton Towers, Legoland, Warwick Castle and Thorpe Park.",
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Federal limits on hemp-derived THC take effect",
+     "source": "CNBC",
+     "summary": "The ban hits many THC drinks and gummies sold outside dispensaries.",
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Manheim says it is not worried about Carvana and online rivals",
+     "source": "CNBC",
+     "summary": "The largest US wholesale car auction leans on scale and physical sites.",
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "Last-mile delivery firms gain ground as retailers diversify carriers",
+     "source": "CNBC",
+     "summary": "Retailers are shifting some volume away from FedEx and UPS.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Snow arrives Sunday; ISU rural health training.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Winter weather arrives in Idaho on Sunday",
+     "source": "KIVI",
+     "summary": "Treasure Valley may see its first stick of snow, about an inch.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "ISU uses rural health funds to expand training closer to home",
+     "source": "Idaho Capital Sun",
+     "summary": "Idaho State University plans programs for rural nursing and medical staff.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Nez Perce wildlife commissioner studies bison and traditional knowledge",
+     "source": "Boise State Public Radio",
+     "summary": "A University of Idaho student blends tribal teachings with research.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "007 First Light tops 5M; Cyberpunk credits modders.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Cyberpunk 2077 patch 2.51 credits 18 community modders",
+     "source": "Eurogamer",
+     "summary": "CD Projekt Red honored modders who built tools and documentation.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Crimson Desert patch 2.07 raises Greymane hires to 100",
+     "source": "Eurogamer",
+     "summary": "The update also adds wedding guests and housing changes.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "007 First Light passes 5 million copies sold",
+     "source": "Eurogamer",
+     "summary": "IO Interactive says the Bond game is its fastest-selling title.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Bungie details new Marathon PvP modes and March update",
+     "source": "Rock Paper Shotgun",
+     "summary": "Free-for-all, Deadeye and Bring Your Own Gear modes are planned.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Probably Stolen gets its first major update, The Junker",
+     "source": "Rock Paper Shotgun",
+     "summary": "The update adds a new starting scenario, recycling and crafting.",
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}
