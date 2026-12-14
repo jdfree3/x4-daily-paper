@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-13",
- "weekday": "Sunday",
- "generated_at": "2026-12-13T12:50:30Z",
- "briefing": "Deadly blasts at a Serbian explosives factory near Belgrade killed 11 and injured more than 1,700. A Milwaukee mosque shooting was ruled a targeted attack, and Belgium's prime minister resigned. AI-linked cyberattacks hit state unemployment and payroll systems, prompting a Maryland emergency. A Principal 401(k) outage disrupted employers, and Lego's owner agreed to buy Merlin Entertainments. Snow arrives in Idaho on Sunday, with about an inch expected in the Treasure Valley. In gaming, 007 First Light passed 5 million sales. Inspiring is not covered today.",
+ "date": "2026-12-14",
+ "weekday": "Monday",
+ "generated_at": "2026-12-14T12:50:07Z",
+ "briefing": "A magnitude 5.8 earthquake in Gansu, China killed at least 16, and former Canadian PM Paul Martin died at 88. Republicans won the last two House seats, leaving Democrats a 260-175 majority. In tech, Anthropic's survey found safer AI is users' top request, and Google released Nano Banana 3. Canada and India concluded talks to cut tariffs on 95 percent of trade. Eve Online's maker confirmed a data breach, and The Witcher 4 passed 1 million wishlists. Inspiring and Idaho are not covered today.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Serbia blasts, Milwaukee mosque attack, Belgium crisis.",
+   "brief": "Quake kills 16 in China; Paul Martin dies.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Serbia explosives factory blasts kill 11, injure more than 1,700",
+     "headline": "Earthquake in China's Gansu province kills at least 16",
      "source": "BBC",
-     "summary": "Blasts near Belgrade prompted evacuations and three days of mourning.",
+     "summary": "A magnitude 5.8 quake hit Huining county early Monday; more than 60 are hurt.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Milwaukee mosque shooting was a targeted attack, police say",
-     "source": "NPR",
-     "summary": "A 19-year-old gunman killed one person before an armed bystander shot him.",
+     "headline": "Former Canadian PM Paul Martin dies at 88",
+     "source": "BBC",
+     "summary": "Martin led Canada from 2003 to 2006 after years as finance minister.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Rallies across US honor chef Liang Jie Cai killed in subway attack",
+     "headline": "Republicans win last two House seats in Louisiana runoffs",
      "source": "BBC",
-     "summary": "Family called for unity at a Brooklyn vigil as marches spread nationwide.",
+     "summary": "Democrats finish the midterms with a 260-175 House majority.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "Catalan separatist Puigdemont returns to Spain after nine years",
-     "source": "NPR (AP)",
-     "summary": "The former Catalan leader came home after a warrant was withdrawn.",
+     "headline": "Pope Leo names seven new cardinals, including New York archbishop",
+     "source": "NPR",
+     "summary": "They are the first cardinals Leo has created since becoming pope.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Belgian prime minister De Wever resigns after budget talks fail",
-     "source": "BBC",
-     "summary": "King accepted the resignation; De Wever stays on as caretaker.",
+     "headline": "Judge blocks Trump plan to rebuild DC public golf course",
+     "source": "NPR",
+     "summary": "A preliminary injunction keeps East Potomac Golf Course open to the public.",
      "pages": 2
     }
    ]
@@ -50,41 +50,41 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "AI cyberattacks hit state systems; OpenAI energy data.",
+   "brief": "AI agent languages; Anthropic user survey.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "AI-linked cyberattacks hit state payroll and unemployment systems",
+     "headline": "MIT expert on AI agents and their 'neuralese' languages",
      "source": "NPR",
-     "summary": "Seventeen states took unemployment sites offline; Maryland declared an emergency.",
+     "summary": "Should humans worry that AI agents talk in ways we cannot read?",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Researchers distract AI hacking agents with video games",
-     "source": "The Verge",
-     "summary": "Security firm Tracebit used Tetris, NetHack and others as traps.",
+     "headline": "Anthropic survey: Claude users most want safer AI",
+     "source": "TechCrunch",
+     "summary": "Anthropic asked 490,074 Claude users what they want from the company.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "OpenAI publishes per-query energy and water figures for ChatGPT",
-     "source": "The Verge",
-     "summary": "The numbers are small per prompt but say little about data center impact.",
+     "headline": "Nonprofit C4ADS says Megaspeed is 'tip of the iceberg'",
+     "source": "TechCrunch",
+     "summary": "The group that traced Megaspeed's ownership says chip diversion runs deeper.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Former Anthropic and OpenAI safety staff turn to lawmakers",
-     "source": "TechCrunch",
-     "summary": "Two ex-employees joined Encode to push for AI safety legislation.",
+     "headline": "Wired tests Google's Nano Banana 3 image editor",
+     "source": "Wired",
+     "summary": "Google's new model focuses on precise edits to real and generated images.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Google reportedly pauses work with AI data labeler Mercor",
-     "source": "TechCrunch",
-     "summary": "The report follows a dispute over claims about Chinese customers.",
+     "headline": "Architects say data centers need better design",
+     "source": "NPR",
+     "summary": "Critics call the faceless buildings architectural failures and want change.",
      "pages": 2
     }
    ]
@@ -92,69 +92,41 @@
   {
    "id": "biz",
    "name": "Business",
-   "brief": "Principal 401(k) outage; Lego owner buys Merlin.",
+   "brief": "Canada-India trade deal; AI holiday shopping.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Principal 401(k) outage disrupts employers including American Express",
+     "headline": "Shoppers turn to AI tools for holiday gift ideas",
      "source": "CNBC",
-     "summary": "Multiday outage has locked some workers out of retirement accounts.",
+     "summary": "Salesforce says AI users spent 27 percent more at checkout.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Lego owner Kirkbi agrees to take full control of Merlin Entertainments",
-     "source": "BBC",
-     "summary": "Deal covers Alton Towers, Legoland, Warwick Castle and Thorpe Park.",
+     "headline": "Resale prices surge for 'Avengers' and 'Dune' tickets",
+     "source": "CNBC",
+     "summary": "Some opening tickets are listed for $100 to $300 a seat.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Federal limits on hemp-derived THC take effect",
-     "source": "CNBC",
-     "summary": "The ban hits many THC drinks and gummies sold outside dispensaries.",
+     "headline": "Raimondo says chip deal with China risks US AI lead",
+     "source": "NPR",
+     "summary": "Former Commerce chief criticizes Nvidia's China chip sales arrangement.",
      "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Manheim says it is not worried about Carvana and online rivals",
-     "source": "CNBC",
-     "summary": "The largest US wholesale car auction leans on scale and physical sites.",
+     "headline": "Canada and India conclude trade talks to cut most tariffs",
+     "source": "BBC",
+     "summary": "Tariffs would fall on 95 percent of goods and services traded.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Last-mile delivery firms gain ground as retailers diversify carriers",
-     "source": "CNBC",
-     "summary": "Retailers are shifting some volume away from FedEx and UPS.",
-     "pages": 2
-    }
-   ]
-  },
-  {
-   "id": "idaho",
-   "name": "Idaho",
-   "brief": "Snow arrives Sunday; ISU rural health training.",
-   "articles": [
-    {
-     "id": "idaho-1",
-     "headline": "Winter weather arrives in Idaho on Sunday",
-     "source": "KIVI",
-     "summary": "Treasure Valley may see its first stick of snow, about an inch.",
-     "pages": 2
-    },
-    {
-     "id": "idaho-2",
-     "headline": "ISU uses rural health funds to expand training closer to home",
-     "source": "Idaho Capital Sun",
-     "summary": "Idaho State University plans programs for rural nursing and medical staff.",
-     "pages": 2
-    },
-    {
-     "id": "idaho-3",
-     "headline": "Nez Perce wildlife commissioner studies bison and traditional knowledge",
-     "source": "Boise State Public Radio",
-     "summary": "A University of Idaho student blends tribal teachings with research.",
+     "headline": "Indian banks warned about AI-powered cyberattacks",
+     "source": "BBC",
+     "summary": "Customers ask whether banks can withstand AI-enabled fraud.",
      "pages": 2
     }
    ]
@@ -162,42 +134,42 @@
   {
    "id": "gaming",
    "name": "Gaming",
-   "brief": "007 First Light tops 5M; Cyberpunk credits modders.",
+   "brief": "Eve Online breach; Witcher 4 hits 1M wishlists.",
    "articles": [
     {
      "id": "gaming-1",
-     "headline": "Cyberpunk 2077 patch 2.51 credits 18 community modders",
+     "headline": "Eve Online maker confirms player data breach",
      "source": "Eurogamer",
-     "summary": "CD Projekt Red honored modders who built tools and documentation.",
+     "summary": "Emails, usernames and character names were exposed; passwords were not.",
      "pages": 2
     },
     {
      "id": "gaming-2",
-     "headline": "Crimson Desert patch 2.07 raises Greymane hires to 100",
+     "headline": "The Witcher 4 passes 1 million wishlists in under a day",
      "source": "Eurogamer",
-     "summary": "The update also adds wedding guests and housing changes.",
-     "pages": 2
+     "summary": "CD Projekt Red marks the milestone after its Game Awards trailer.",
+     "pages": 1
     },
     {
      "id": "gaming-3",
-     "headline": "007 First Light passes 5 million copies sold",
+     "headline": "Sega asks fans to vote on classic series for 2027",
      "source": "Eurogamer",
-     "summary": "IO Interactive says the Bond game is its fastest-selling title.",
-     "pages": 2
+     "summary": "Thirty-six series are on the ballot for Sega Universe's 2027 focus.",
+     "pages": 1
     },
     {
      "id": "gaming-4",
-     "headline": "Bungie details new Marathon PvP modes and March update",
-     "source": "Rock Paper Shotgun",
-     "summary": "Free-for-all, Deadeye and Bring Your Own Gear modes are planned.",
+     "headline": "Phasmophobia's last 2026 update reworks 42 Edgefield Road",
+     "source": "Eurogamer",
+     "summary": "The patch adds 50 cosmetics and brings Krampus back for Winter's Jest.",
      "pages": 2
     },
     {
      "id": "gaming-5",
-     "headline": "Probably Stolen gets its first major update, The Junker",
-     "source": "Rock Paper Shotgun",
-     "summary": "The update adds a new starting scenario, recycling and crafting.",
-     "pages": 2
+     "headline": "Fortnite to add Doctor Doom event tied to Avengers: Doomsday",
+     "source": "Polygon",
+     "summary": "Epic and Marvel unveiled a new teaser and a limited-time mode.",
+     "pages": 1
     }
    ]
   }
