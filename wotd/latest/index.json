@@ -1,17 +1,17 @@
 {
- "date": "2026-12-14",
- "weekday": "Monday",
- "word": "scend",
- "pron": "SEND",
+ "date": "2026-12-15",
+ "weekday": "Tuesday",
+ "word": "hibernaculum",
+ "pron": "hy-bur-NAK-yuh-lum",
  "pos": "noun",
- "definition": "The upward heave of a wave, or the rising surge of a ship as it pitches.",
- "etymology": "Perhaps short for ascend.",
- "image": "sailing-ship",
- "connection": "A sailing ship in a swell rides each scend, the lift of a wave beneath its hull.",
- "generated_at": "2026-12-14T12:23:51Z",
+ "definition": "A shelter, such as a den or cave, where an animal spends the winter in dormancy.",
+ "etymology": "From the Latin hibernaculum, winter quarters.",
+ "image": "bear-sitting",
+ "connection": "A bear passes the winter asleep in a den, which is exactly what a hibernaculum is.",
+ "generated_at": "2026-12-15T12:23:56Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 192,
-  "h": 73
+  "w": 326,
+  "h": 53
  }
 }
