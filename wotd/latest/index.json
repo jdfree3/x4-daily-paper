@@ -1,17 +1,17 @@
 {
- "date": "2026-12-15",
- "weekday": "Tuesday",
- "word": "hibernaculum",
- "pron": "hy-bur-NAK-yuh-lum",
+ "date": "2026-12-16",
+ "weekday": "Wednesday",
+ "word": "balaenoid",
+ "pron": "BAL-uh-noyd",
  "pos": "noun",
- "definition": "A shelter, such as a den or cave, where an animal spends the winter in dormancy.",
- "etymology": "From the Latin hibernaculum, winter quarters.",
- "image": "bear-sitting",
- "connection": "A bear passes the winter asleep in a den, which is exactly what a hibernaculum is.",
- "generated_at": "2026-12-15T12:23:56Z",
+ "definition": "A baleen whale, meaning any whale that strains food through whalebone plates instead of having teeth.",
+ "etymology": "From New Latin Balaenoidea, a group name for whalebone whales.",
+ "image": "humpback-whale",
+ "connection": "The humpback is a baleen whale, exactly what balaenoid names, and the word is built on Latin balaena, whale.",
+ "generated_at": "2026-12-16T12:29:06Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 326,
-  "h": 53
+  "w": 322,
+  "h": 73
  }
 }
