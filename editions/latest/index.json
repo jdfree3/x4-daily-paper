@@ -1,202 +1,216 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-15",
- "weekday": "Tuesday",
- "generated_at": "2026-12-15T12:55:00Z",
- "briefing": "The Supreme Court left Ten Commandments school laws in place, and a judge dismissed the Comey leak case. Kodiak began driverless freight runs for Ikea in Texas, and Oracle said its AI build-out is funded through 2030. Stellantis will idle North American plants and its stock hit a record low. Reasons to be Cheerful profiled a startup turning food waste into soap ingredients. Boise trustees kept school start times, and Idaho lawmakers eye license plate cameras. Nintendo will tighten eShop rules in January, and Larian will show Divinity gameplay in April.",
+ "date": "2026-12-16",
+ "weekday": "Wednesday",
+ "generated_at": "2026-12-16T12:55:00Z",
+ "briefing": "Trump closed the G20 in Miami saying Putin wants a deal, and a federal agent was charged with murder in the Alex Pretti killing. The FDA approved the first multi-cancer blood test, and EU governments approved Tesla's assisted driving. UnitedHealth raised its 2026 profit outlook while Pfizer forecast lower 2027 sales. A teen cancer survivor used his Make-A-Wish to feed the homeless. Idaho Democrats said affordability will lead their 2027 agenda. World of Warcraft dropped its eight-week patch cadence.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Ten Commandments laws stand; Comey case tossed.",
+   "brief": "G20 closes in Miami; Pretti agent charged; POW swap.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Supreme Court leaves Ten Commandments school laws in place",
-     "source": "NPR",
-     "summary": "The justices gave no explanation and noted no dissents on Texas and Louisiana.",
+     "headline": "Trump closes G20 in Miami, says Putin wants a deal",
+     "source": "BBC",
+     "summary": "The summit ended with sharp splits between Washington and allies over Ukraine.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Judge dismisses classified leak case against James Comey",
-     "source": "BBC",
-     "summary": "The ruling found the Justice Department missed a 10-year deadline.",
+     "headline": "Supreme Court rejects teen's bid to bar trans athletes",
+     "source": "NPR",
+     "summary": "Seven justices turned down a Washington wrestler's request without explanation.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "Trump says Ukraine war takes two after Putin speaks to G20",
+     "headline": "Federal agent charged with murder in Alex Pretti killing",
      "source": "BBC",
-     "summary": "Trump told reporters Zelensky must also work on a deal; Europeans blamed Putin.",
-     "pages": 2
+     "summary": "Minnesota prosecutors charged agent Jesus Ochoa; the US says it is a federal matter.",
+     "pages": 1
     },
     {
      "id": "world-4",
-     "headline": "Brazil's Chief Raoni, Amazon defender, dies at about 94",
-     "source": "NPR",
-     "summary": "The Kayapo leader became one of the world's best-known rainforest advocates.",
-     "pages": 2
+     "headline": "Russia and Ukraine begin largest prisoner swap of the war",
+     "source": "BBC",
+     "summary": "500 people on each side were freed Tuesday; more than 3,000 are due in total.",
+     "pages": 1
     },
     {
      "id": "world-5",
-     "headline": "More than 50 miners trapped in West Bengal coal mine",
+     "headline": "Trump to answer questions under oath in BBC lawsuit",
      "source": "BBC",
-     "summary": "Rescuers face toxic gases; two company officials have been arrested.",
-     "pages": 2
+     "summary": "A deposition is set for January 19 and 20 in his $10bn defamation case.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Driverless Ikea trucks; Windows flaw hits US sites.",
+   "brief": "FDA OKs cancer blood test; Tesla assisted driving in EU.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Kodiak starts driverless freight runs for Ikea in Texas",
-     "source": "TechCrunch",
-     "summary": "One truck now hauls Ikea goods on I-45 with no human safety operator.",
+     "headline": "FDA approves first multi-cancer blood test, experts wary",
+     "source": "Ars Technica",
+     "summary": "Grail's Galleri is approved for people 50 and older despite weak trial data.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "Attacks on critical Windows web server flaw keep spreading",
-     "source": "Ars Technica",
-     "summary": "Researchers found about 90 US government sites infected over the weekend.",
-     "pages": 2
+     "headline": "New York Times signs AI licensing deal with Google",
+     "source": "The Verge",
+     "summary": "The multiyear deal lets Google train on and excerpt Times articles.",
+     "pages": 1
     },
     {
      "id": "tech-3",
-     "headline": "Oracle says AI build-out is fully funded through fiscal 2030",
-     "source": "TechCrunch",
-     "summary": "Revenue rose 38 percent, but a key backlog figure fell short of forecasts.",
+     "headline": "EU governments approve Tesla's assisted driving system",
+     "source": "BBC",
+     "summary": "The system is renamed Tesla Assisted Driving in Europe; safety groups object.",
      "pages": 1
     },
     {
      "id": "tech-4",
-     "headline": "Perplexity raises at $35 billion valuation, Nvidia joins",
+     "headline": "Allstate says outage was caused by AI-driven cyberattacks",
      "source": "TechCrunch",
-     "summary": "The CEO did not disclose the size of the round.",
+     "summary": "An SEC filing links the insurer's November outage to attacks it believes used AI.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "UK prime minister warns dangerous AI incident could be weeks away",
-     "source": "BBC",
-     "summary": "Andy Burnham raised AI guardrails with G20 leaders and tech executives.",
-     "pages": 2
+     "headline": "Goodfire raises $200M at $2.1B valuation",
+     "source": "TechCrunch",
+     "summary": "The AI interpretability startup is one of OpenAI's safety auditors.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "biz",
    "name": "Business",
-   "brief": "Stellantis idles plants; Boeing cuts 835 jobs.",
+   "brief": "UnitedHealth and Pfizer outlooks; GM names new president.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Stellantis to idle North American plants, stock hits record low",
+     "headline": "UnitedHealth gives mixed 2027 outlook amid turnaround",
      "source": "CNBC",
-     "summary": "Nine sites will stop for one to eight weeks to cut inventories.",
-     "pages": 2
+     "summary": "It raised 2026 profit guidance but sees 2027 revenue below forecasts.",
+     "pages": 1
     },
     {
      "id": "biz-2",
-     "headline": "Boeing to lay off about 835 workers in Washington state",
+     "headline": "Pfizer forecasts lower 2027 sales on patent losses",
      "source": "CNBC",
-     "summary": "Most cuts start Feb. 12; a GE engine problem may delay the 777-9.",
-     "pages": 2
+     "summary": "A $5 billion hit from expiring patents leads to a soft outlook.",
+     "pages": 1
     },
     {
      "id": "biz-3",
-     "headline": "US signs interim trade deals with India and Vietnam at G20",
-     "source": "BBC",
-     "summary": "Both deals include Boeing aircraft purchases; few details were released.",
+     "headline": "GM names Sterling Anderson president amid CEO talk",
+     "source": "CNBC",
+     "summary": "Mark Reuss becomes vice chair; changes take effect January 11.",
      "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Trump Media shareholders vote to merge with fusion firm TAE",
-     "source": "NPR",
-     "summary": "The deal pairs a social media firm with a developer that has no working reactor.",
+     "headline": "Airbus expands A350 fuselage plant in North Carolina",
+     "source": "CNBC",
+     "summary": "A 365,000 sq ft expansion in Kinston will add 300 jobs.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "UK car finance compensation scheme abandoned",
-     "source": "BBC",
-     "summary": "The FCA admitted data errors; drivers must now claim from lenders.",
-     "pages": 2
+     "headline": "Wholesale inflation stays high as data centers lift prices",
+     "source": "Marketplace",
+     "summary": "November producer prices fell 0.1% on the month but rose 5.7% from a year ago.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "inspiring",
    "name": "Inspiring",
-   "brief": "Food waste soap; food-based classes; Australia law.",
+   "brief": "Teen gives his wish away; tobacco makes chemo drug.",
    "articles": [
     {
      "id": "inspiring-1",
-     "headline": "Young scientist turns food waste into plant-based soap ingredients",
-     "source": "Reasons to be Cheerful",
-     "summary": "Nivatha Balendra's startup makes cleaning agents without palm oil or petroleum.",
+     "headline": "Teen cancer survivor uses his wish to feed the homeless",
+     "source": "Good News Network",
+     "summary": "Jude Baker, 14, gave supplies and meals to more than 300 people.",
      "pages": 2
     },
     {
      "id": "inspiring-2",
-     "headline": "Teachers bring food into classrooms to make lessons stick",
-     "source": "Reasons to be Cheerful",
-     "summary": "Food education is spreading beyond home economics into science and math.",
-     "pages": 2
+     "headline": "Scientists get a tobacco relative to make a chemo drug",
+     "source": "Good News Network",
+     "summary": "Danish researchers raised paclitaxel output more than 500-fold.",
+     "pages": 1
     },
     {
      "id": "inspiring-3",
-     "headline": "Australia passes law making platforms responsible for online safety",
+     "headline": "Archaeologists find untouched Maya tombs in Guatemala",
+     "source": "Good News Network",
+     "summary": "Looters' tunnels led the team to two tombs and a possible tortilla griddle.",
+     "pages": 1
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Maldives confirms a rare manta ray nursery",
      "source": "Optimist Daily",
-     "summary": "The Digital Duty of Care takes effect in a year, with steep fines.",
-     "pages": 2
+     "summary": "Maamunagau Lagoon is only the sixth recognized nursery worldwide.",
+     "pages": 1
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "Hawaii ridge once slated for a resort becomes a preserve",
+     "source": "Good News Network",
+     "summary": "A $91.9 million gift protects 122 acres above Hanalei Bay.",
+     "pages": 1
     }
    ]
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Boise keeps school hours; Flock cameras eyed.",
+   "brief": "Democrats target affordability; Meridian subdivision.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Boise school board keeps current start times",
+     "headline": "Meridian panel urges denial of Bridgepoint subdivision",
      "source": "KIVI",
-     "summary": "Trustees dropped a plan to start high schools later and elementary earlier.",
-     "pages": 2
+     "summary": "Neighbors cite traffic and schools; city council has the final say.",
+     "pages": 1
     },
     {
      "id": "idaho-2",
-     "headline": "Cold front brings rain, snow and gusts to southwest Idaho",
-     "source": "KIVI",
-     "summary": "Winds could gust 30 to 40 mph Tuesday; more snow is possible Thursday.",
-     "pages": 2
+     "headline": "Idaho Democrats make affordability a 2027 priority",
+     "source": "Idaho Capital Sun",
+     "summary": "The party, which gained six seats in November, outlined its agenda.",
+     "pages": 1
     },
     {
      "id": "idaho-3",
-     "headline": "Lawmakers likely to take up license plate cameras in 2027",
+     "headline": "Ex-Fish and Game commissioner's wife approached judge",
      "source": "Idaho Capital Sun",
-     "summary": "Sen. Tammy Nichols wants guardrails; a citizen group wants a full ban.",
-     "pages": 2
+     "summary": "The judge recused himself and the Harshbarger sentencing was reset.",
+     "pages": 1
     },
     {
      "id": "idaho-4",
-     "headline": "Idaho may require more autopsies under 2027 bill",
+     "headline": "Idaho lawmakers weigh future of private school tax credit",
      "source": "Idaho Capital Sun",
-     "summary": "A state audit found Idaho has the lowest autopsy rate for homicides.",
+     "summary": "The first $50 million round has been awarded; views split on next steps.",
      "pages": 2
     },
     {
      "id": "idaho-5",
-     "headline": "Your Health Idaho open enrollment ends Tuesday night",
+     "headline": "Fix Our Forests Act added to federal defense bill",
      "source": "Idaho Capital Sun",
-     "summary": "Coverage for new plans starts Jan. 1.",
+     "summary": "The wildfire measure rides on a $1.15 trillion defense spending bill.",
      "pages": 1
     }
    ]
@@ -204,42 +218,42 @@
   {
    "id": "gaming",
    "name": "Gaming",
-   "brief": "Nintendo eShop rules; Divinity gameplay in April.",
+   "brief": "WoW ends 8-week patches; nWay studio closes.",
    "articles": [
     {
      "id": "gaming-1",
-     "headline": "Nintendo to crack down on low-quality eShop games from January",
-     "source": "GamesIndustry.biz",
-     "summary": "New guidelines apply from Jan. 6, 2027 and allow removals.",
-     "pages": 2
+     "headline": "World of Warcraft ends its eight-week patch cadence",
+     "source": "Eurogamer",
+     "summary": "New producer Ion Hazzikostas delays patch 12.2 for more polish.",
+     "pages": 1
     },
     {
      "id": "gaming-2",
-     "headline": "Coin Master maker Moon Active reportedly cutting 200 jobs",
-     "source": "GamesIndustry.biz",
-     "summary": "It is the third round this year, about 365 roles in total.",
-     "pages": 2
+     "headline": "Vampire Survivors sets Final Update for February",
+     "source": "Rock Paper Shotgun",
+     "summary": "A Terraria crossover expansion leads a roadmap meant to end 2027.",
+     "pages": 1
     },
     {
      "id": "gaming-3",
-     "headline": "Larian to show first Divinity gameplay at PAX East in April",
-     "source": "Eurogamer",
-     "summary": "The studio promises over an hour of live gameplay on April 22, 2027.",
-     "pages": 2
+     "headline": "Power Rangers studio nWay announces closure",
+     "source": "GamesIndustry.biz",
+     "summary": "The San Francisco developer is closing after 15 years.",
+     "pages": 1
     },
     {
      "id": "gaming-4",
-     "headline": "New Discovery Days Games Week fills Steam Next Fest gap",
-     "source": "GamesIndustry.biz",
-     "summary": "The human-curated event starts Feb. 22, 2027.",
+     "headline": "Garry's Mod successor s&box goes free-to-play",
+     "source": "PC Gamer",
+     "summary": "Facepunch moved up the change after a rough April launch.",
      "pages": 1
     },
     {
      "id": "gaming-5",
-     "headline": "Xbox fixes wrongful suspensions tied to GTA VI achievement",
-     "source": "Ars Technica",
-     "summary": "Trolls mass-reported a mildly profane achievement post.",
-     "pages": 2
+     "headline": "Epic exec says GTA 6-style features are within AI's reach",
+     "source": "Eurogamer",
+     "summary": "Chief creative officer Daniel Vogel's post angers Fortnite players.",
+     "pages": 1
     }
    ]
   }
