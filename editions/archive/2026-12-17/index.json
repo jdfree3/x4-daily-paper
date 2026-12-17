@@ -1,0 +1,261 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-17",
+ "weekday": "Thursday",
+ "generated_at": "2026-12-17T12:55:00Z",
+ "briefing": "Minnesota issued a warrant for the agent charged in Alex Pretti's death, and three UN peacekeepers died in an Israeli strike in Syria. Four states sued nine AI companies over safety, while Google agreed to a $1 billion FTC settlement. Sixteen states will raise minimum wages Jan. 1, and Commerce Secretary Lutnick faces a Senate hearing on Nvidia. MacKenzie Scott's $1 billion gift is reaching food banks. In Idaho, Micron will fund $90 million in Boise road projects. In gaming, EA joins Savvy Entertainment.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Pretti warrant, UN deaths in Syria, Carroll appeal.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Minnesota seeks arrest of agent charged in Pretti death",
+     "source": "BBC",
+     "summary": "A nationwide warrant was issued for border patrol agent Jesus Ochoa, who faces two murder charges.",
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Three UN peacekeepers killed by Israeli fire in Syria",
+     "source": "BBC",
+     "summary": "Nepal says three of its peacekeepers died when artillery hit a UN position near Mount Hermon.",
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "Supreme Court to hear Trump appeal in E Jean Carroll case",
+     "source": "BBC",
+     "summary": "The court will review an $83 million defamation judgment won by the writer.",
+     "pages": 2
+    },
+    {
+     "id": "world-4",
+     "headline": "Cuba says it is freeing more than 700 prisoners",
+     "source": "BBC",
+     "summary": "The pardons are the third round this year under a deal with the US and the Vatican.",
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "Two air traffic controllers fired after LaGuardia crash",
+     "source": "BBC",
+     "summary": "They left their shifts early the night a plane hit a fire truck in March.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "States sue AI firms; Google pays $1B to FTC.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "States sue nine AI firms over catastrophic risk",
+     "source": "NPR",
+     "summary": "A bipartisan group of attorneys general wants courts to require independent safety audits.",
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "Google pays $1 billion to settle FTC child data claims",
+     "source": "Ars Technica",
+     "summary": "Schools and parents will also be able to turn off AI in Google Search.",
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Russian recruiters used US AI tools to find foreign fighters",
+     "source": "Ars Technica",
+     "summary": "Anthropic, OpenAI and Meta say they disrupted a campaign targeting job seekers.",
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Cyera raises $1 billion at a $20 billion valuation",
+     "source": "TechCrunch",
+     "summary": "The security startup sells tools that monitor and approve actions by AI agents.",
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "Fervo gets $4.8 billion federal loan for geothermal plant",
+     "source": "TechCrunch",
+     "summary": "The money will expand Cape Station in Utah, with Google the likely customer.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Minimum wages rise in 16 states; Lutnick hearing.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Minimum wage rises in 16 states on Jan. 1",
+     "source": "Marketplace",
+     "summary": "More than 6.6 million workers get a raise as $15 minimums reach most workers.",
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Cox sees flat 2027 US auto sales as Detroit loses share",
+     "source": "CNBC",
+     "summary": "Hyundai, Honda and Toyota gained ground on GM and Ford this year.",
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Lutnick faces Senate hearing over Nvidia chip scandal",
+     "source": "BBC",
+     "summary": "Senators are expected to press the Commerce chief on Megaspeed and chip exports to China.",
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Trump Media shareholders approve fusion company merger",
+     "source": "NPR",
+     "summary": "The deal with TAE Technologies is expected to close by Dec. 18.",
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "DOJ says JPMorgan, Capital One debanked Trump, no law broken",
+     "source": "CNBC",
+     "summary": "US Attorney Jeanine Pirro's report says banks weighed politics but broke no federal law.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Record $1B food bank gift; allergies down a third.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Food banks share record $1 billion Mackenzie Scott gift",
+     "source": "Good News Network",
+     "summary": "Feeding America partners are planning more meals after the largest gift in its history.",
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Food allergies fell by a third after infant guideline change",
+     "source": "Good News Network",
+     "summary": "An Australian study links early peanut and egg introduction to fewer allergies.",
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Outback ranch to become wildlife sanctuary",
+     "source": "Good News Network",
+     "summary": "A UK family's donation lets conservationists buy Wooleen Station in Western Australia.",
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "EV sales beat gas cars across the EU for a full year",
+     "source": "Optimist Daily",
+     "summary": "Battery electric cars hit 23% of new registrations in the 12 months to October.",
+     "pages": 2
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "Mother dingo flags down driver to save buried pup",
+     "source": "Good News Network",
+     "summary": "A motorist in the Simpson Desert dug the pup out after the mother led him to it.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Micron funds $90M roads; exchange deadline extended.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Idaho health exchange extends open enrollment to Friday",
+     "source": "Idaho Capital Sun",
+     "summary": "Your Health Idaho moved the deadline after more than 5,000 calls this week.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Micron puts $90 million into two Boise road projects",
+     "source": "KIVI",
+     "summary": "The funding speeds up the Lake Hazel Extension and Orchard Street Realignment.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Idaho officials to be sworn in at Jan. 8 inauguration",
+     "source": "Idaho Capital Sun",
+     "summary": "Gov. Brad Little and statewide officers will take ceremonial oaths at the Capitol.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Lawmakers to weigh kratom ban and regulation in 2027",
+     "source": "Idaho Capital Sun",
+     "summary": "About half a dozen Idaho localities have already banned the substance.",
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Court revives challenge to Idaho student ID voting ban",
+     "source": "Idaho Capital Sun",
+     "summary": "The Ninth Circuit sent the age discrimination case back to district court.",
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "EA joins Savvy; Marathon goes free in March.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Saudi PIF folds EA into renamed Savvy Entertainment",
+     "source": "GamesIndustry.biz",
+     "summary": "Andrew Wilson will lead both EA and the group, which also owns Scopely.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Marathon to get a free starter edition in March",
+     "source": "Eurogamer",
+     "summary": "Bungie is lowering the entry barrier for its struggling extraction shooter.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Playdate returns with a lower price and Season Zero",
+     "source": "Rock Paper Shotgun",
+     "summary": "Panic is restocking the crank handheld at $199 after a Teenage Engineering deal.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "160 Blackbird Interactive workers unionize in Canada",
+     "source": "GamesIndustry.biz",
+     "summary": "Staff at the Hardspace: Shipbreaker studio won certification in three provinces.",
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Capcom's Pragmata passes 3 million copies sold",
+     "source": "Eurogamer",
+     "summary": "The new sci-fi shooter has kept selling since its April launch.",
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}

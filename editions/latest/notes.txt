@@ -1,1 +1,2 @@
-Inspiring and Idaho used feed stories only; Idaho Statesman and Idaho Press feeds failed. The Idaho Fix Our Forests story is a regional (Montana-origin) piece republished by Idaho Capital Sun; Idaho local supply was thin.
+Edition 2026-12-17 built from sources/today.json generated 2026-12-16T20:18Z (the morning feed run had not landed yet), so most stories are dated Dec 16. All six sections have five articles.
+Two articles (biz-4, inspiring-5) are dated Dec 15, within 48 hours.
