@@ -1,17 +1,17 @@
 {
- "date": "2026-12-17",
- "weekday": "Thursday",
- "word": "ruderal",
- "pron": "ROO-duh-ruhl",
+ "date": "2026-12-18",
+ "weekday": "Friday",
+ "word": "tendriliferous",
+ "pron": "ten-drih-LIF-er-us",
  "pos": "adjective",
- "definition": "Growing in rubble, waste ground or other places where the natural plant cover has been disturbed.",
- "etymology": "From New Latin ruderalis, based on Latin rudus, rubble.",
- "image": "castle-ruins-with-visitors",
- "connection": "Weeds and wildflowers that colonize fallen masonry and rubble, as at a castle ruin, are ruderal plants.",
- "generated_at": "2026-12-17T12:24:14Z",
+ "definition": "Bearing tendrils, the thin coiling shoots a climbing plant uses to grip its support.",
+ "etymology": "From tendril plus the suffix -iferous, meaning bearing.",
+ "image": "passionflower-vine",
+ "connection": "The passionflower vine climbs by grasping tendrils, which is exactly what tendriliferous describes.",
+ "generated_at": "2026-12-18T12:23:57Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 244,
-  "h": 73
+  "w": 328,
+  "h": 54
  }
 }
