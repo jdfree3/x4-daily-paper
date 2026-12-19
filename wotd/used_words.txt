@@ -22,6 +22,7 @@ pomiferous
 pulvillio
 ruderal
 scend
+sphragistics
 strigine
 subsultory
 tendriliferous
