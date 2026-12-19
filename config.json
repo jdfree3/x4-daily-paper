@@ -62,13 +62,13 @@
     "PC Gamer"
   ],
   "article_style": {
-    "words_per_article": "120 to 220",
+    "words_per_article": "200 to 450",
     "tone": "neutral, newspaper style, plain language",
-    "include": "who, what, when, where, and one sentence on why it matters"
+    "include": "who, what, when, where, why it matters, plus background, context, key details and figures, and relevant reactions or what happens next, drawn only from the source text"
   },
   "limits": {
     "page_chars": 700,
-    "max_pages_per_article": 3,
+    "max_pages_per_article": 5,
     "summary_chars": 140,
     "headline_chars": 80,
     "briefing_chars": 600,
@@ -340,7 +340,7 @@
   "article_fetch": {
     "per_section": 24,
     "per_source": 8,
-    "max_chars": 3000,
+    "max_chars": 6000,
     "delay_seconds": 0.6
   },
   "no_fetch_domains": [
