@@ -1,2 +1,2 @@
-Edition 2026-12-19 built from sources/today.json generated 2026-12-18T16:47Z (about 20 hours old), so stories are dated Dec 17 or 18, within 48 hours.
-Thin section: Idaho has 1 of 5 articles. The Idaho Statesman and Idaho Press feeds failed (HTTPError, TimeoutError), KIVI and Boise State Public Radio returned few usable items, and the other Idaho Capital Sun items were national or out of state wire stories or opinion. KTVB and KIVI listing pages could not be dated, so they were not used. Consider fixing the Statesman and Idaho Press feeds.
+Edition 2026-12-20 built from sources/today.json generated 2026-12-19T15:54Z (about 21 hours old); stories are dated Dec 17 to 19.
+Thin sections: Inspiring has 4 of 5 (feed had only 7 items, mostly roundups and history columns). Idaho has 2 of 5 (feed items were crime, opinion, or out of state wire stories; Statesman and Idaho Press feeds still unavailable, and search could not surface current local stories).

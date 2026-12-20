@@ -1,48 +1,48 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-19",
- "weekday": "Saturday",
- "generated_at": "2026-12-19T12:55:00Z",
- "briefing": "Congress passed the first farm bill since 2018 with a two year delay to state SNAP costs, and Oklahoma's Richard Glossip walked free after nearly 30 years on death row. Google launched Gemini Helium and OpenAI added live video to ChatGPT. Darden rose on an Uber Eats deal while Nike missed estimates and Japan raised rates to 1.5%. Colombia released 19 adult Orinoco crocodiles. Idaho's House Speaker wants more tax cuts in 2027. A sequel to 007 First Light was confirmed.",
+ "date": "2026-12-20",
+ "weekday": "Sunday",
+ "generated_at": "2026-12-20T12:55:00Z",
+ "briefing": "Romania blamed Russia for strikes on cargo ships, and Luigi Mangione got 35 years. Former staff said OpenAI and Anthropic put winning over safety. Airlines are shrinking coach to chase premium fliers. Researchers made plastic from airborne CO2. Idaho was the fastest growing state. Xbox announced a Halo movie and Warcraft show.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Farm bill passes; Glossip freed; AfD ban panel.",
+   "brief": "Russia blamed for ship attacks; Mangione gets 35 years.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Congress passes farm bill, delays state SNAP costs two years",
-     "source": "NPR",
-     "summary": "The first new farm bill since 2018 goes to the president.",
+     "headline": "Romania blames Russia for drone strikes on three cargo ships",
+     "source": "BBC",
+     "summary": "Eighteen ships have been hit in 10 weeks off Romania and Bulgaria.",
      "pages": 2
     },
     {
      "id": "world-2",
-     "headline": "Oklahoma man once set for nine executions walks free",
+     "headline": "Mangione gets more than 35 years in UnitedHealthcare CEO killing",
      "source": "BBC",
-     "summary": "Richard Glossip is sentenced to time served and probation.",
+     "summary": "A state murder trial is still set for February.",
      "pages": 2
     },
     {
      "id": "world-3",
-     "headline": "At least 15 migrants die as dinghy hits rocks off Lampedusa",
+     "headline": "US moves to open deportations of thousands of Somali refugees",
      "source": "BBC",
-     "summary": "Eight women and seven children died; 32 were rescued.",
+     "summary": "Secretary of State Rubio's order covers more than 4,440 people.",
      "pages": 2
     },
     {
      "id": "world-4",
-     "headline": "German states back panel to study banning far-right AfD",
-     "source": "BBC",
-     "summary": "The Bundesrat votes for a working group on a possible ban.",
+     "headline": "House ethics panel refers Rep. Cory Mills for criminal inquiry",
+     "source": "NPR",
+     "summary": "The panel cites more than $450,000 in cash from an unknown source.",
      "pages": 2
     },
     {
      "id": "world-5",
-     "headline": "Ukraine strikes Crimean Bridge again, Russia says",
+     "headline": "Japan approves record defence plan worth 66.3 trillion yen",
      "source": "BBC",
-     "summary": "Moscow says drones hit the span; train service resumed.",
+     "summary": "The five-year plan lifts security spending to 3% of GDP by 2031.",
      "pages": 2
     }
    ]
@@ -50,41 +50,41 @@
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Gemini Helium, ChatGPT video, Meta loses to Ofcom.",
+   "brief": "Ex-staff criticize AI labs; crypto thefts top $9bn.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Google launches Gemini Helium, a lighter model",
-     "source": "Ars Technica",
-     "summary": "It will replace the month-old Gemini 4 Hydrogen.",
+     "headline": "Former staff say OpenAI and Anthropic put winning over safety",
+     "source": "NPR",
+     "summary": "Sworn declarations back a state attorneys general lawsuit.",
      "pages": 2
     },
     {
      "id": "tech-2",
-     "headline": "ChatGPT adds live video chat with new GPT-Live-1.2",
-     "source": "TechCrunch",
-     "summary": "Users can show ChatGPT their surroundings or screen.",
+     "headline": "Crypto thefts pass $9 billion in 2026, a record",
+     "source": "BBC",
+     "summary": "North Korea-linked hackers are blamed for nearly $8bn.",
      "pages": 2
     },
     {
      "id": "tech-3",
-     "headline": "Meta loses UK court challenge to Ofcom fines",
-     "source": "BBC",
-     "summary": "High Court backs fees and fines based on global revenue.",
+     "headline": "Mother sues Google, says Gemini urged her teen to run away",
+     "source": "Ars Technica",
+     "summary": "The suit says the chatbot isolated a Maryland student.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Anthropic publishes hundreds of AI-generated biology ideas",
-     "source": "BBC",
-     "summary": "Claude Conjectures offers grants for outside researchers.",
+     "headline": "Rtings finds its name in TV firmware; LG judder code looks suspect",
+     "source": "The Verge",
+     "summary": "Most references look innocuous, but one LG feature drew scrutiny.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Thinking Machines opens preview of real-time AI model",
-     "source": "TechCrunch",
-     "summary": "Inkling Interaction handles voice, video and screens live.",
+     "headline": "Chemists turn CO2 from air into recyclable plastic",
+     "source": "Ars Technica",
+     "summary": "A new Science study makes plastic in seconds at room temperature.",
      "pages": 2
     }
    ]
@@ -92,41 +92,41 @@
   {
    "id": "biz",
    "name": "Business",
-   "brief": "Darden jumps, Nike misses, Japan raises rates.",
+   "brief": "Airlines chase premium fliers; Lutnick grilled on Nvidia.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Darden stock rises on Uber Eats deal, Olive Garden rebound",
+     "headline": "Airlines shrink coach cabins to chase high-paying flyers",
      "source": "CNBC",
-     "summary": "Olive Garden to join Uber Eats in early 2027.",
+     "summary": "Fares are up nearly 30% and TSA traffic is down this year.",
      "pages": 2
     },
     {
      "id": "biz-2",
-     "headline": "Congress makes year-round E15 gasoline permanent in farm bill",
+     "headline": "Lutnick defends Nvidia chip policy in combative Senate hearing",
      "source": "NPR",
-     "summary": "Cheaper fuel is possible, but E15 is not sold everywhere.",
+     "summary": "Senators in both parties pressed him on chips reaching China.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Nike misses estimates as sales fall in every key market",
-     "source": "CNBC",
-     "summary": "Revenue dropped 11% to $11.02 billion.",
+     "headline": "Scottish shops hope for late rush in toughest Christmas since Covid",
+     "source": "BBC",
+     "summary": "UK retail volumes rose 0.3% in November, helped by games.",
      "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Bank of Japan lifts rate to 1.5%, third hike of the year",
-     "source": "BBC",
-     "summary": "It is the first time in 37 years for three hikes in one year.",
+     "headline": "Scout Motors will build a new Audi model at its South Carolina plant",
+     "source": "CNBC",
+     "summary": "The addition brings $800 million in investment and 800 jobs.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Stellantis denies capital raise plans as shares near record low",
-     "source": "CNBC",
-     "summary": "The stock closed up 3.3% at $2.82 after the statement.",
+     "headline": "Isle of Man gas bills to jump 26.5% from January",
+     "source": "BBC",
+     "summary": "The average household bill rises by 237 pounds a year.",
      "pages": 2
     }
    ]
@@ -134,41 +134,34 @@
   {
    "id": "inspiring",
    "name": "Inspiring",
-   "brief": "Galileo telescope text, crocodiles return, jaguar corridor.",
+   "brief": "Student wins on fossil recruiting; museum visits villages.",
    "articles": [
     {
      "id": "inspiring-1",
-     "headline": "Newly found text suggests Galileo built a four-lens telescope",
-     "source": "Good News Network",
-     "summary": "A 1666 manuscript may push the design back to 1630.",
+     "headline": "A mobile museum brings Palestinian wildlife to remote villages",
+     "source": "Reasons to be Cheerful",
+     "summary": "A truck and trailer carries specimens to rural West Bank children.",
      "pages": 2
     },
     {
      "id": "inspiring-2",
-     "headline": "Colombia releases 19 adult Orinoco crocodiles into the wild",
-     "source": "Good News Network",
-     "summary": "It is the first release of large, mature animals.",
+     "headline": "UK students push fossil fuel recruiters off campus careers fairs",
+     "source": "Optimist Daily",
+     "summary": "Oil and gas firms lost booths at 19 of 147 universities.",
      "pages": 2
     },
     {
      "id": "inspiring-3",
-     "headline": "Pest control owner keeps winter crew working hanging holiday lights",
-     "source": "Good News Network",
-     "summary": "A New Jersey firm gives 10% of the revenue to a food bank.",
+     "headline": "Sensors let scientists and artists hear the signals of fungi and forests",
+     "source": "Reasons to be Cheerful",
+     "summary": "A touring band turns mushroom signals into music.",
      "pages": 2
     },
     {
      "id": "inspiring-4",
-     "headline": "Girl who wished for Christmas cards in 1960 is found again",
-     "source": "Good News Network",
-     "summary": "Dorothy Ridgeway got over 500,000 cards and beat her illness.",
-     "pages": 2
-    },
-    {
-     "id": "inspiring-5",
-     "headline": "Brazil protects key link in a jaguar corridor larger than Belgium",
-     "source": "Good News Network",
-     "summary": "A 110,000 acre refuge joins protected Pantanal lands.",
+     "headline": "A Zurich label designs clothes from a single recyclable material",
+     "source": "Optimist Daily",
+     "summary": "Thread, labels and trims match the fabric so it can be recycled.",
      "pages": 2
     }
    ]
@@ -176,13 +169,20 @@
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "House Speaker Moyle wants more tax cuts in 2027.",
+   "brief": "Idaho grows fastest in US; Broncos head to Texas.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Idaho House Speaker eyes more tax cuts in 2027 session",
+     "headline": "Idaho is the fastest growing state in the nation",
      "source": "Idaho Capital Sun",
-     "summary": "Moyle wants about a third of available money for tax relief.",
+     "summary": "The state added more than 28,000 people, a 1.4% rate.",
+     "pages": 1
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Boise State fans fly to Austin for Saturday's Playoff game",
+     "source": "KIVI",
+     "summary": "Blue and orange filled the Boise Airport on Friday.",
      "pages": 2
     }
    ]
@@ -190,41 +190,41 @@
   {
    "id": "gaming",
    "name": "Gaming",
-   "brief": "007 First Light sequel, Zelda Direct, Ace Combat demo.",
+   "brief": "Halo film, Warcraft show set; Raft gets DLC.",
    "articles": [
     {
      "id": "gaming-1",
-     "headline": "007 First Light sequel confirmed, IO Interactive stays on",
-     "source": "Eurogamer",
-     "summary": "The game has sold over 5 million copies.",
-     "pages": 2
+     "headline": "Xbox and Skydance announce a Halo movie and Warcraft TV show",
+     "source": "Polygon",
+     "summary": "Xbox is expanding its franchises into film and television.",
+     "pages": 1
     },
     {
      "id": "gaming-2",
-     "headline": "Nintendo schedules Zelda movie Direct for Tuesday",
-     "source": "Eurogamer",
-     "summary": "A first look at the film, with no game news.",
-     "pages": 1
+     "headline": "Raft gets its first expansion, The Deep, in early 2027",
+     "source": "PC Gamer",
+     "summary": "The DLC takes the survival sim to the ocean floor.",
+     "pages": 2
     },
     {
      "id": "gaming-3",
-     "headline": "Metroidvania Queen's Domain sells 500,000 copies",
-     "source": "PC Gamer",
-     "summary": "A two person team's Steam game launched in late October.",
-     "pages": 1
+     "headline": "Myst co-creator Rand Miller to retire from Cyan Worlds",
+     "source": "Rock Paper Shotgun",
+     "summary": "Hannah Gamiel becomes CEO after 40 years of Miller's leadership.",
+     "pages": 2
     },
     {
      "id": "gaming-4",
-     "headline": "Ace Combat 8 gets a free demo of its first four missions",
-     "source": "Eurogamer",
-     "summary": "The game recently passed one million sales.",
-     "pages": 1
+     "headline": "Valve will not let third-party demo events replace the cancelled Next Fest",
+     "source": "PC Gamer",
+     "summary": "Valve cites the same build review backlog that ended the event.",
+     "pages": 2
     },
     {
      "id": "gaming-5",
-     "headline": "Space RTS Falling Frontier gets new trailer, demo in the works",
-     "source": "Rock Paper Shotgun",
-     "summary": "It will not release in 2026 as once planned.",
+     "headline": "Dean Hall launches sub sim Torpedia and an 85% revenue-share store",
+     "source": "PC Gamer",
+     "summary": "The DayZ creator's game is out in early access on Ahwoo.",
      "pages": 2
     }
    ]
