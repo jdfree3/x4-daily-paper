@@ -1,3 +1,7 @@
 2026-11-30: No word published. Candidate "alcine" (moose picture) could not be verified:
 WebSearch returned only result titles with no dictionary text, and the page fetch was refused
 (permission not granted). Meaning, part of speech and pronunciation were not confirmed, so nothing was invented.
+2026-12-20: No word published. Candidate "rangiferine" (reindeer picture) had its part of speech, meaning and
+etymology confirmed via Wiktionary mirrors, but no dictionary source gave a pronunciation (Merriam-Webster and OED
+pages could not be fetched; only a crowd-sourced site offered one). Fallback candidate "aerostat" (hot air balloon)
+could not be fetched either. Nothing was invented, so no entry was pushed.
