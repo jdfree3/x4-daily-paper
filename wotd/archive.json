@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-21",
+   "weekday": "Monday",
+   "word": "cacography",
+   "image": "antique-typewriter"
+  },
+  {
    "date": "2026-12-19",
    "weekday": "Saturday",
    "word": "sphragistics",
@@ -173,12 +179,6 @@
    "weekday": "Friday",
    "word": "papilionaceous",
    "image": "swallowtail-butterfly"
-  },
-  {
-   "date": "2026-11-19",
-   "weekday": "Thursday",
-   "word": "lucubration",
-   "image": "eagle-owl-standing"
   }
  ]
 }
