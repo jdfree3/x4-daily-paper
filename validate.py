@@ -63,6 +63,11 @@ for sec in idx.get("sections", []):
             errors.append(f"{aid}: summary too long")
         for f in ("headline", "summary", "source"):
             ascii_ok(f"{aid}.{f}", a.get(f, ""))
+        pq = a.get("picture_query")
+        if not isinstance(pq, list) or not 2 <= len(pq) <= 4 or not all(isinstance(q, str) and 2 < len(q) <= 40 for q in pq):
+            errors.append(f"{aid}: picture_query must be a list of 2 to 4 short search phrases (max 40 characters each)")
+        else:
+            ascii_ok(f"{aid}.picture_query", " ".join(pq))
         p = ed / "a" / f"{aid}.json"
         if not p.exists():
             errors.append(f"{aid}: missing article file")

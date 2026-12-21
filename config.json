@@ -347,5 +347,39 @@
     "apnews.com",
     "reuters.com",
     "news.google.com"
-  ]
+  ],
+  "pictures": {
+    "width": 432,
+    "story_height": 180,
+    "banner_height": 116,
+    "max_bytes": 20000,
+    "gamma": 1.25,
+    "avoid_tags": ["nude", "bikini", "lingerie", "gun", "blood", "corpse", "cartoon", "vector", "illustration", "drawing", "clipart", "fantasy", "surreal", "photomontage", "composing", "manipulation", "render"],
+    "section_queries": {
+      "world": [
+        "world map",
+        "globe"
+      ],
+      "tech": [
+        "circuit board",
+        "server"
+      ],
+      "biz": [
+        "stock exchange",
+        "office building"
+      ],
+      "inspiring": [
+        "sunrise mountains",
+        "volunteer hands"
+      ],
+      "idaho": [
+        "boise idaho",
+        "sawtooth mountains"
+      ],
+      "gaming": [
+        "game controller",
+        "arcade"
+      ]
+    }
+  }
 }

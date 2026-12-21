@@ -1,0 +1,41 @@
+name: Add pictures
+on:
+  push:
+    branches: [main]
+    paths: ["editions/latest/index.json"]
+  schedule:
+    - cron: "41 14 * * *"     # a second try if the first run failed; does nothing when all photos are there
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Edition date (YYYY-MM-DD), empty for the latest"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: pictures
+jobs:
+  pictures:
+    timeout-minutes: 20
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install "pillow>=11"
+      - run: python3 tools/fetch_pictures.py "$EDITION"
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          EDITION: ${{ inputs.date }}
+      - run: |
+          git config user.name "picture-bot"
+          git config user.email "picture-bot@users.noreply.github.com"
+          git add -A editions
+          git diff --cached --quiet && exit 0
+          git commit -qm "Pictures $(date -u +%F)"
+          for n in 1 2 3; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1

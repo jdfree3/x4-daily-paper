@@ -34,6 +34,21 @@ A GitHub Actions workflow (.github/workflows/feeds.yml) runs daily at about 11:1
 
 How to use it: run git pull origin main, read sources/today.json, then read sources/articles/<section>.json for each section. Pick stories from items dated within 48 hours of the edition date, write each from its "text" in your own words, and use its "url" and "published". Set url_verified true for items from this feed data. Skip items without text unless a second source in the feed data covers the same story. If generated_at is older than 30 hours or the files are empty, fall back to the seed URLs, roundup sources and search. Items whose url still contains news.google.com should be replaced by the outlet URL if a search shows it, otherwise the QR will be too dense. The feed data is already filtered against past editions, but dedupe_check.py is the final gate.
 
+## Pictures
+
+Every story gets a photo on the reader. You do not search for or download photos. You only write search phrases; after you push, .github/workflows/pictures.yml runs tools/fetch_pictures.py, which finds the photos on Pixabay, crops them and adds the "picture" entries to index.json. Never write a "picture" entry yourself, and never look for or handle the Pixabay key.
+
+Give every article in index.json a "picture_query": a list of 2 to 4 short phrases, best first. The script uses the first phrase that has a good photo.
+
+- One or two plain words that a stock photo would be tagged with: "cargo ship", "gavel", "edinburgh", "circuit board", "submarine". Long or abstract phrases find nothing.
+- Name a place, building, object, animal or landscape that the story is about. For a city or country story use the place name first ("beirut", then "lebanon").
+- Never use names of people, companies, products or games, and nothing that would pass a stock photo off as the event itself (no "protest", "crash", "explosion", "victim"). For crime, war and deaths choose something neutral: a courthouse, a flag, a skyline.
+- Be exact where a word has two meanings: "american football", not "football"; "airport runway", not "tower".
+- The last phrase should be a safe, common one ("courthouse", "keyboard", "mountains").
+- Use different subjects across the edition, so no two stories ask for the same thing first.
+
+If the pictures step fails, the edition still reads normally without photos. Section fallback searches, sizes and avoided tags are under "pictures" in config.json.
+
 ## Steps
 
 1. Run `git pull origin main`, then read config.json and sources/today.json. It defines the paper name, sections, how many articles each section gets, preferred sources, style, and size limits.
@@ -71,6 +86,7 @@ All text must be plain ASCII. Replace curly quotes with straight quotes, em and 
           "headline": "Short headline under the limit",
           "source": "Associated Press",
           "summary": "One line teaser under the limit",
+          "picture_query": ["cargo ship", "harbor", "sea"],
           "pages": 2
         }
       ]
@@ -78,6 +94,8 @@ All text must be plain ASCII. Replace curly quotes with straight quotes, em and 
   ]
 }
 ```
+
+After the push the pictures workflow adds, on each article and section that got a photo, `"picture": {"file": "p/world-1.jpg", "w": 432, "h": 180, "credit": "name, Pixabay", "id": 123, "page": "https://..."}`. The file sits in the edition's folder (sections use p/sec_<section id>.jpg, 432 x 116). Photos are plain grey JPEGs; the device firmware does the dithering.
 
 ### editions/archive.json
 
