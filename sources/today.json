@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:18Z",
+ "generated_at": "2026-12-21T23:43Z",
  "feed_status": {
   "NPR": "ok 10",
   "BBC": "ok 36",
@@ -12,16 +12,10 @@
   "NPR Business": "ok 6",
   "BBC Business": "ok 13",
   "AP Business": "ok 100",
-  "Idaho Capital Sun": "ok 4",
-  "Boise State Public Radio": "ok 0",
   "The Verge": "ok 10",
   "TechCrunch": "ok 20",
-  "Wired": "ok 25",
-  "KIVI": "ok 1",
-  "KTVB": "ok 12",
-  "Idaho Press": "failed HTTPError",
-  "Idaho Statesman": "failed TimeoutError",
-  "Marketplace": "ok 10",
+  "Wired": "ok 24",
+  "Marketplace": "ok 12",
   "CNBC": "ok 5",
   "Reuters Business": "ok 100",
   "Good News Network": "ok 12",
@@ -30,12 +24,84 @@
   "Optimist Daily": "ok 2",
   "Ars Technica Gaming": "ok 0",
   "Polygon": "ok 10",
-  "Eurogamer": "ok 20",
+  "Eurogamer": "ok 19",
   "PC Gamer": "ok 45",
   "GamesIndustry.biz": "ok 5",
-  "Rock Paper Shotgun": "ok 14"
+  "Rock Paper Shotgun": "ok 14",
+  "Idaho Capital Sun": "ok 4",
+  "KIVI": "ok 15",
+  "KBOI": "ok 7",
+  "Idaho Education News": "ok 4",
+  "Idaho Press": "ok 9",
+  "Boise State Public Radio": "ok 2",
+  "Idaho Business Review": "ok 5",
+  "KTVB": "ok 16"
  },
  "items": [
+  {
+   "section": "idaho",
+   "source": "KTVB",
+   "title": "\u2018Three flight cancellations\u2019: Seattle snow leaves Boise travelers scrambling to get home for the holidays",
+   "url": "https://www.ktvb.com/article/news/local/idaho/three-flight-cancellations-boise-travelers-scrambling-get-home-holidays/277-4f622122-585d-4b5d-b142-c3af7d017e56",
+   "published": "2026-12-21T23:38Z",
+   "summary": "Winter weather in Seattle is disrupting flights and creating headaches for holiday travelers at the Boise Airport, where some passengers are facing cancellations.",
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KBOI",
+   "title": "Bonneville deputies search for missing man last seen on North Freedom Road Dec. 19",
+   "url": "https://idahonews.com/news/local/bonneville-deputies-search-for-missing-man-last-seen-on-north-freedom-road-dec-19",
+   "published": "2026-12-21T23:31Z",
+   "summary": "Bonneville deputies search for missing man last seen on North Freedom Road Dec. 19",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "How one boutique owner navigates the holiday rush",
+   "url": "https://www.marketplace.org/story/2026/12/21/how-one-boutique-owner-navigates-the-holiday-rush",
+   "published": "2026-12-21T23:30Z",
+   "summary": "How one boutique owner navigates the holiday rush Marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXhFekQ5Z3RUU2xTeUVOT1VIMkhFVTRMa3l1dk5KMUY0TWxqbWpVN2Z4cUxsSlRXY1dzNGg3MS00U0dqR016QUR6LUhIdVFncU54amRtbGxGQkdIempqamZTMlJ5REhFclNvSFdQb0hxVy1SR3QyRzJwQUtEbTdnNkZVTHRrTFRSenljT1FLcERYV2NMcUxPdTBn?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "gaming",
+   "source": "Polygon",
+   "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
+   "url": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/",
+   "published": "2026-12-21T23:30Z",
+   "summary": "Avengers: Doomsday and Dune: Part Three brought in a combined $1.1 billion this weekend \u2014 and killed many billions along the way.",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "It's hard out here for an exporter",
+   "url": "https://www.marketplace.org/episode/2026/12/21/its-hard-out-here-for-an-exporter",
+   "published": "2026-12-21T23:25Z",
+   "summary": "It's hard out here for an exporter marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNekd0c3Z1TWx5RG15NnNNNzJIeWJSTjc5YTBLWlpjS2J4OUtsTG51MFZ0YmZNQlprQ1ZTZzZvZ3NydzQ2OEtyZWM2Y0ViZktIVFFyaFU2U1ozX1liX0dzVlFFOE1Wa0YtMkVNWlJFSy02OExlal80MlpKVE12UF9FNlBmbzdqSHc?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "KBOI",
+   "title": "Nampa City Council to hold public hearing on temporary moratorium for drone deliveries",
+   "url": "https://idahonews.com/news/local/nampa-city-council-to-hold-public-hearing-on-temporary-moratorium-for-drone-deliveries",
+   "published": "2026-12-21T23:15Z",
+   "summary": "Nampa City Council to hold public hearing on temporary moratorium for drone deliveries",
+   "text_status": "ok",
+   "has_text": true
+  },
   {
    "section": "world",
    "source": "BBC",
@@ -57,14 +123,23 @@
    "has_text": true
   },
   {
+   "section": "idaho",
+   "source": "Idaho Education News",
+   "title": "United Way seeks applicants for more community schools \u2014 a year after feds nearly canceled the grant",
+   "url": "https://www.idahoednews.org/top-news/united-way-seeks-applicants-for-more-community-schools-a-year-after-feds-nearly-canceled-the-grant/",
+   "published": "2026-12-21T23:04Z",
+   "summary": "Program coordinators had a rough Christmas break last year. But now the operation is expanding.",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
    "section": "world",
    "source": "BBC",
    "title": "Why Canada is asking citizens to keep cash on hand",
    "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
    "published": "2026-12-21T23:02Z",
-   "summary": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-   "text_status": "ok",
-   "has_text": true
+   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "has_text": false
   },
   {
    "section": "world",
@@ -72,7 +147,7 @@
    "title": "Why Canada is asking citizens to keep cash on hand",
    "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
    "published": "2026-12-21T23:02Z",
-   "summary": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
    "text_status": "ok",
    "has_text": true
   },
@@ -80,12 +155,11 @@
    "section": "world",
    "source": "Reuters",
    "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-   "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
    "published": "2026-12-21T23:00Z",
    "summary": "US House approves broad chips export-control legislation, sends bill to Trump Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -104,12 +178,11 @@
    "section": "world",
    "source": "Reuters",
    "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-   "url": "https://www.reuters.com/business/finance/fate-feds-rate-projection-chart-uncertain-warsh-retools-public-communications-2026-12-21/",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
    "published": "2026-12-21T22:58Z",
    "summary": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -127,6 +200,17 @@
   {
    "section": "world",
    "source": "Reuters",
+   "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+   "published": "2026-12-21T22:56Z",
+   "summary": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test Reuters",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Reuters Business",
    "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
    "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
    "published": "2026-12-21T22:56Z",
@@ -137,25 +221,13 @@
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
-   "published": "2026-12-21T22:56Z",
-   "summary": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
-   "has_text": false
-  },
-  {
    "section": "world",
    "source": "BBC",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "published": "2026-12-21T22:52Z",
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "world",
@@ -164,8 +236,7 @@
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "published": "2026-12-21T22:52Z",
    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -178,14 +249,80 @@
    "has_text": true
   },
   {
+   "section": "idaho",
+   "source": "KTVB",
+   "title": "Trapped for 6 hours and running out of water: Passengers stranded at SEA",
+   "url": "https://www.ktvb.com/article/news/regional/trapped-for-6-hours-and-running-out-of-water-passengers-stranded-at-sea/281-93e31c68-53c0-470f-aadc-6fe4f679a8c6",
+   "published": "2026-12-21T22:52Z",
+   "summary": "The FAA ground stop affecting SEA Airport started around 2 p.m. Sunday. One woman traveling from Idaho Falls said her plane ran out of potable water.",
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA?oc=5",
+   "published": "2026-12-21T22:51Z",
+   "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands AP News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
+   "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-885be61e6c0e074468f9e9383ce9c439",
+   "published": "2026-12-21T22:51Z",
+   "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands AP News",
+   "feed_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Michigan denies Consumers\u2019 plan to sell 13 dams to a private equity firm",
+   "url": "https://apnews.com/article/consumers-energy-dams-sale-denied-private-equity-1829aa632c5ca823a22bc507807a247c",
+   "published": "2026-12-21T22:50Z",
+   "summary": "Michigan denies Consumers\u2019 plan to sell 13 dams to a private equity firm AP News",
+   "feed_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXZoR3duSl81RDRkNjlMTEdpN2VRQ25FdUN2ajRXQ2hWREx5ZnNHNkExamV2RXdIckl0TllfaTVSM3lZeHNnMFREWkltV2R0T09CQU9QZ0pSZHZZVHZWNHZkempGd0lqSzkwdTVQSmgzdTQ3V0x1dFhlVGswUWUzSXdXRVpIS0tiWm8yVWUxYWEwdkpLcFFhLXFrMlZpOW9CM1NxREdTTVpLMmdT?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Reuters",
+   "title": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlFSYU5ObWktQlBYNmpwVnBrbjdiY205SENmdmhVcFRpYUhLSUV1bFFxRG8xM0RmZmFzSHNMQmt0Wkp6VW9qWURJX3pGNl9ZLWhkZFJwVS1RX2hCY0dJNERRd1pHWG9kUXRzVWVieWlHNzg5a0NvYURXV3NJQnlxb1MxV3hfRGdSOS13S1pBcjRoYnBMTFk0QjN6Z1Z6eG80VXFtQmJLcEMtQVd1ZEktLXd2SExvaEFDaXQzTHRSRGdsU2R1M0cwS2NxOA?oc=5",
+   "published": "2026-12-21T22:48Z",
+   "summary": "Dutch prosecutors say ShinyHunters hacking probe suspect ordered murder of Google researcher Reuters",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
    "section": "world",
    "source": "BBC",
    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "published": "2026-12-21T22:46Z",
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Reuters",
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+   "published": "2026-12-21T22:46Z",
+   "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script Reuters",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
   },
   {
    "section": "tech",
@@ -194,8 +331,7 @@
    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "published": "2026-12-21T22:46Z",
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -204,6 +340,16 @@
    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
    "published": "2026-12-21T22:46Z",
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Education News",
+   "title": "State withholds $3 million from school districts with late audits",
+   "url": "https://www.idahoednews.org/news/state-withholds-3-million-from-school-districts-with-late-audits/",
+   "published": "2026-12-21T22:46Z",
+   "summary": "The Idaho Department of Education withholds state funds from districts that miss an audit deadline.",
    "text_status": "ok",
    "has_text": true
   },
@@ -221,6 +367,17 @@
    "section": "world",
    "source": "Reuters",
    "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
+   "published": "2026-12-21T22:39Z",
+   "summary": "SpaceX launches Starship in bid for first full spacecraft recovery Reuters",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Reuters Business",
+   "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
    "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
    "published": "2026-12-21T22:39Z",
    "summary": "SpaceX launches Starship in bid for first full spacecraft recovery Reuters",
@@ -230,23 +387,36 @@
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd0JVWkwtM3FIR01SMUpJUVdEM093bkluUDlZczVhcnZhVEw0eUsyOHRtN2FMTXJ5eDYwSTU2WjZaMjRYNGtJTE0xTlhEWU1ESXcwVGZqMDY5YmFxS1dsUkxjMjZIYUhhQmdrQXp4anNnQURfUXJxcDlSdWVaVUJ4ZGo0TGl6aDNkbWdyNmxVQkRPTGJCVjJZaUdNclVod1hveFdsWTlBem9jUG9rWjJ1b2tHWEkza3cxUHh0Qnl2anFhUXc0YkNJ?oc=5",
-   "published": "2026-12-21T22:39Z",
-   "summary": "SpaceX launches Starship in bid for first full spacecraft recovery Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
-   "has_text": false
-  },
-  {
    "section": "tech",
    "source": "The Verge",
    "title": "Congress approves warrantless surveillance \u2014 but swears change is coming",
    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
    "published": "2026-12-21T22:37Z",
    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [\u2026]",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Caldwell Salvation Army is $30K behind its red kettle goal",
+   "url": "https://www.idahopress.com/news/local/caldwell-salvation-army-is-30k-behind-its-red-kettle-goal/article_175ebef6-04f2-4556-ad65-1eec5e599cb4.html",
+   "published": "2026-12-21T22:37Z",
+   "summary": "Caldwell Salvation Army is $30K behind its red kettle goal Idaho Press",
+   "feed_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZWJFQU5tUEY2dHhYQlR3WFRPMFpMTFBrNk00NmxKTXYtS0R2T2syeWV0a0I4NlJJZkVwdDRGSjJpQWRLSFNtYmowbi1wN2pTZjJrTGdrWXBsajdYR01GYlA1X1FuZVlXSmg2ZDRybkEwbVRmU0RSQzRReWtoNjlCYlRxbkZ4M1Bwazc2ckJzeklvZGNMVDd5Ukh1Zk9kT0w1QnktS0s3dkM4TW13aHJoWEg3M3YyVE1lWGlhZlc3aW9wRjd0UExseWp0Njhscl94TUY2SjZYYjFmNmhjNEE?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "This past weekend set a box office record at the movies. Can it last?",
+   "url": "https://www.marketplace.org/story/2026/12/21/can-this-recordsetting-box-office-weekend-last",
+   "published": "2026-12-21T22:35Z",
+   "summary": "This past weekend set a box office record at the movies. Can it last? www.marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVdGWEZ4SmdmV0VSSWQ1VkliSHNTcHNsTUtuOU8xWERONmFuTWZCakRYVERmV2JYa3pZeVdlMnRNTlNZRzh1Z3BrV19xZmtGeEJoX3VpMWRhYkdZcUowTlE0d25naEdiOVpJcUVlenNIR0ZHcXJDUDF1aGxLSTVHTVN5WnVmX2kyNDJyZWlfTkZjQ2lmY0E?oc=5",
+   "url_resolved": true,
    "text_status": "ok",
    "has_text": true
   },
@@ -267,18 +437,16 @@
    "url": "https://www.ktvb.com/article/news/local/idaho/could-southern-idaho-experience-white-christmas/277-f8d724d7-3ebc-49c0-ba69-62e116154e95",
    "published": "2026-12-21T22:35Z",
    "summary": "Precipitation chances and cold temperatures look to be favorable for mountain snow and a mix in the valley from Christmas Eve into Christmas morning.",
-   "text_status": "fetch failed HTTPError",
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "Marketplace",
-   "title": "This past weekend set a box office record at the movies. Can it last?",
-   "url": "https://www.marketplace.org/story/2026/12/21/can-this-recordsetting-box-office-weekend-last",
-   "published": "2026-12-21T22:35Z",
-   "summary": "This past weekend set a box office record at the movies. Can it last? www.marketplace.org",
-   "feed_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVdGWEZ4SmdmV0VSSWQ1VkliSHNTcHNsTUtuOU8xWERONmFuTWZCakRYVERmV2JYa3pZeVdlMnRNTlNZRzh1Z3BrV19xZmtGeEJoX3VpMWRhYkdZcUowTlE0d25naEdiOVpJcUVlenNIR0ZHcXJDUDF1aGxLSTVHTVN5WnVmX2kyNDJyZWlfTkZjQ2lmY0E?oc=5",
-   "url_resolved": true,
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Last-minute shoppers turn to Downtown Twin Falls as local shops report one of their strongest seasons",
+   "url": "https://www.kivitv.com/twin-falls/last-minute-shoppers-turn-to-downtown-twin-falls-as-local-shops-report-one-of-their-strongest-seasons",
+   "published": "2026-12-21T22:34Z",
+   "summary": "\ud83c\udf81 Christmas is almost here! Skip the shipping deadlines \u2014 downtown Twin Falls shops are ready for your last-minute gifts. Who are you still shopping for? \ud83d\udecd\ufe0f",
    "text_status": "ok",
    "has_text": true
   },
@@ -289,7 +457,7 @@
    "url": "https://www.ktvb.com/article/news/crime/jury-trial-boise-county-commissioner-accused-stabbing-girl-slated-december-2027/277-06f4d7d9-4622-4ea9-bc2b-3a685f5e1dd7",
    "published": "2026-12-21T22:32Z",
    "summary": "A civil suit alleges Boise County Commissioner Darrell \"Lindy\" Lindstrom stabbed a minor during a 2025 altercation while jet skiing on the Payette River.",
-   "text_status": "fetch failed HTTPError",
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -318,12 +486,11 @@
    "section": "world",
    "source": "Associated Press",
    "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others",
-   "url": "https://apnews.com/article/joanne-young-drug-rape-philip-sentence-9d716f98d2a652986fb667d054e9fc7a",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5",
    "published": "2026-12-21T22:29Z",
    "summary": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -333,8 +500,7 @@
    "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
    "published": "2026-12-21T22:29Z",
    "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -352,12 +518,11 @@
    "section": "world",
    "source": "Reuters",
    "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
-   "url": "https://www.reuters.com/world/iraq-opens-probe-after-four-charred-bodies-found-burned-vehicle-2026-12-21/",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
    "published": "2026-12-21T22:19Z",
    "summary": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -374,10 +539,32 @@
    "section": "world",
    "source": "Associated Press",
    "title": "Kentucky up to No. 5 in AP Top 25 women's poll for first time in 13 years; top 4 teams unchanged",
-   "url": "https://apnews.com/article/college-basketball-rankings-0fe283f04f5d2593b8bfdea60daf5648",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdUR1dpZkVrNGhaR0xRQ0VYRW1saFJHZF8wSDVpZTlnbVFEOWlqa3ZDcWtoQWkzbktKSS01YzZFZGJsNi1lcEtpSnhKcTFJa2ZfbHRFRUNia2FpeUFBNzk1UGF5eUJDNWc3VkdqaWk3bldtZ1V2SnJKV2JULUtTX3JkUVFSWVNQUnhlODNLd0k?oc=5",
    "published": "2026-12-21T22:15Z",
    "summary": "Kentucky up to No. 5 in AP Top 25 women's poll for first time in 13 years; top 4 teams unchanged AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdUR1dpZkVrNGhaR0xRQ0VYRW1saFJHZF8wSDVpZTlnbVFEOWlqa3ZDcWtoQWkzbktKSS01YzZFZGJsNi1lcEtpSnhKcTFJa2ZfbHRFRUNia2FpeUFBNzk1UGF5eUJDNWc3VkdqaWk3bldtZ1V2SnJKV2JULUtTX3JkUVFSWVNQUnhlODNLd0k?oc=5",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5",
+   "published": "2026-12-21T22:15Z",
+   "summary": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs AP News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs",
+   "url": "https://apnews.com/article/navajo-doctor-dog-attack-mauling-kovich-30f1f21e240458c3705528ece5335543",
+   "published": "2026-12-21T22:15Z",
+   "summary": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs AP News",
+   "feed_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5",
    "url_resolved": true,
    "text_status": "site blocks automated fetch; headline only",
    "has_text": false
@@ -398,11 +585,12 @@
    "section": "biz",
    "source": "AP Business",
    "title": "Kentucky up to No. 5 in AP Top 25 women's poll for first time in 13 years; top 4 teams unchanged",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdUR1dpZkVrNGhaR0xRQ0VYRW1saFJHZF8wSDVpZTlnbVFEOWlqa3ZDcWtoQWkzbktKSS01YzZFZGJsNi1lcEtpSnhKcTFJa2ZfbHRFRUNia2FpeUFBNzk1UGF5eUJDNWc3VkdqaWk3bldtZ1V2SnJKV2JULUtTX3JkUVFSWVNQUnhlODNLd0k?oc=5",
+   "url": "https://apnews.com/article/college-basketball-rankings-0fe283f04f5d2593b8bfdea60daf5648",
    "published": "2026-12-21T22:15Z",
    "summary": "Kentucky up to No. 5 in AP Top 25 women's poll for first time in 13 years; top 4 teams unchanged AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdUR1dpZkVrNGhaR0xRQ0VYRW1saFJHZF8wSDVpZTlnbVFEOWlqa3ZDcWtoQWkzbktKSS01YzZFZGJsNi1lcEtpSnhKcTFJa2ZfbHRFRUNia2FpeUFBNzk1UGF5eUJDNWc3VkdqaWk3bldtZ1V2SnJKV2JULUtTX3JkUVFSWVNQUnhlODNLd0k?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -427,11 +615,11 @@
   },
   {
    "section": "idaho",
-   "source": "Idaho Capital Sun",
-   "title": "What\u2019s in the college sports bill heading to Trump\u2019s desk?",
-   "url": "https://idahocapitalsun.com/2026/12/21/repub/whats-in-the-college-sports-bill-heading-to-trumps-desk/",
-   "published": "2026-12-21T22:06Z",
-   "summary": "WASHINGTON \u2014 The college sports world is on the cusp of a sweeping overhaul. A bill to set a national framework surrounding college athletes\u2019 pay is on its way to President Donald Trump\u2019s desk after sailing through the U.S. Senate Dec. 20 on a 71-27 vote. The upper chamber approved modifications made by the House to [\u2026]",
+   "source": "Idaho Education News",
+   "title": "Bluum revokes federal grant from Brabeion Academy",
+   "url": "https://www.idahoednews.org/features/brabeion/bluum-revokes-federal-grant-from-brabeion-academy/",
+   "published": "2026-12-21T22:07Z",
+   "summary": "The charter support group pulled a $1.2 million award from the Nampa-based school amid a state investigation into its finances and governance.",
    "text_status": "ok",
    "has_text": true
   },
@@ -446,24 +634,22 @@
    "has_text": true
   },
   {
-   "section": "world",
-   "source": "Reuters",
-   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
-   "url": "https://www.reuters.com/business/finance/an-emirati-firm-with-trump-family-ties-wanted-venezuela-gold-mine-white-houses-2026-12-21/",
-   "published": "2026-12-21T22:00Z",
-   "summary": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
-   "has_text": false
+   "section": "idaho",
+   "source": "Idaho Capital Sun",
+   "title": "What\u2019s in the college sports bill heading to Trump\u2019s desk?",
+   "url": "https://idahocapitalsun.com/2026/12/21/repub/whats-in-the-college-sports-bill-heading-to-trumps-desk/",
+   "published": "2026-12-21T22:06Z",
+   "summary": "WASHINGTON \u2014 The college sports world is on the cusp of a sweeping overhaul. A bill to set a national framework surrounding college athletes\u2019 pay is on its way to President Donald Trump\u2019s desk after sailing through the U.S. Senate Dec. 20 on a 71-27 vote. The upper chamber approved modifications made by the House to [\u2026]",
+   "text_status": "ok",
+   "has_text": true
   },
   {
-   "section": "biz",
-   "source": "Marketplace",
-   "title": "What the Fed will be watching in this week's inflation report",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3pTU2N2ajQtOHRvb2ZjVlNJa2FhLUVmUGQyQUlKakdOVWt2STltb0FNX2x6UUpYWmJPY2hjeEpBLUV3SXlVdDlHU2kxcnJlS1QyVUg1TTRId2c2VHdtemFVeUNlbWhRTVhVNVFjU0ZBdHRFdFlOUWtsMXdpY29jVlA0dnNhN2UzZlNuaTh3Z3dWSTVfSkl5LQ?oc=5",
-   "published": "2026-12-21T22:00Z",
-   "summary": "What the Fed will be watching in this week's inflation report www.marketplace.org",
+   "section": "world",
+   "source": "Reuters",
+   "title": "Trump imposes 100% tariff on US anthracite coal imports",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+   "published": "2026-12-21T22:04Z",
+   "summary": "Trump imposes 100% tariff on US anthracite coal imports Reuters",
    "url_resolved": false,
    "text_status": "google link not resolved",
    "has_text": false
@@ -471,12 +657,48 @@
   {
    "section": "biz",
    "source": "Reuters Business",
+   "title": "Trump imposes 100% tariff on US anthracite coal imports",
+   "url": "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/",
+   "published": "2026-12-21T22:04Z",
+   "summary": "Trump imposes 100% tariff on US anthracite coal imports Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Reuters",
    "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
    "published": "2026-12-21T22:00Z",
    "summary": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight Reuters",
    "url_resolved": false,
    "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Marketplace",
+   "title": "What the Fed will be watching in this week's inflation report",
+   "url": "https://www.marketplace.org/story/2026/12/21/what-the-fed-is-watching-in-novembers-pce-report",
+   "published": "2026-12-21T22:00Z",
+   "summary": "What the Fed will be watching in this week's inflation report www.marketplace.org",
+   "feed_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3pTU2N2ajQtOHRvb2ZjVlNJa2FhLUVmUGQyQUlKakdOVWt2STltb0FNX2x6UUpYWmJPY2hjeEpBLUV3SXlVdDlHU2kxcnJlS1QyVUg1TTRId2c2VHdtemFVeUNlbWhRTVhVNVFjU0ZBdHRFdFlOUWtsMXdpY29jVlA0dnNhN2UzZlNuaTh3Z3dWSTVfSkl5LQ?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "biz",
+   "source": "Reuters Business",
+   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+   "url": "https://www.reuters.com/business/finance/an-emirati-firm-with-trump-family-ties-wanted-venezuela-gold-mine-white-houses-2026-12-21/",
+   "published": "2026-12-21T22:00Z",
+   "summary": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -493,24 +715,22 @@
    "section": "world",
    "source": "Reuters",
    "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
-   "url": "https://www.reuters.com/world/africa/nearly-4000-unaccompanied-minors-stranded-spains-ceuta-government-says-2026-12-21/",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
    "published": "2026-12-21T21:57Z",
    "summary": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
    "section": "world",
    "source": "Reuters",
    "title": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars",
-   "url": "https://www.reuters.com/world/us/andrew-tristan-tate-moved-special-miami-jail-unit-remain-behind-bars-2026-12-21/",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ?oc=5",
    "published": "2026-12-21T21:55Z",
    "summary": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -527,24 +747,22 @@
    "section": "world",
    "source": "Reuters",
    "title": "Saddam Haftar to take over as Libya's eastern military chief, cementing family hold on power, official says",
-   "url": "https://www.reuters.com/world/africa/saddam-haftar-take-over-his-father-libyas-eastern-military-chief-lawmakers-local-2026-12-21/",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
    "published": "2026-12-21T21:54Z",
    "summary": "Saddam Haftar to take over as Libya's eastern military chief, cementing family hold on power, official says Reuters",
-   "feed_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
    "section": "world",
    "source": "Associated Press",
    "title": "Doctors turn to viruses in last-ditch effort to save a man\u2019s leg from amputation",
-   "url": "https://apnews.com/article/phage-superbug-antibiotic-resistance-pittsburgh-e02cbb0958c5a501cc5d75265da373b2",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd09vdzAwQXllZDBiaVdvZmx6QXFkZnNLbTdlbW1SaTloWi1rbFNabnZqZTFUYjZJX3RMbmZmVDE2ZHVhVjRMdF9HNEJZQ040SXlCbU1VcVJTTmF4cmhINndSVzhWLW5TZTFCYWxBOHJPSnJmVzQxZDE1WHdhc014Q2Ftd3RaRVd5NjJtOXJ6M0FSb19MMUIxLUlxeXVRLW1IdldtV21HQ0NBd0k?oc=5",
    "published": "2026-12-21T21:53Z",
    "summary": "Doctors turn to viruses in last-ditch effort to save a man\u2019s leg from amputation AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd09vdzAwQXllZDBiaVdvZmx6QXFkZnNLbTdlbW1SaTloWi1rbFNabnZqZTFUYjZJX3RMbmZmVDE2ZHVhVjRMdF9HNEJZQ040SXlCbU1VcVJTTmF4cmhINndSVzhWLW5TZTFCYWxBOHJPSnJmVzQxZDE1WHdhc014Q2Ftd3RaRVd5NjJtOXJ6M0FSb19MMUIxLUlxeXVRLW1IdldtV21HQ0NBd0k?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -561,6 +779,17 @@
    "section": "world",
    "source": "Associated Press",
    "title": "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5",
+   "published": "2026-12-21T21:49Z",
+   "summary": "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October AP News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October",
    "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
    "published": "2026-12-21T21:49Z",
    "summary": "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October AP News",
@@ -570,19 +799,19 @@
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5",
-   "published": "2026-12-21T21:49Z",
-   "summary": "US stocks roll to another gain and Wall Street\u2019s longest winning streak since October AP News",
+   "section": "world",
+   "source": "Associated Press",
+   "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
+   "published": "2026-12-21T21:47Z",
+   "summary": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump AP News",
    "url_resolved": false,
    "text_status": "google link not resolved",
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Associated Press",
+   "section": "biz",
+   "source": "AP Business",
    "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
    "url": "https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3",
    "published": "2026-12-21T21:47Z",
@@ -590,17 +819,6 @@
    "feed_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
    "url_resolved": true,
    "text_status": "site blocks automated fetch; headline only",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
-   "published": "2026-12-21T21:47Z",
-   "summary": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -617,12 +835,11 @@
    "section": "world",
    "source": "Associated Press",
    "title": "NFL Scores, News & Stats | Latest Super Bowl News",
-   "url": "https://apnews.com/hub/nfl",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
    "published": "2026-12-21T21:45Z",
    "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -632,6 +849,8 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR?oc=5",
    "published": "2026-12-21T21:45Z",
    "summary": "US House of Representatives approves chips export-control legislation Reuters",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -658,12 +877,13 @@
    "section": "biz",
    "source": "Marketplace",
    "title": "It\u2019s a tough time to be an American exporter",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS084SE9helJhLUZCU01qN3NINlE3RE02Xy1GNDdueERRcnUxX05uTFVVSHA3c0RmNTNFVEF0SEZhRHd5eXlURzNfT25tNy1fc0VCOHBLclRVLWkxSlBreThmRXpGU1dJUHRjZFVIYjZ5dXBkVmJqM1JMWE5MVHNmWF96Q29rQU5KQ2hwOS13XzJvdw?oc=5",
+   "url": "https://www.marketplace.org/story/2026/12/21/its-a-tough-time-to-be-an-american-exporter",
    "published": "2026-12-21T21:42Z",
    "summary": "It\u2019s a tough time to be an American exporter Marketplace.org",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
-   "has_text": false
+   "feed_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS084SE9helJhLUZCU01qN3NINlE3RE02Xy1GNDdueERRcnUxX05uTFVVSHA3c0RmNTNFVEF0SEZhRHd5eXlURzNfT25tNy1fc0VCOHBLclRVLWkxSlBreThmRXpGU1dJUHRjZFVIYjZ5dXBkVmJqM1JMWE5MVHNmWF96Q29rQU5KQ2hwOS13XzJvdw?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "tech",
@@ -688,23 +908,23 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Nvidia's troubles spur shareholder push for boardroom changes",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
+   "url": "https://www.reuters.com/legal/government/nvidias-troubles-spur-shareholder-push-boardroom-changes-2026-12-21/",
    "published": "2026-12-21T21:37Z",
    "summary": "Nvidia's troubles spur shareholder push for boardroom changes Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
    "section": "world",
    "source": "Associated Press",
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-   "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
    "published": "2026-12-21T21:36Z",
    "summary": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings AP News",
-   "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-   "url_resolved": true,
-   "text_status": "site blocks automated fetch; headline only",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -720,11 +940,12 @@
    "section": "biz",
    "source": "AP Business",
    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+   "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
    "published": "2026-12-21T21:36Z",
    "summary": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -750,11 +971,12 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Musk, SpaceX begin distributing shares to millions of children in US",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+   "url": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/",
    "published": "2026-12-21T21:34Z",
    "summary": "Musk, SpaceX begin distributing shares to millions of children in US Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -774,7 +996,18 @@
    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
    "published": "2026-12-21T21:31Z",
    "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Missing 75-year-old woman has been found safe",
+   "url": "https://www.kivitv.com/eagle/police-seek-publics-help-locating-missing-75-year-old-woman",
+   "published": "2026-12-21T21:31Z",
+   "summary": "Police had asked for the public's help locating Deborah, a vulnerable adult who was supposed to go to a doctor's appointment at St. Luke's Medical Center but never arrived.",
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -790,6 +1023,17 @@
    "section": "world",
    "source": "Associated Press",
    "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY?oc=5",
+   "published": "2026-12-21T21:30Z",
+   "summary": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests AP News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
    "url": "https://apnews.com/article/us-latin-america-china-rubio-visa-revocations-d07918131159a310632bc87cfeb375f2",
    "published": "2026-12-21T21:30Z",
    "summary": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests AP News",
@@ -800,25 +1044,15 @@
   },
   {
    "section": "biz",
-   "source": "AP Business",
-   "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY?oc=5",
-   "published": "2026-12-21T21:30Z",
-   "summary": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
-   "has_text": false
-  },
-  {
-   "section": "biz",
    "source": "Marketplace",
    "title": "Consumers feel better about consuming",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbl8zTkFDaW55TmlZZjlrbko5ZmJMS052ellLWHo3V1c1SzY0QkFmWVNlN20yM3FZX0RTSTNxY0Y3UzNBZVJsbzlLNlI0ZTF2c2tUR0tBYWxUNjFVRDlZMXhqVUdDcjRSWWN1SzVaS2JNVUFET2d1MUl5V1BUMnZ0WU5xdlBRQ25lSWdkOA?oc=5",
+   "url": "https://www.marketplace.org/episode/2026/12/21/consumers-feel-better-about-consuming",
    "published": "2026-12-21T21:30Z",
    "summary": "Consumers feel better about consuming marketplace.org",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
-   "has_text": false
+   "feed_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbl8zTkFDaW55TmlZZjlrbko5ZmJMS052ellLWHo3V1c1SzY0QkFmWVNlN20yM3FZX0RTSTNxY0Y3UzNBZVJsbzlLNlI0ZTF2c2tUR0tBYWxUNjFVRDlZMXhqVUdDcjRSWWN1SzVaS2JNVUFET2d1MUl5V1BUMnZ0WU5xdlBRQ25lSWdkOA?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -833,11 +1067,12 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+   "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
    "published": "2026-12-21T21:25Z",
    "summary": "Wall St closes higher for fourth straight day as Alphabet, Meta climb Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -847,7 +1082,19 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1pCd2ZSOFc5UUlqM24wb093WkoxT0llUWRrcUtsQzFwNGpaclZ6Yklod2hTZzJVcGhWQXdic05jUnR4akEzMXZxTi1kVHh2VFFyUU5tbGY0ZXJkWENsUWpsM3hzNURpc3JrcjhqZnM1U1lELTJwaTJYZFpJeWJMbjNuTTZuLVZkMm5CY0xkeGx6YUZnU2Vr?oc=5",
    "published": "2026-12-21T21:15Z",
    "summary": "SpaceX Starship blasts off on a test flight redo, aiming for a double catch back at the pad AP News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Idaho gas prices drop 80 cents in one month",
+   "url": "https://www.kivitv.com/news/local-news/idaho-gas-prices-drop-80-cents-in-one-month",
+   "published": "2026-12-21T21:15Z",
+   "summary": "Idaho ranks 29th in the country for the most expensive gas, despite typically ranking in the top 10.",
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "gaming",
@@ -866,28 +1113,32 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE?oc=5",
    "published": "2026-12-21T21:12Z",
    "summary": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba AP News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
    "has_text": false
   },
   {
    "section": "biz",
    "source": "AP Business",
    "title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE?oc=5",
+   "url": "https://apnews.com/article/cuba-guantanamo-bay-rubio-trump-havana-b6bccd3040fc57fa1ccf8023ee34b009",
    "published": "2026-12-21T21:12Z",
    "summary": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
    "section": "biz",
    "source": "AP Business",
    "title": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzRqUTZMNWRDcGViNVBYS0xhMDhuc3RKYWJyTTFYNHdBTVBsMHItb2RDZGFMelJZZ2FwNENFMDRxZHhZdmx6RW9KdGVVYWdOUGNGWWV6a1lyd21FVGdaLWtNLW05N0xyMndYOVUzZkxVNHNQSWgzNjFCRFZQbUZKdl9HTzdxYzA3UUs4Z3FicEJPd2ZzdXc2aUk1di1IcE5ZdkdVaWRnUFVQSVBFenRVQ1I4dG1JWGpn?oc=5",
+   "url": "https://apnews.com/article/un-caretaker-secretary-general-catherine-pollard-guterres-fbb80c64c40c1ef6858bf903caf2fe25",
    "published": "2026-12-21T21:09Z",
    "summary": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzRqUTZMNWRDcGViNVBYS0xhMDhuc3RKYWJyTTFYNHdBTVBsMHItb2RDZGFMelJZZ2FwNENFMDRxZHhZdmx6RW9KdGVVYWdOUGNGWWV6a1lyd21FVGdaLWtNLW05N0xyMndYOVUzZkxVNHNQSWgzNjFCRFZQbUZKdl9HTzdxYzA3UUs4Z3FicEJPd2ZzdXc2aUk1di1IcE5ZdkdVaWRnUFVQSVBFenRVQ1I4dG1JWGpn?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -936,8 +1187,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
    "published": "2026-12-21T20:46Z",
    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "tech",
@@ -946,8 +1196,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
    "published": "2026-12-21T20:46Z",
    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -981,6 +1230,17 @@
   },
   {
    "section": "world",
+   "source": "Associated Press",
+   "title": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmJmN0dvWWRBVlh4MHJmTmlSQVFBdWU0TGd6N1lwN0RhNGRub2hMT3BYQlhCOW9Ycm9jWS04RlVCd0RlSzVJOGtTVDBpeG1DcmRxMS05TjJPUURXTFdXRmxadjFWbFNrb3gzVUNzWUJoTWRDd1RqelNYZ2k5UzJfcElIY2tYeTZ3RXhtRXFjMVE0TVZQbVJwZF9ybVB3QjIxNDl3Ug?oc=5",
+   "published": "2026-12-21T20:32Z",
+   "summary": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage AP News",
+   "url_resolved": false,
+   "text_status": "google link not resolved",
+   "has_text": false
+  },
+  {
+   "section": "world",
    "source": "Reuters",
    "title": "Merry but moderate: US consumers bring wellness mindset to holidays",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ?oc=5",
@@ -992,11 +1252,12 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "Merry but moderate: US consumers bring wellness mindset to holidays",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ?oc=5",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/merry-moderate-us-consumers-bring-wellness-mindset-holidays-2026-12-21/",
    "published": "2026-12-21T20:32Z",
    "summary": "Merry but moderate: US consumers bring wellness mindset to holidays Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1015,28 +1276,43 @@
    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
    "published": "2026-12-21T20:29Z",
    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "biz",
    "source": "AP Business",
    "title": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWJZVzNHVnlvWFhyMFh3NUViOTRaT1YzUVlTUlRacEVfVG5zWnlYV2tzWk5uNmNpSUlNUC01cHAyRHF6VzYtWWRCMFNkdUttOC1mdTZ0TFNzREpJMHk3YVYzaGpkYzlGSkZCcTZBQVZyZDIyQ3JsdUV4R0lkQUxybzlsRDVHN2tmLUU1ZDhvMk9DSHRkTEE4YU4weHo?oc=5",
+   "url": "https://apnews.com/article/payton-gendron-buffalo-death-penalty-ba64b0b0eaa8f56470898590e1f6c314",
    "published": "2026-12-21T20:29Z",
    "summary": "Man found guilty of hate crimes in killing 10 Black people in New York, may receive a death sentence AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWJZVzNHVnlvWFhyMFh3NUViOTRaT1YzUVlTUlRacEVfVG5zWnlYV2tzWk5uNmNpSUlNUC01cHAyRHF6VzYtWWRCMFNkdUttOC1mdTZ0TFNzREpJMHk3YVYzaGpkYzlGSkZCcTZBQVZyZDIyQ3JsdUV4R0lkQUxybzlsRDVHN2tmLUU1ZDhvMk9DSHRkTEE4YU4weHo?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
    "section": "biz",
    "source": "AP Business",
    "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUJDckZHSk1xNmVGczBLdVU5aTk5aWg3RE9zUDV3THd2bGowRERzMm85Tll0SzFZWVkzdWFKbkF0NDZ2cFE0TkJmZEE1eWxuczRkMmY0eUZSbTZ5eU1nTTc0eDE4T2FYS0Z6Wm5UMjQtREdlemR6NjFjcTNnMDhDUzRMV0Uyc3hNcUJ5OU9nU0FpaVRRV3ZsaHV1Zw?oc=5",
+   "url": "https://apnews.com/article/national-parks-trump-reorganization-b78c2912872d4a1838ca0a24fcf25375",
    "published": "2026-12-21T20:29Z",
    "summary": "Trump administration shakes up national parks and wildlife service after deep staff cuts AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUJDckZHSk1xNmVGczBLdVU5aTk5aWg3RE9zUDV3THd2bGowRERzMm85Tll0SzFZWVkzdWFKbkF0NDZ2cFE0TkJmZEE1eWxuczRkMmY0eUZSbTZ5eU1nTTc0eDE4T2FYS0Z6Wm5UMjQtREdlemR6NjFjcTNnMDhDUzRMV0Uyc3hNcUJ5OU9nU0FpaVRRV3ZsaHV1Zw?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "Reuters Business",
+   "title": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case",
+   "url": "https://www.reuters.com/legal/litigation/us-olympian-seeks-33-million-alleging-wrongful-prosecution-reflecting-pool-case-2026-12-21/",
+   "published": "2026-12-21T20:28Z",
+   "summary": "US Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObVcyRjJkdlVIb2RRM0xnNXZndjNOdzZWazJLUUh2bU9LbzlXd3FKek5TVXg5ZlNTOGUtcGVjMjAtLUVCWHhPLUVxTW5KaTNJeTh3c09kc05IOG12NU1zZkNIRkcwQksyVW55U19GWWZJNElDMDBrNlg0ZmE4cTVVUWhHWEZOcHctdUhXNFpyWldxbzFVOU1oQldWNWtWT29CVEtxV3dIY0xlakhWcUlRU256eV9SaDNuVU03aUtkQTlwYkVFT2tKSE5DSjg?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1061,22 +1337,24 @@
    "section": "biz",
    "source": "AP Business",
    "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5",
+   "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
    "published": "2026-12-21T20:26Z",
    "summary": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
    "section": "biz",
    "source": "Reuters Business",
    "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
    "published": "2026-12-21T20:26Z",
    "summary": "Oil settles higher as Middle East attacks outweigh concerns about oversupply Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1111,11 +1389,21 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+   "url": "https://www.reuters.com/legal/transactional/us-lender-capital-one-buy-carscom-993-million-auto-finance-push-2026-12-21/",
    "published": "2026-12-21T20:19Z",
    "summary": "US lender Capital One to buy Cars.com in $993 million auto-finance push Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+   "published": "2026-12-21T20:16Z",
+   "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92 AP News",
    "has_text": false
   },
   {
@@ -1125,6 +1413,18 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzY5dWRPZlZiWDExM2JlUzVCZVl4YTlsQ1FKSEIwOU44bU5SMEpGa29ZRFN4Tjd3bW5aXzhrcGF3Zi0xV0lwb2EySFJHTnRfZDBIeG56UVlLY0dsbEpCY0Q5S2VQSlZld05kRkY2VlZOU0U5VVBaWElmYzBNSFdCb1BudjA3cVFwVF9LZGoyUHJDdmJ5S1hiSEFKalpXUVVBMGNYcjI2ci1Kd0M0VmVmNHB6bmxkOGV3Q1E?oc=5",
    "published": "2026-12-21T20:16Z",
    "summary": "Egyptian archaeologists find sarcophagi linked to prince who restored ancient monuments Reuters",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
+   "url": "https://apnews.com/article/frankie-valli-four-seasons-obit-244894932d3d7a257e99e58f7b7415e8",
+   "published": "2026-12-21T20:16Z",
+   "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92 AP News",
+   "feed_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1147,23 +1447,12 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmJmN0dvWWRBVlh4MHJmTmlSQVFBdWU0TGd6N1lwN0RhNGRub2hMT3BYQlhCOW9Ycm9jWS04RlVCd0RlSzVJOGtTVDBpeG1DcmRxMS05TjJPUURXTFdXRmxadjFWbFNrb3gzVUNzWUJoTWRDd1RqelNYZ2k5UzJfcElIY2tYeTZ3RXhtRXFjMVE0TVZQbVJwZF9ybVB3QjIxNDl3Ug?oc=5",
-   "published": "2026-12-21T20:11Z",
-   "summary": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage AP News",
-   "has_text": false
-  },
-  {
    "section": "biz",
    "source": "AP Business",
    "title": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmJmN0dvWWRBVlh4MHJmTmlSQVFBdWU0TGd6N1lwN0RhNGRub2hMT3BYQlhCOW9Ycm9jWS04RlVCd0RlSzVJOGtTVDBpeG1DcmRxMS05TjJPUURXTFdXRmxadjFWbFNrb3gzVUNzWUJoTWRDd1RqelNYZ2k5UzJfcElIY2tYeTZ3RXhtRXFjMVE0TVZQbVJwZF9ybVB3QjIxNDl3Ug?oc=5",
    "published": "2026-12-21T20:11Z",
    "summary": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -1173,8 +1462,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
    "published": "2026-12-21T20:05Z",
    "summary": "Lebanon arrests 9 former security officials as an indictment is unsealed in 2020 Beirut port blast AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -1186,6 +1473,18 @@
    "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn't happening, at least not at id Software, though the team did tinker with a concept for Perfect Dark once upon a time. Read more",
    "text_status": "ok",
    "has_text": true
+  },
+  {
+   "section": "biz",
+   "source": "Reuters Business",
+   "title": "Italy government wins budget confidence vote after voter-friendly revisions",
+   "url": "https://www.reuters.com/business/finance/italy-hold-budget-confidence-vote-after-voter-friendly-revisions-2026-12-21/",
+   "published": "2026-12-21T19:57Z",
+   "summary": "Italy government wins budget confidence vote after voter-friendly revisions Reuters",
+   "feed_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3J0MUFqdFU3b1RHaThJQWpfX21nbFV6WnFVc2JMaVNHbnFPUFd3b2VaM19UNVFsVmpIU09pWEMxVjVJTEUtTGdfNFk0SFNNYXZLLWNyUzV0LVdydnZaUDFJZEVHR216Tk5KSE45T3pERThBLTkxbWxoRUhXT01xenhEVHlkWGRtUmhWZlpBNVpyU0V3dEFQSWlGSzhkbHlqOWhMNnhxNEQ5N2xfdWgwNS1ZR1M1OUFr?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
   },
   {
    "section": "world",
@@ -1209,11 +1508,12 @@
    "section": "biz",
    "source": "Reuters Business",
    "title": "UK man in Pelicot-type rape case sentenced to at least 24 years in jail",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5",
+   "url": "https://www.reuters.com/legal/litigation/uk-man-pelicot-type-rape-case-presented-himself-perfect-husband-court-hears-2026-12-21/",
    "published": "2026-12-21T19:52Z",
    "summary": "UK man in Pelicot-type rape case sentenced to at least 24 years in jail Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1223,7 +1523,16 @@
    "url": "https://www.ktvb.com/article/news/local/outreach/12-strays-of-christmas/dogs-cats-animals-2026-adoption-idaho-humane-society/277-e1f57d18-9040-4744-918a-5c352e9f3dfe",
    "published": "2026-12-21T19:50Z",
    "summary": "KTVB will host an adorable, adoptable animal friend each weekday on the News at Noon, sponsored by the Idaho Humane Society.",
-   "text_status": "fetch failed HTTPError",
+   "text_status": "site blocks automated fetch; headline only",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KTVB",
+   "title": "Scott Slant: Broncos\u2019 worries come home to roost",
+   "url": "https://www.ktvb.com/article/opinion/columnists/scott-slant/boise-state-football-texas-college-football-playoff-first-round-loss-missed-opportunities-maddux-madsen-dylan-riley-canaan-moore/277-8de1ed7c-018e-4e26-8d7b-01dd948e45d8",
+   "published": "2026-12-21T19:50Z",
+   "summary": "There was always a possibility it could be a 44-18 kind of game at Texas, but I didn\u2019t have \u201cBoise State shoots self in foot\u201d on my bingo card.",
    "has_text": false
   },
   {
@@ -1237,43 +1546,15 @@
    "has_text": true
   },
   {
-   "section": "world",
-   "source": "Reuters",
-   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
-   "published": "2026-12-21T19:47Z",
-   "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script Reuters",
-   "has_text": false
-  },
-  {
    "section": "biz",
    "source": "Reuters Business",
    "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+   "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
    "published": "2026-12-21T19:47Z",
    "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5",
-   "published": "2026-12-21T19:44Z",
-   "summary": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5",
-   "published": "2026-12-21T19:44Z",
-   "summary": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
+   "feed_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+   "url_resolved": true,
+   "text_status": "site blocks automated fetch; headline only",
    "has_text": false
   },
   {
@@ -1283,6 +1564,15 @@
    "url": "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/",
    "published": "2026-12-21T19:40Z",
    "summary": "Matt Dinniman's Dungeon Crawler Carl is getting a movie adaptation in addition to a Peacock TV show \u2014 and Taika Waititi's on board.",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KBOI",
+   "title": "Where to recycle holiday lights and dispose of Christmas trees in the Treasure Valley",
+   "url": "https://idahonews.com/news/local/where-to-recycle-holiday-lights-and-dispose-of-christmas-trees-in-the-treasure-valley",
+   "published": "2026-12-21T19:40Z",
+   "summary": "Where to recycle holiday lights and dispose of Christmas trees in the Treasure Valley",
    "text_status": "ok",
    "has_text": true
   },
@@ -1302,8 +1592,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
    "published": "2026-12-21T19:39Z",
    "summary": "Anthropic launches Claude 5.6 models with tighter safeguards Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -1322,8 +1610,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlJpQmZ5eFhtTDMyUURtb1pIZHpJYUgtTTlBb1hybEdmZDJOYjR2cF9jdGs5ZzFpQ1I5X3pjRnB5aUIyRTU5M2FFZEsxeXRGcGNmVG80dGdjczVvaGpMOGtMMUZBbE8tYWkyYUV0TFlyUElqcUw1Y2hlQzZQci0xQU81aXpaYXdwQlFjNVVvUTBHNHJ4aGJpcEhobW9KZzA0UTF1ajQ2b2lzWjJFU2tmWXNEWWJhaWFtb3Fj?oc=5",
    "published": "2026-12-21T19:38Z",
    "summary": "A journalist dies in detention in Azerbaijan AP News",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -1357,24 +1643,6 @@
   {
    "section": "world",
    "source": "Associated Press",
-   "title": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA?oc=5",
-   "published": "2026-12-21T19:29Z",
-   "summary": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA?oc=5",
-   "published": "2026-12-21T19:29Z",
-   "summary": "Heavy Pacific Northwest snow snarls Christmas travel, knocks out power for hundreds of thousands AP News",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
    "title": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZG1hdXlscWgyS0xFZnpWUkFlRzZlVjNmZTZaV3p0aVBtZDVnZHVzR0dsRVJOVHZSU2piaEhVbElLZk02V1pYajV3azBrTzY1OVV5Q1VIT1BmT0VXV05NS2FjY1VrUmc0QUd5SzVNNGMxYzVIc012N00wNVYyanl2dVd1WXhSQzk2aU9fcHhzc3dBdnRCYlJ4dmhCR1N1cmRVQXdweUpBVUJ1LXE5RVBF?oc=5",
    "published": "2026-12-21T19:19Z",
@@ -1389,6 +1657,16 @@
    "published": "2026-12-21T19:19Z",
    "summary": "Congress moves to ban prediction market bets on deaths, assassinations and wars AP News",
    "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Business Review",
+   "title": "Survey: 62% of executives and workers say the 9 to 5 will fade by 2030",
+   "url": "https://idahobusinessreview.com/2026/12/21/survey-62-of-executives-and-workers-say-the-9-to-5-will-fade-by-2030/",
+   "published": "2026-12-21T19:19Z",
+   "summary": "A G-P survey of 3,100 executives and 4,000 workers finds 62% expect the 9 to 5 schedule to become a thing of the past as work-life balance gains priority. The post Survey: 62% of executives and workers say the 9 to 5 will fade by 2030 appeared first on Idaho Business Review .",
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -1415,8 +1693,6 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
    "published": "2026-12-21T19:18Z",
    "summary": "Anthropic revises Claude Constitution to curb AI agent misuse Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -1454,8 +1730,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
    "published": "2026-12-21T19:12Z",
    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -1521,6 +1796,36 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "Idaho Business Review",
+   "title": "Tips to help consumers spot and avoid holiday shopping scams",
+   "url": "https://idahobusinessreview.com/2026/12/21/tips-to-help-consumers-spot-and-avoid-holiday-shopping-scams/",
+   "published": "2026-12-21T19:06Z",
+   "summary": "As holiday shopping picks up, so do opportunities for scammers. Consumers shopping online, tracking packages, buying gift cards or donating to charities can encounter increasingly convincing fraud attempts. Scammers are ... The post Tips to help consumers spot and avoid holiday shopping scams appeared first on Idaho Business Review .",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Business Review",
+   "title": "The IBR Interviews of Highly Effective People: Sarah McLean",
+   "url": "https://idahobusinessreview.com/2026/12/21/sarah-mclean-of-middleton-on-building-big-damn-dog-co-with-her-husband/",
+   "published": "2026-12-21T19:02Z",
+   "summary": "Sarah McLean shares how her farm roots and operations career led her and husband Jared to launch Big Damn Dog Co., a supplement business for large dogs. The post The IBR Interviews of Highly Effective People: Sarah McLean appeared first on Idaho Business Review .",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Business Review",
+   "title": "Specific Treasure Valley real estate market shaping up like other big markets",
+   "url": "https://idahobusinessreview.com/2026/12/21/treasure-valley-industrial-market-mirrors-inland-empire-broker-says/",
+   "published": "2026-12-21T19:01Z",
+   "summary": "Woods Commercial Group's Bob Woods says Boise-area industrial real estate mirrors the Inland Empire's growth, with Micron driving demand and an 8.3% vacancy rate. The post Specific Treasure Valley real estate market shaping up like other big markets appeared first on Idaho Business Review .",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
    "section": "tech",
    "source": "The Verge",
    "title": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -1539,6 +1844,15 @@
    "summary": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update , the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more",
    "text_status": "ok",
    "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Business Review",
+   "title": "Commercial Real Estate Roundup for Dec. 18, 2026",
+   "url": "https://idahobusinessreview.com/2026/12/21/commercial-real-estate-roundup-for-dec-18-2026/",
+   "published": "2026-12-21T19:00Z",
+   "summary": "TOK Commercial, Colliers Paragon and Summit Commercial Group brokered lease and sale deals across Boise, Meridian, Nampa and Twin Falls in Idaho's latest roundup. The post Commercial Real Estate Roundup for Dec. 18, 2026 appeared first on Idaho Business Review .",
+   "has_text": false
   },
   {
    "section": "gaming",
@@ -1568,6 +1882,16 @@
    "published": "2026-12-21T18:49Z",
    "summary": "Nintendo's Play the Hits holiday sale is now live on the Switch and Switch 2 eShop and includes hundreds of great deals on digital games.",
    "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KBOI",
+   "title": "Idaho gas prices fall to $3.12 as holiday travel ramps up",
+   "url": "https://idahonews.com/news/local/idaho-gas-prices-fall-to-312-as-holiday-travel-ramps-up",
+   "published": "2026-12-21T18:36Z",
+   "summary": "Idaho gas prices fall to $3.12 as holiday travel ramps up",
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -1604,8 +1928,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5",
    "published": "2026-12-21T18:35Z",
    "summary": "Puma turnaround troubles raise prospect of further cost cuts and investor support Reuters",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -1624,24 +1946,6 @@
    "url": "https://www.polygon.com/ahsoka-season-2-first-look-lightsaber-battle/",
    "published": "2026-12-21T18:33Z",
    "summary": "Disney just dropped a first look at Ahsoka season 2 featuring an extended lightsaber duel.",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
-   "published": "2026-12-21T18:32Z",
-   "summary": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
-   "published": "2026-12-21T18:32Z",
-   "summary": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate AP News",
    "has_text": false
   },
   {
@@ -1687,15 +1991,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDcwUHctM0R3eW1xNjhoZE5wMWdzOVlacmR4R1B3WkNLXzAwamJDWFZyZ0xTNTc3QXI1ZFNWNzRnZTAzT1h4SXdEZ1dHOFc1ckxqY3VybnZpaWNjNDh2YWE3ZWFxeExrcDBWSWhsSlc5VVdvM3packhWbUU5QW9VSklFS0R3bDd0bVg4ZU52OGZvaG14UTBPcWoyM0NZVzRnM2FCaXlxNXFkU1N5Mzg0RjJjTzJhWXU0b1hkNA?oc=5",
    "published": "2026-12-21T18:25Z",
    "summary": "Boeing sees GE engine issue fix as key to 777X certification Reuters",
-   "has_text": false
-  },
-  {
-   "section": "gaming",
-   "source": "Polygon",
-   "title": "Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise",
-   "url": "https://www.polygon.com/doom-id-software-perfect-dark-reboot/",
-   "published": "2026-12-21T18:25Z",
-   "summary": "Perfect Dark reboot was explored at Doom developer id Software, though it didn\u2019t get far",
    "has_text": false
   },
   {
@@ -1791,12 +2086,34 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Nampa Christmas tree recycling program returns",
+   "url": "https://www.idahopress.com/news/local/nampa-christmas-tree-recycling-program-returns/article_2fcf8697-1d4b-483e-b619-eaec2441b57f.html",
+   "published": "2026-12-21T18:00Z",
+   "summary": "Nampa Christmas tree recycling program returns Idaho Press",
+   "feed_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXJPRGRKUzFrZWJ4V2oxZkVhSk9jRDdKN1NxVEs5SGRNeG5hdmRDQnJzeWMtZk1BSDBva2g3MTg2RlZTc2RWZWdPQ2FpbkNQU0c0QVVjbDZ2SEhRTlRocEptWk5FQVlWTEdpbFBQbkUxeGxSTDlWczgxZ3lSeXNWX2tJZlVoZ0UzemoteHZfblllM1lNcFZRMHN0MGpEc2NJRzRfV0JZUmJJZ3E4aTA4b2ZQa3JTLU96OHZfWTE0dDg1R3NfVG9GN1pEOElUZVk?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
    "section": "world",
    "source": "BBC",
    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
    "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
    "published": "2026-12-21T17:59Z",
    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "2 fans plead guilty to a felony for running on the field at the Super Bowl",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1NrSkJUQVlRLUlRN1lnVHk2ZkJEbDBNdl9yVjBzVW9qbXhYeDR0REpMRlZhRXhSM0h5M0R1eVBQNkJiTGo4aXEzMzNmU2FScTRqSzMtenNxWmNmdjY4TzdDYnBDT3hhcXo2ckxWNkM5Mi1PMkhKODBXaEt2MWFnY2JzQ1dtMURybGYwNGNyVlc?oc=5",
+   "published": "2026-12-21T17:58Z",
+   "summary": "2 fans plead guilty to a felony for running on the field at the Super Bowl AP News",
    "has_text": false
   },
   {
@@ -1806,6 +2123,37 @@
    "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
    "published": "2026-12-21T17:57Z",
    "summary": "With Christmas just days away, it\u2019s getting harder to find gifts on sale that\u2019ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon\u2019s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [\u2026]",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "world",
+   "source": "Reuters",
+   "title": "Libya's Khalifa Haftar cements family rule in east with handover to son",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHBlZkdqSW1yTjlfR001dDkybmZxLWYyQnR4TzlfLXBZUURGYUo4dHFtQkdCR2Q2VWNCcDdEaDJXTG0weDZzQS1IallPajVoRHBycDFiaFRpQ1hpYWpGc1VUWmdKUUNXeE1FTjhna2ZFd1JRdXBURnd0UktvNVZaSXYtdjJXUkVHa2V6dEJsQzgtNk9aTG5MOFFhTnZUdWdnNHBMT2UxcnVQc19qNVJvWFphUQ?oc=5",
+   "published": "2026-12-21T17:56Z",
+   "summary": "Libya's Khalifa Haftar cements family rule in east with handover to son Reuters",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "Boise State Public Radio",
+   "title": "Idaho hop production rebounds, reclaiming second place nationally",
+   "url": "https://www.boisestatepublicradio.org/environment/2026-12-21/idaho-hops-beer-production",
+   "published": "2026-12-21T17:52Z",
+   "summary": "Idaho hop production rebounds, reclaiming second place nationally Boise State Public Radio",
+   "feed_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOam1QeFNuN3pmYlVsQ1NhcFk1UEl6M3EtWWktZzJzYzYxbWlUTXVNNUFYRlBaYWF1dEJ5TFVhSU1LSFBoNkdlYmU1M3Z0d2pIMkdoZExxZ3JwWmcxZzdEQi1NMnh1M3llTzh2Z0d0Y2NGbnhsY2NSaDhPUDduUDU2YnlzTlpLdk1mblBTb0VHUHY?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "Boise State Public Radio",
+   "title": "Idaho hop production rebounds, reclaiming second place nationally",
+   "url": "https://www.boisestatepublicradio.org/environment/2026-12-21/idaho-hops-beer-production",
+   "published": "2026-12-21T17:52Z",
+   "summary": "Idaho produced 11% more hops in 2026 than last year and has fully regained the number two spot for domestic hop production. Hops are the main flavor ingredient in beer.",
    "has_text": false
   },
   {
@@ -1835,15 +2183,6 @@
    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
    "published": "2026-12-21T17:42Z",
    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "2 fans plead guilty to a felony for running on the field at the Super Bowl",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1NrSkJUQVlRLUlRN1lnVHk2ZkJEbDBNdl9yVjBzVW9qbXhYeDR0REpMRlZhRXhSM0h5M0R1eVBQNkJiTGo4aXEzMzNmU2FScTRqSzMtenNxWmNmdjY4TzdDYnBDT3hhcXo2ckxWNkM5Mi1PMkhKODBXaEt2MWFnY2JzQ1dtMURybGYwNGNyVlc?oc=5",
-   "published": "2026-12-21T17:38Z",
-   "summary": "2 fans plead guilty to a felony for running on the field at the Super Bowl AP News",
    "has_text": false
   },
   {
@@ -1935,6 +2274,24 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1JVZlhzQ0JaVlZXelhWNUhDdXlsbjRVN0NMa1lMX2l6UzR3RWkxUEFCUnlTMFNHajU5RzFfV1RHVTEza2JxbEJFT1oxM3JLbldaWlNSVzJmTzhrVTdVZ1RnRzJaTXRfNm1FVk1ITUxTWVpyTFljTWU1QTZnX25YNWZxbnJjR0R3TXdmUzlUdHJQUQ?oc=5",
    "published": "2026-12-21T17:19Z",
    "summary": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles AP News",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5",
+   "published": "2026-12-21T17:16Z",
+   "summary": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86 AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5",
+   "published": "2026-12-21T17:16Z",
+   "summary": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86 AP News",
    "has_text": false
   },
   {
@@ -2210,6 +2567,15 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "KTVB",
+   "title": "Christmas week starts blustery, cold before a brief short spell heading into the holiday weekend",
+   "url": "https://www.ktvb.com/article/news/local/idaho-weather-forecast-treasure-valley-boise-meridian-nampa-caldwell/277-314988364",
+   "published": "2026-12-21T16:38Z",
+   "summary": "The daily forecast from Idaho's trusted KTVB First Alert Weather team.",
+   "has_text": false
+  },
+  {
    "section": "gaming",
    "source": "PC Gamer",
    "title": "Logitech G Pro X3 Superstrike review",
@@ -2408,8 +2774,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
    "published": "2026-12-21T15:54Z",
    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -2460,12 +2825,13 @@
    "section": "biz",
    "source": "Marketplace",
    "title": "Marketplace - Business News & Economic Stories for Everyone",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tSnFscjJFNnpJWVJSVTdzQ1dSNmVURjV0REY2RC0xcjgxd245aXRNSkoxOHhoVnRuc1F4N2JPTVhYQQ?oc=5",
+   "url": "https://www.marketplace.org/",
    "published": "2026-12-21T15:45Z",
    "summary": "Marketplace - Business News & Economic Stories for Everyone marketplace.org",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
-   "has_text": false
+   "feed_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tSnFscjJFNnpJWVJSVTdzQ1dSNmVURjV0REY2RC0xcjgxd245aXRNSkoxOHhoVnRuc1F4N2JPTVhYQQ?oc=5",
+   "url_resolved": true,
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "tech",
@@ -2546,7 +2912,8 @@
    "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
    "published": "2026-12-21T15:23Z",
    "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -2573,7 +2940,6 @@
    "url": "https://www.ktvb.com/article/news/local/idaho/more-than-6200-idaho-power-customers-without-electricity-in-western-idaho/277-f2d0316e-4a4a-461b-97e8-9805d675721b",
    "published": "2026-12-21T15:20Z",
    "summary": "Idaho Power's outage map showed 15 active outages affecting 1,426 customers after Sunday night outages in McCall and other areas.",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -2605,11 +2971,29 @@
   },
   {
    "section": "world",
+   "source": "Associated Press",
+   "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkZPaktCYzdMRU9sbWVheGZLdWVKaFc3eDNjSjhWMWJhdDA4MEJLVTJvWXFTZEQ5WGFsN2hZUW5wZXVJbVRuQk5ia0R0aGttOFd0SzJLandrRzlFU0Rkc1hadDlIaFZReG9kcmh5cEVFZ2JFcVkwdVQyMHY4Sk1DV3lZVHBWUXRwWFdjX2dB?oc=5",
+   "published": "2026-12-21T15:07Z",
+   "summary": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner AP News",
+   "has_text": false
+  },
+  {
+   "section": "world",
    "source": "Reuters",
    "title": "Trane bets on AI data center demand with $6.75 billion Baltimore Aircoil buyout",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNem9JODY5WFc0N3ZWb0ljaTRCbWhkeE9uel9sYVRxaVRlenV6UGZlNEdUaVlCanpxSXRpbHE3OW1LTFdFYWlCMG1hdU5YdVBkT1JZUmpBREZnU1JscmM0YjI2NDlmNlc2VFZJa0NndGVQS1RKYnUzcXFRMXhZejdEYkcyWGpFV3RzYi1fUWpXNkJOQnVSM0JwV1RfZlkyVXJ1WjBRcmUxSEJsV0lR?oc=5",
    "published": "2026-12-21T15:07Z",
    "summary": "Trane bets on AI data center demand with $6.75 billion Baltimore Aircoil buyout Reuters",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkZPaktCYzdMRU9sbWVheGZLdWVKaFc3eDNjSjhWMWJhdDA4MEJLVTJvWXFTZEQ5WGFsN2hZUW5wZXVJbVRuQk5ia0R0aGttOFd0SzJLandrRzlFU0Rkc1hadDlIaFZReG9kcmh5cEVFZ2JFcVkwdVQyMHY4Sk1DV3lZVHBWUXRwWFdjX2dB?oc=5",
+   "published": "2026-12-21T15:07Z",
+   "summary": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner AP News",
    "has_text": false
   },
   {
@@ -2710,8 +3094,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEFVa3lsSGRneUVPUEtVYUI1cXpseTkzZDUxY1h0X3FhakYweFlpN01QaXA0dnExd1RlWU01dU9VVEVBVTFuOGk0SWF2Y2poZUFhRmlobVFxbEI5blZERzU4S3plRWRQQWpVSlNKa18zeWxvNG9wZ2hvd2c3c24wa1BSbnQ0N0xpaXV6dS1aRjhtMjlxMWpRemNQdkpDcTlJTEtUeG4wLWEzZw?oc=5",
    "published": "2026-12-21T14:55Z",
    "summary": "\"Welcome to our wildfire-resilient neighborhood\" Marketplace.org",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -2796,15 +3178,6 @@
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "Spain's PP to lead both houses of parliament after agreement with far-right Vox",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkxPOHBoTWFPOEZ5a21MUmFvSGtwdHBoTllJQ1plTG80YzhBMnpHbzV2cVYyeGN2OC1uVHZHR1c3c3dqUnBoSkFoUW9zMFlOaTVvQmJoYnJOUFdYRlhJVkJHM09WVGctUWtSaEs4T1I4eGltX1BWbDh6X0lCR0Y5WklhMWJPUGxWZ094OXBZWlEycTlYT0hYT1hjU1ZMLUFJdWsxQU51WV9OS2d5eXFMamdoaXg?oc=5",
-   "published": "2026-12-21T14:44Z",
-   "summary": "Spain's PP to lead both houses of parliament after agreement with far-right Vox Reuters",
-   "has_text": false
-  },
-  {
    "section": "tech",
    "source": "Ars Technica",
    "title": "New heart disease guidelines change how doctors calculate risk\u2014and how you can lower it",
@@ -2823,13 +3196,30 @@
    "has_text": false
   },
   {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
+   "published": "2026-12-21T14:31Z",
+   "summary": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
+   "published": "2026-12-21T14:31Z",
+   "summary": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate AP News",
+   "has_text": false
+  },
+  {
    "section": "idaho",
    "source": "KTVB",
    "title": "Boise gas prices dip 22 cents, continuing downward trend",
    "url": "https://www.ktvb.com/article/traffic/gas-prices/boise-gas-prices-dip-22-cents/277-6c1d68a8-9479-49dc-a32c-4af809dde2c7",
    "published": "2026-12-21T14:23Z",
    "summary": "Gas prices in Boise have fallen by 22.1 cents this week to $3.08 per gallon, according to GasBuddy's survey.",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -2857,8 +3247,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHVoY3hYMUFtSWYzLWVLVGYtUVp0bVpfajlHbjE2d1I2ZFFuRllPV2ZRbzlpWmhERFZXeENyMEJsQUtTY040a0lhQVozMTRuWU03SE1NaGl1bmVGeFNwVUxma0k3Y05DMzMtUnI4dUgybWpWMWxpUlR2QWFOZk5qOWlGWThqZERheHM4MmlnZjNyZkw3MEkwVUxxalhPNmhDYW5lLWtERm1rNVI3?oc=5",
    "published": "2026-12-21T14:15Z",
    "summary": "Consumers are a little more upbeat \u2014 and still spending a lot more Marketplace.org",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -2870,24 +3258,6 @@
    "summary": "We like to say, round these parts, that playing Skeal is an RPS tradition. And indeed it is: every year, around Christmas time, one of us shakes off the end-of-year exhaustion just long enough to drop the free browser version into your lap, with the assurances that it\u2019s funny and only four minutes long and clever in a silly way (or, silly in a clever way). It\u2019s usually agreed that further description would only cheapen the Skeal experience, and that\u2019s another tradition I\u2019m respecting here. Read more",
    "text_status": "ok",
    "has_text": true
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkZPaktCYzdMRU9sbWVheGZLdWVKaFc3eDNjSjhWMWJhdDA4MEJLVTJvWXFTZEQ5WGFsN2hZUW5wZXVJbVRuQk5ia0R0aGttOFd0SzJLandrRzlFU0Rkc1hadDlIaFZReG9kcmh5cEVFZ2JFcVkwdVQyMHY4Sk1DV3lZVHBWUXRwWFdjX2dB?oc=5",
-   "published": "2026-12-21T14:03Z",
-   "summary": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkZPaktCYzdMRU9sbWVheGZLdWVKaFc3eDNjSjhWMWJhdDA4MEJLVTJvWXFTZEQ5WGFsN2hZUW5wZXVJbVRuQk5ia0R0aGttOFd0SzJLandrRzlFU0Rkc1hadDlIaFZReG9kcmh5cEVFZ2JFcVkwdVQyMHY4Sk1DV3lZVHBWUXRwWFdjX2dB?oc=5",
-   "published": "2026-12-21T14:03Z",
-   "summary": "New US soccer coach Roberto Martinez wants 'arrogance and personality' of a World Cup winner AP News",
-   "has_text": false
   },
   {
    "section": "world",
@@ -3089,7 +3459,8 @@
    "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
    "published": "2026-12-21T13:26Z",
    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -3161,7 +3532,8 @@
    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
    "published": "2026-12-21T13:08Z",
    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -3173,12 +3545,12 @@
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1phNVJIQmRkRUxtOGZ3MGFKSEFHTGVUNG9FUC0tSExYNnVPMkZ0VkdTN1l2TXhVQUxRWU81Nm9Ib3FBU0xDRXRtNVlNRVY0RlpxMU1SUDgySnBQTndnUGlzVk5scHdUVHpheGM5aklDMkRUZUZrQXdSTFM2STFRdy00MlBJRzM2NnlPb25jOEtwUlRTMVRzeUprX2VCX3NIUzRGaE5RMktCM1RTSlZJQ1ZHbDBCbmk1T3VUYzFtdGVHMEk?oc=5",
-   "published": "2026-12-21T13:08Z",
-   "summary": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row Reuters",
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Around 1,100 Idaho Power customers face outages on Monday morning",
+   "url": "https://www.kivitv.com/news/local-news/in-your-neighborhood/more-than-3-500-idaho-power-customers-face-outages-on-monday-morning",
+   "published": "2026-12-21T13:05Z",
+   "summary": "As of 2:45 p.m., the number of customers without power has been reduced to around 1100, down from nearly 3,500 earlier in the day",
    "has_text": false
   },
   {
@@ -3216,7 +3588,8 @@
    "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
    "published": "2026-12-21T13:01Z",
    "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "gaming",
@@ -3229,12 +3602,30 @@
    "has_text": true
   },
   {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Stories through stones; Garden City business Rockitecture using local sediment to create custom design",
+   "url": "https://www.kivitv.com/news/stories-through-stones-garden-city-business-rockitecture-using-local-sediment-to-create-custom-design",
+   "published": "2026-12-21T12:59Z",
+   "summary": "Looking for a holiday gift that rocks? One Garden City business is helping Idahoans give something unique this holiday season, turning locally sourced stones into personalized creations built to last.",
+   "has_text": false
+  },
+  {
    "section": "biz",
    "source": "Reuters Business",
    "title": "US Senate passes export-control legislation amid Nvidia concerns",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
    "published": "2026-12-21T12:57Z",
    "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Kuna School District Community Resource Center helps keep Kuna kids fed over winter break",
+   "url": "https://www.kivitv.com/kuna/kuna-school-district-community-resource-center-helps-keep-kuna-kids-fed-over-winter-break",
+   "published": "2026-12-21T12:54Z",
+   "summary": "Tucked away inside Ross Elementary School in Kuna is a community hub for keeping kids fed and supporting families in need \u2014 The Kuna School District Community Resource Center.",
    "has_text": false
   },
   {
@@ -3262,8 +3653,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2FKazRQUEo3QzNyM2pwUHZxSENJTDkxTGc4UTlPNEthU1Jsc29oYXU0S1FnMnVzVmFIOWhkNW1EdUh2cTNKZjAwR0hId3FjMXJWaDlCZG03a0ZnLVNoSjk2dVNKNmdyRHk3SmVqTTBZQXFuQ2R5a1NSbWNaMjBIV2RDSV9vMXdC?oc=5",
    "published": "2026-12-21T12:51Z",
    "summary": "Carnivals as an economic barometer marketplace.org",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
   },
   {
@@ -3282,15 +3671,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdFBGUVNvU1pDY3pKeU1jcDhzVWtkT25mSXhpM1FCeTRVNVI0QkdXRGlEdFRTTTBEYVRwQWluQU4tNlRBUS1Id2tKT0pybEhxLU00VHgzcVF4MFBDcklCUVBIcDk1emdKam1aWHlsYjMyaWo2VDJGV3lvWkFyREw2UVdaY0FaS21PdWlpbHpzMmJVUFlCdFhWd2NLV2hKczRq?oc=5",
    "published": "2026-12-21T12:38Z",
    "summary": "2 separate bus crashes in South Africa kill at least 21 people AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0V1LU16OHdGMGlWUzdJOEtYMmhpTU5qQzJqOUxxYThvYXdmeWRSYldoNE1EQ28teVFsV00xWUxFN2pfU3FGMkVuVVVsbEwtZmxMQm5ERXNQcXN0YksxWmpJeUFEa1lvVGowTVJvT2tQRXBodENoR0h1elhxdkppRUpsdk0wQWVWcUo1bE9vdHc1RkYtVWxTVXZmUTdxU0tz?oc=5",
-   "published": "2026-12-21T12:38Z",
-   "summary": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there AP News",
    "has_text": false
   },
   {
@@ -3528,7 +3908,8 @@
    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
    "published": "2026-12-21T12:00Z",
    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "inspiring",
@@ -3547,6 +3928,16 @@
    "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
    "published": "2026-12-21T12:00Z",
    "summary": "I once played a spy RPG. It was brilliant, erratic, cursed. An anti-personnel mine in videogame form. Its enemies, that whole sick crew , called it a cynical counterfeit and an insult to the memory of Disco Elysium . Certainly, it has baggage to spare , and creative debts that are obvious from the opening cinematic. But somewhere along the road of treachery and Balkanisation , the project became something distinctive, something special. It became... Zero Parades: For Dead Spies. Read more",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Education News",
+   "title": "Boise State professor revives oral exams to counter AI cheating",
+   "url": "https://www.idahoednews.org/top-news/boise-state-professor-revives-oral-exams-to-counter-ai-cheating/",
+   "published": "2026-12-21T12:00Z",
+   "summary": "As artificial intelligence made it easier for students to outsource assignments, Steven Pentland developed a way to measure what they really know \u2014 one verbal response at a time.",
    "text_status": "ok",
    "has_text": true
   },
@@ -3580,19 +3971,19 @@
   {
    "section": "biz",
    "source": "AP Business",
-   "title": "Former Serbian prime minister and others arrested for alleged corruption",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa091S0JCMmdZT1VnRjlteGw3NHdCVmloV3FjRkZYVGxOWGQ4VVBZSHhmVlRNcmEwaDA5aDBwNWQ1NnFXLUlTVkE3SktQUWxZR0g1WjVzV0YxYkJja0JneldCY1hPRjYtRmgyOXh0ZUExSWFGdnVUT0hKNkpmblNtMy1pNGZ4MFBldHN4ZUhWWlFDWjdoYlQxZHRZZw?oc=5",
+   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ?oc=5",
    "published": "2026-12-21T11:56Z",
-   "summary": "Former Serbian prime minister and others arrested for alleged corruption AP News",
+   "summary": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences AP News",
    "has_text": false
   },
   {
    "section": "biz",
    "source": "AP Business",
-   "title": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ?oc=5",
+   "title": "Former Serbian prime minister and others arrested for alleged corruption",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa091S0JCMmdZT1VnRjlteGw3NHdCVmloV3FjRkZYVGxOWGQ4VVBZSHhmVlRNcmEwaDA5aDBwNWQ1NnFXLUlTVkE3SktQUWxZR0g1WjVzV0YxYkJja0JneldCY1hPRjYtRmgyOXh0ZUExSWFGdnVUT0hKNkpmblNtMy1pNGZ4MFBldHN4ZUhWWlFDWjdoYlQxZHRZZw?oc=5",
    "published": "2026-12-21T11:56Z",
-   "summary": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences AP News",
+   "summary": "Former Serbian prime minister and others arrested for alleged corruption AP News",
    "has_text": false
   },
   {
@@ -3742,6 +4133,16 @@
    "has_text": true
   },
   {
+   "section": "idaho",
+   "source": "KBOI",
+   "title": "Strong winds give way to colder temperatures and more snow this week",
+   "url": "https://idahonews.com/news/local/strong-winds-give-way-to-colder-temperatures-and-more-snow-this-week",
+   "published": "2026-12-21T11:12Z",
+   "summary": "Strong winds give way to colder temperatures and more snow this week",
+   "text_status": "ok",
+   "has_text": true
+  },
+  {
    "section": "world",
    "source": "Reuters",
    "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output",
@@ -3815,16 +4216,6 @@
    "has_text": false
   },
   {
-   "section": "idaho",
-   "source": "Idaho Capital Sun",
-   "title": "Are Yellowstone geysers run by radioactivity?",
-   "url": "https://idahocapitalsun.com/2026/12/21/repub/are-yellowstone-geysers-run-by-radioactivity/",
-   "published": "2026-12-21T11:00Z",
-   "summary": "In 1862, Lord Kelvin (the Kelvin for whom the temperature unit is named) estimated the age of the Earth to be between 20 and 400 million years by calculating how long it would take a molten mass the size of Earth to cool to its present state. Within just a few decades, however, radiometric dating [\u2026]",
-   "text_status": "ok",
-   "has_text": true
-  },
-  {
    "section": "tech",
    "source": "Wired",
    "title": "Rich People Can\u2019t Buy Elections Like They Used To",
@@ -3863,19 +4254,19 @@
   {
    "section": "tech",
    "source": "Wired",
-   "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-   "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+   "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
+   "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
    "published": "2026-12-21T11:00Z",
-   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+   "summary": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
    "has_text": false
   },
   {
    "section": "tech",
    "source": "Wired",
-   "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
-   "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
+   "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+   "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
    "published": "2026-12-21T11:00Z",
-   "summary": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
+   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
    "has_text": false
   },
   {
@@ -3885,9 +4276,17 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelRQTGtnRWR2SnZMM0ZDUWZlbFk0eFR3cXZIaXR0ZEgxZzFJUnkta0pfTUFUT09xNDJESG1jVUVDTk1wRFZocGQ0V3Rlcjh0aTE2dEZIdkxKZUFmVC16Vk42bFBIcGt4UGdQX0ZqWURValFNT2RSRzVJSVl0MFNDb1RRWm9ORWtJcUctQmM0ZVo3ZHBma0ZIa0tHak8zS2VrTHgzTFl1QQ?oc=5",
    "published": "2026-12-21T11:00Z",
    "summary": "Etsy grapples with its handmade identity in the age of AI marketplace.org",
-   "url_resolved": false,
-   "text_status": "google link not resolved",
    "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Capital Sun",
+   "title": "Are Yellowstone geysers run by radioactivity?",
+   "url": "https://idahocapitalsun.com/2026/12/21/repub/are-yellowstone-geysers-run-by-radioactivity/",
+   "published": "2026-12-21T11:00Z",
+   "summary": "In 1862, Lord Kelvin (the Kelvin for whom the temperature unit is named) estimated the age of the Earth to be between 20 and 400 million years by calculating how long it would take a molten mass the size of Earth to cool to its present state. Within just a few decades, however, radiometric dating [\u2026]",
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "biz",
@@ -3951,6 +4350,18 @@
    "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo",
    "published": "2026-12-21T10:43Z",
    "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "IDAHO STEELHEADS VS RAPID CITY RUSH",
+   "url": "https://www.idahopress.com/meridian/local-events/?_evDiscoveryPath=%2Fevent%2F44689841t-idaho-steelheads-vs-rapid-city-rush",
+   "published": "2026-12-21T10:43Z",
+   "summary": "IDAHO STEELHEADS VS RAPID CITY RUSH Idaho Press",
+   "feed_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkZCTmtOQ0tkVEdtWDZaLUZPY3FNbkpEZUlTdzJwQ1FaTWZGYmVPTEJueEQxdmhOSXAtUy0wTmowWS1kSzA4X2cwYmFkOXA0eEJwQmkwMEJwOWV0Mk9tb3pkOU9oc1lPWmVjQ3ExNlBBdFZfRVZPalpEV09ES21Cb2xCMW1TQjlqTHFTQklGeVIwb3BSWHJ5WC1mU29tOFlobDBrbTlKLVJXT3M3bDRRdUE0MUd6WTVKZVlF?oc=5",
+   "url_resolved": true,
+   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -4054,8 +4465,7 @@
    "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
    "published": "2026-12-21T10:00Z",
    "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
-   "text_status": "ok",
-   "has_text": true
+   "has_text": false
   },
   {
    "section": "biz",
@@ -4205,30 +4615,15 @@
    "has_text": false
   },
   {
-   "section": "biz",
-   "source": "Reuters Business",
-   "title": "Italy to hold budget confidence vote after voter-friendly revisions",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3J0MUFqdFU3b1RHaThJQWpfX21nbFV6WnFVc2JMaVNHbnFPUFd3b2VaM19UNVFsVmpIU09pWEMxVjVJTEUtTGdfNFk0SFNNYXZLLWNyUzV0LVdydnZaUDFJZEVHR216Tk5KSE45T3pERThBLTkxbWxoRUhXT01xenhEVHlkWGRtUmhWZlpBNVpyU0V3dEFQSWlGSzhkbHlqOWhMNnhxNEQ5N2xfdWgwNS1ZR1M1OUFr?oc=5",
-   "published": "2026-12-21T08:56Z",
-   "summary": "Italy to hold budget confidence vote after voter-friendly revisions Reuters",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5",
-   "published": "2026-12-21T08:47Z",
-   "summary": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86 AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5",
-   "published": "2026-12-21T08:47Z",
-   "summary": "Actor Lance Henriksen, star of \u2018Millennium\u2019 and \u2018Aliens,\u2019 dies at 86 AP News",
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Jazz Nights Every Second & Fourth Friday @ Craft Lounge Nampa feat. The Dean Jennings Jazz Quartet",
+   "url": "https://www.idahopress.com/meridian/local-events/?_evDiscoveryPath=%2Fevent%2F3409249-jazz-nights-every-second-fourth-friday-craft-lounge-nampa-feat-the-dean-jennings-jazz-quartet",
+   "published": "2026-12-21T08:43Z",
+   "summary": "Jazz Nights Every Second & Fourth Friday @ Craft Lounge Nampa feat. The Dean Jennings Jazz Quartet Idaho Press",
+   "feed_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSEY3YTcySUN1WUwxd1NkaHEzMmRjNHR4dlJtaEh2bUZqZkd2eExBVnBHampLR3RaRGVrVVJFaGhKb0FkN1g4ZWtTSDRaOFgyNkp4N0FMMVd4QmtTLTBpZHE4d3V5dUJlZTFKWS1GSWlZRnE3cUQ3emlrMkwxYVpRV05KcjZTR2JjRGx4M2hUWjZ4V3QwTzlaNHBUSEowN1RYSjZqUTYwSnc4SnE1TnVXTmgyTHc0c2ZSWFFIbGpBSXU3b0JoRndpLXJqMjVvSlk3ZTJ1UzNGM1NYLUhlYmh4b1p0eVdpdFlJNzJXRHE0NnNSU1dtMU8zaEZEWVpvR19ldkJhUk5n?oc=5",
+   "url_resolved": true,
+   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -4351,24 +4746,6 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
-   "published": "2026-12-21T06:02Z",
-   "summary": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
-   "published": "2026-12-21T06:02Z",
-   "summary": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship AP News",
-   "has_text": false
-  },
-  {
    "section": "biz",
    "source": "BBC Business",
    "title": "Controversial park homes fee could be scrapped",
@@ -4431,7 +4808,6 @@
    "url": "https://www.ktvb.com/article/news/local/idaho/aaa-expects-nearly-700000-idahoans-travel-the-holidays/277-df4ad67d-cce2-450a-803c-7cccaeb9838a",
    "published": "2026-12-21T05:49Z",
    "summary": "More than 121 million Americans are expected to travel this holiday season, with Wednesday afternoon among the busiest times on Idaho roads.",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -4450,7 +4826,8 @@
    "url": "https://www.bbc.co.uk/news/videos/c9144zv6ej3xo",
    "published": "2026-12-21T05:41Z",
    "summary": "The Four Seasons frontman and inspiration by the Jersey Boys has died aged 92.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "world",
@@ -4477,7 +4854,6 @@
    "url": "https://www.ktvb.com/article/news/local/idaho/police-gun-accidentally-fires-idaho-falls/277-5fc43bfe-8eb0-468d-9720-cda590786912",
    "published": "2026-12-21T05:28Z",
    "summary": "Idaho Falls police said two people were discussing firearms when one person pulled the trigger on a handgun, without realizing there was a round in the chamber.",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -4496,24 +4872,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
    "published": "2026-12-21T05:06Z",
    "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
-   "published": "2026-12-21T05:01Z",
-   "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92 AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
-   "published": "2026-12-21T05:01Z",
-   "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92 AP News",
    "has_text": false
   },
   {
@@ -4625,6 +4983,15 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Valley County deputies receive lifesaving awards for rescuing stranded snowmobilers",
+   "url": "https://www.kivitv.com/valley-county/valley-county-deputies-receive-lifesaving-awards-for-rescuing-stranded-snowmobilers",
+   "published": "2026-12-21T02:39Z",
+   "summary": "Two deputies with the Valley County Sheriff's Office were recognized for their efforts to rescue two stranded snowmobilers on West Mountain earlier this year.",
+   "has_text": false
+  },
+  {
    "section": "world",
    "source": "Associated Press",
    "title": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford",
@@ -4640,24 +5007,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHpqanVBb0ZTZ3F5TGlIQURTMXFZOEhlRzFEZmttQUpqMUtkV1JQMVhZM3lqTWZkZjRkanIyYVEwcXhYOTRqRjUyUUhjbjNzVDE2S1ZxTFJGM1lGSjdXZ0dQV2FsWjBCUlRPN1V4M2FHQkhHdnFxeVdTTGp4WnZPTzNpTHk?oc=5",
    "published": "2026-12-21T02:24Z",
    "summary": "Rams eliminate Cowboys from playoff race with 30-23 victory led by Blake Corum, Matthew Stafford AP News",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Reuters",
-   "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXY2Mk9nX3FjWEp4NVEyb25pZ1c2T2FvNjBWUElaRGppWWVhSzJicENfNHVjRHl1UDhBS1lFTllRM1VwUGdyTExiYXEzM3RsbFVXQ1BwUWt4TnFSQmstaHFvazlpZFZUMVE0UmRKaHhycGtkRVlMdFlWSjhlaFU2LVowVkFiQTJmT2lRYVRIMEZucC1tZzdTdkR1Y0h4bU1PN0pLSjRzNkVIZnhsMjJhLWRqbVpjV28?oc=5",
-   "published": "2026-12-21T01:56Z",
-   "summary": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031 Reuters",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Reuters",
-   "title": "China holds lending benchmarks in December for 19th successive month",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
-   "published": "2026-12-21T01:52Z",
-   "summary": "China holds lending benchmarks in December for 19th successive month Reuters",
    "has_text": false
   },
   {
@@ -4828,6 +5177,15 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Person injured in accidental shooting in Olive Garden parking lot in Idaho Falls, police say",
+   "url": "https://www.kivitv.com/news/state/person-injured-in-accidental-shooting-in-olive-garden-parking-lot-in-idaho-falls-police-say",
+   "published": "2026-12-20T23:23Z",
+   "summary": "The Idaho Falls Police Department has issued reminders about firearm safety after an evident accidental discharge in the Olive Garden parking lot Saturday night left one person hospitalized.",
+   "has_text": false
+  },
+  {
    "section": "biz",
    "source": "Reuters Business",
    "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
@@ -4870,6 +5228,15 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMFg5V2VvS1VNODZfUEJVa05ucEliejQ5dnNRMFk0VVltSy1zMDVBS3ptdUMyLThPQS1KYUZxNUdIbVZBNU5faXo5d2p3eFoyNkdvOFUwLWFkbFlFVlR4WWQ2bVAzNnNMWlhmWDBzV1FjRGo1d3JPb3gwR0t4dFQtb1c5QzdJZw?oc=5",
    "published": "2026-12-20T22:38Z",
    "summary": "Abdul Carter and Malik Nabers take over as the Giants rally to beat the Browns 21-13 AP News",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Gateway Parks has made enough snow to open tubing to families ahead of the holidays",
+   "url": "https://www.kivitv.com/eagle/gateway-parks-has-made-enough-snow-to-open-tubing-to-families-ahead-of-the-holidays",
+   "published": "2026-12-20T22:30Z",
+   "summary": "Gateway Parks has made enough snow to open its tubing hill at Eagle Island State Park ahead of the holidays, giving families a winter recreation option without a drive into the mountains.",
    "has_text": false
   },
   {
@@ -4919,15 +5286,6 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Reuters",
-   "title": "SpaceX postpones Starship test flight over launchpad glitch",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-   "published": "2026-12-20T21:36Z",
-   "summary": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
-   "has_text": false
-  },
-  {
    "section": "biz",
    "source": "Reuters Business",
    "title": "SpaceX postpones Starship test flight over launchpad glitch",
@@ -4937,12 +5295,39 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "KBOI",
+   "title": "Meridian police share holiday travel checklist to deter break-ins",
+   "url": "https://idahonews.com/news/local/meridian-police-share-holiday-travel-checklist-to-deter-break-ins",
+   "published": "2026-12-20T21:30Z",
+   "summary": "If you\u2019re heading out of town for the holidays, a few quick precautions can help protect your home and property while you\u2019re away.Before leaving, make sure to lock up by securing all doors, windows, garages and sheds.",
+   "has_text": false
+  },
+  {
    "section": "gaming",
    "source": "PC Gamer",
    "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
    "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
    "published": "2026-12-20T21:27Z",
    "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
+   "published": "2026-12-20T21:25Z",
+   "summary": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
+   "title": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
+   "published": "2026-12-20T21:25Z",
+   "summary": "Fuel leak halts launch countdown for SpaceX\u2019s super-sized Starship AP News",
    "has_text": false
   },
   {
@@ -4957,6 +5342,15 @@
   {
    "section": "world",
    "source": "Associated Press",
+   "title": "Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1ZEWUJvMURDZ1c3TnNFTWhKeTVNU21hZF9tRkliWjZBX1lKem82RXM1ZFJ3a2R2WHI0U0JKZWgtUmhvZlJ4SjFOZXZ4RlZ6WnVMWHNxYUMwTFctLTI1SU5ZWFE1ZmdIVnktSWd1VzFJLVZQY1J1aEVUQnFveElXS3RpZS1hX1NrVmxOM0VLTXNXd3AxdTFtbw?oc=5",
+   "published": "2026-12-20T21:00Z",
+   "summary": "Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal AP News",
+   "has_text": false
+  },
+  {
+   "section": "biz",
+   "source": "AP Business",
    "title": "Manchester United in last place in the Premier League after losing 3-2 to leader Arsenal",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ1ZEWUJvMURDZ1c3TnNFTWhKeTVNU21hZF9tRkliWjZBX1lKem82RXM1ZFJ3a2R2WHI0U0JKZWgtUmhvZlJ4SjFOZXZ4RlZ6WnVMWHNxYUMwTFctLTI1SU5ZWFE1ZmdIVnktSWd1VzFJLVZQY1J1aEVUQnFveElXS3RpZS1hX1NrVmxOM0VLTXNXd3AxdTFtbw?oc=5",
    "published": "2026-12-20T21:00Z",
@@ -4993,15 +5387,6 @@
   {
    "section": "world",
    "source": "Associated Press",
-   "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
-   "published": "2026-12-20T20:24Z",
-   "summary": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific AP News",
-   "has_text": false
-  },
-  {
-   "section": "world",
-   "source": "Associated Press",
    "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dkaXBhMGhuQnVGMUctd1A2ZGQwdEFESjBFNGloY044UXkybVNIZm1QVl84bk9seTBRTV9kaEExQVNNWmZrNEdFdGROcVFwZDh3cjVhVWV5STJHWjZrQXYxeF9vZkxKSXlLZnB4Z19FTFVuaWI4Qm0wSFBKMkk5QnNDd0FvOTA5a0VVdzBTbHA1ZXRn?oc=5",
    "published": "2026-12-20T20:22Z",
@@ -5015,6 +5400,15 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dkaXBhMGhuQnVGMUctd1A2ZGQwdEFESjBFNGloY044UXkybVNIZm1QVl84bk9seTBRTV9kaEExQVNNWmZrNEdFdGROcVFwZDh3cjVhVWV5STJHWjZrQXYxeF9vZkxKSXlLZnB4Z19FTFVuaWI4Qm0wSFBKMkk5QnNDd0FvOTA5a0VVdzBTbHA1ZXRn?oc=5",
    "published": "2026-12-20T20:22Z",
    "summary": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say AP News",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Rapid City Rush at Idaho Steelheads (Rescheduled from 11/7/26)",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUnYyVWRMSURrb05CVWlycGtnOVZFSTNrek8xQTZOS05lS0lYR1NNaUgySXNyc0xTYU8yU1pOc3NYcjZiX3g3REJNT1ppemhiZktfRDVHYXR2UW9XVHA4ZjlWTGx4cHM2RE03YjVOSkx5WVFibGpsNDhuRzZzeEpydlVUUVpRVVNtUDVxT1lYZUVjdllMOXgxV09aYVhFWURQMWhPLWJWZGFIZWJmMEQ4bEEtZ3NheWk1YkpGRldYbjl1NzV5TjcydHBqNHZkeWxjWTlHVDhTSXZDM0xU?oc=5",
+   "published": "2026-12-20T20:12Z",
+   "summary": "Rapid City Rush at Idaho Steelheads (Rescheduled from 11/7/26) Idaho Press",
    "has_text": false
   },
   {
@@ -5156,6 +5550,15 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Idaho Job & Career Fair",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGRBUGMwZDRkT3ROMGdOZFVDbURFT2F1UkxraVJwdGZOS0lvMW1wS29FN3lqZVFYRmNIUlR3bjhOSGxFQ1dBRDdZcDlvR0E4TENkblNPczlqVUw5dEVXMzBNQWpVMVZfM1p5RnlJcDVIZ0pVLWVkQ2lIUHVXeHE3dTFBUGpYMW41c2FOUGxJWjJKTEpXbFZNcTRuM0FIa0FCdXAwVEdn?oc=5",
+   "published": "2026-12-20T19:11Z",
+   "summary": "Idaho Job & Career Fair Idaho Press",
+   "has_text": false
+  },
+  {
    "section": "world",
    "source": "Associated Press",
    "title": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
@@ -5249,10 +5652,10 @@
   {
    "section": "gaming",
    "source": "PC Gamer",
-   "title": "The Witcher review (2007)",
-   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+   "title": "What's your top videogame track of 2026?",
+   "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
    "published": "2026-12-20T18:00Z",
-   "summary": "Something slightly tedious this way comes",
+   "summary": "Looking back on the year.",
    "has_text": false
   },
   {
@@ -5267,19 +5670,19 @@
   {
    "section": "gaming",
    "source": "PC Gamer",
-   "title": "What's your top videogame track of 2026?",
-   "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+   "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+   "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
    "published": "2026-12-20T18:00Z",
-   "summary": "Looking back on the year.",
+   "summary": "Ocean House Hotel, is that you?",
    "has_text": false
   },
   {
    "section": "gaming",
    "source": "PC Gamer",
-   "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-   "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+   "title": "The Witcher review (2007)",
+   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
    "published": "2026-12-20T18:00Z",
-   "summary": "Ocean House Hotel, is that you?",
+   "summary": "Something slightly tedious this way comes",
    "has_text": false
   },
   {
@@ -5571,6 +5974,15 @@
    "has_text": false
   },
   {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
+   "published": "2026-12-20T13:23Z",
+   "summary": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific AP News",
+   "has_text": false
+  },
+  {
    "section": "biz",
    "source": "CNBC",
    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -5844,30 +6256,12 @@
    "has_text": false
   },
   {
-   "section": "world",
-   "source": "Associated Press",
-   "title": "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzZhZ09JMHlFSUNOVTYwNExZR3BucmNMYmZNUEtiM3NoREhPOHpGNXA3TFgxSURkdm9pYzhsNGNKbHBOM08tQlZ6c3pzSmRmYk5qTEMzWjF0ZDdFbUtJNGIwNXNsLTJBd2U2YmttdDM3SV81THp3UlhZZGwtNGdaeVM1bURzZkVmaUttRjctbFZjQQ?oc=5",
-   "published": "2026-12-20T10:20Z",
-   "summary": "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019 AP News",
-   "has_text": false
-  },
-  {
    "section": "biz",
    "source": "AP Business",
    "title": "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzZhZ09JMHlFSUNOVTYwNExZR3BucmNMYmZNUEtiM3NoREhPOHpGNXA3TFgxSURkdm9pYzhsNGNKbHBOM08tQlZ6c3pzSmRmYk5qTEMzWjF0ZDdFbUtJNGIwNXNsLTJBd2U2YmttdDM3SV81THp3UlhZZGwtNGdaeVM1bURzZkVmaUttRjctbFZjQQ?oc=5",
    "published": "2026-12-20T10:20Z",
    "summary": "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019 AP News",
-   "has_text": false
-  },
-  {
-   "section": "biz",
-   "source": "AP Business",
-   "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDFFSHlWZEw4bW1GdGNQT3ZvZWQybWV0QUNQZm5CRmliYkN4WEVhSGZGalJ6VlpLTllsZElUS0haVzFLWmlrYkthRE82OTExbmlobUhRcmZKWmYycTVKVUlVNWpLdnV3UTctcE5uUVhSeE82cngzR3ZKYU4zNG5hZEVrbGlyc3FYN09iTHdnbGlVemREeVFZ?oc=5",
-   "published": "2026-12-20T10:09Z",
-   "summary": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts AP News",
    "has_text": false
   },
   {
@@ -5886,6 +6280,15 @@
    "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
    "published": "2026-12-20T10:00Z",
    "summary": "Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more days. What is this feeling I am feeling? This fizzing in my veins and reddening of my cheeks? Is it seasonal goodwill and love for all humankind? No! It is rage and envy. Bitterness and spite, endless and unreasonable. Other writers! How I hate them. How I despise their eloquence and insight. How I loathe their principle and rigour. Let\u2019s ",
+   "has_text": false
+  },
+  {
+   "section": "world",
+   "source": "Associated Press",
+   "title": "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzZhZ09JMHlFSUNOVTYwNExZR3BucmNMYmZNUEtiM3NoREhPOHpGNXA3TFgxSURkdm9pYzhsNGNKbHBOM08tQlZ6c3pzSmRmYk5qTEMzWjF0ZDdFbUtJNGIwNXNsLTJBd2U2YmttdDM3SV81THp3UlhZZGwtNGdaeVM1bURzZkVmaUttRjctbFZjQQ?oc=5",
+   "published": "2026-12-20T09:43Z",
+   "summary": "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019 AP News",
    "has_text": false
   },
   {
@@ -6084,7 +6487,6 @@
    "url": "https://www.ktvb.com/article/news/local/treasure-valley-fire-district-celebrates-opening-new-kuna-fire-station/277-a9940fc4-66a9-4c2b-9c72-4a9f9bc8fe99",
    "published": "2026-12-20T05:00Z",
    "summary": "\u201cI'm just very proud and excited to open this station for our community. It's been something that we've been wanting to do for decades.\"",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -6103,7 +6505,6 @@
    "url": "https://www.ktvb.com/article/news/local/medical-students-honor-fathers-legacy-bring-holiday-joy-100-treasure-valley-children-gift-drive/277-42781ef2-d0cd-4ef8-b6ef-621e6bdeaf6c",
    "published": "2026-12-20T04:38Z",
    "summary": "Manuel and Jordan Troche bring holiday joy to Treasure Valley children, collecting 500 gifts in a charitable project inspired by their father's community giving.",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -6122,7 +6523,15 @@
    "url": "https://www.ktvb.com/article/sports/ncaa/ncaaf/boise-state-football/bronco-roundup-gameday-watch-live-boise-state-texas-college-football-playoff/277-a3ee4616-e275-45f6-85f3-3a86a817b4af",
    "published": "2026-12-20T03:33Z",
    "summary": "KTVB kicks off the College Football Playoff with two live pre-game shows Saturday in Austin. Here's how to watch ahead of Boise State's showdown with Texas.",
-   "text_status": "fetch failed HTTPError",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Win or lose, Bronco Nation shows up strong at Treasure Valley watch parties",
+   "url": "https://www.kivitv.com/news/local-news/in-your-neighborhood/boise-state/win-or-lose-bronco-nation-shows-up-strong-at-treasure-valley-watch-parties",
+   "published": "2026-12-20T03:23Z",
+   "summary": "Boise State fans gathered at a watch party in Meridian to cheer on the Broncos as they faced Texas in the College Football Playoff.",
    "has_text": false
   },
   {
@@ -6171,6 +6580,15 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Presenting the debut of Crosscut Saw Idaho with the Idaho Blues Society's Winter Blues Weekend",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYWFQeGlvcGVUNXREUnRGYjQ2ZGE3Y19sV3N0cGxtU0liZkFud004c21pb3pBU01tY1p4d1d0Vlk4ZTdITEViWnVHeXV5dzJ5NGNVSkhMQ0xxcnZyZDBpQzNuM1lUbHAybGozenRYQkctQlNYbVo5cE9wMjA4a0h3TXdPblB2NWpja0lPUDJJZW9XMTJKdUlmMFdrWlVhQmZ2WkwxbVQ5dWxEV0ZOcTRiczRJQTBkR0FkejZXLXA0Y3ltMENjTjI1YjVXcEN6b2NHSm92RDdLb3RQWXI1a2d0bXZrVjMxZ3c4NklMRWdBb3JJSUhrb3NaMFFXNkRJaDNVeFo4RFhMWjFtbFE?oc=5",
+   "published": "2026-12-20T02:48Z",
+   "summary": "Presenting the debut of Crosscut Saw Idaho with the Idaho Blues Society's Winter Blues Weekend Idaho Press",
+   "has_text": false
+  },
+  {
    "section": "world",
    "source": "Associated Press",
    "title": "Seahawks bounce back from allowing big plays to beat the Eagles 25-17 and aid their playoff hopes",
@@ -6198,12 +6616,30 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Boise State falls flat in 44-18 loss to Texas in trip to CFP",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQlJLRjU1NjdyeXFFV2VqMmFHaW81SVlITVVSNC1IZ3FCUzRwOGRfTDZaT25FSXJnUEdHbC1SM1VTOWdrYUMtc2pNRzdCa19ZU1ZEZXJ3eF94SGFwWlRwRUp1WnlVTEYyM0hmclNaLTFVMUpkdVltU1FiSWh2T1g2c3c1M1lwT1I2OUR1b1JUMm9nb0xWSkVKUl93eWx1RHpRb2Y5ejBOUFM4cE5hYnRoNG9LU0h5cXBhbU9vY3U2eVgzaUJpVjNGQnZsQzRnVjF3WFlscWt5NlZnaXFMZXVBbTl1QldsUDU2bU01T1JnLUFsdDg?oc=5",
+   "published": "2026-12-20T02:12Z",
+   "summary": "Boise State falls flat in 44-18 loss to Texas in trip to CFP Idaho Press",
+   "has_text": false
+  },
+  {
    "section": "biz",
    "source": "AP Business",
    "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnVwQ1hjZm80Z0QyWHNUUC03VWY1QVlOLU9Bb0F1SlFHaEdwU0s2T3k0T0l4MVU4Wkw0VFZFRU5MMzJnX2dqMVZOdi1rMmoxTEdqamVEV0dUMi13SXV4aElzVVR2U18wMmxmNnhGN3I1Mk5XdWlxRmlLU1gzd29QQTN5dGxNUjZXcURLcjZqUFVaQnp1eDlv?oc=5",
    "published": "2026-12-20T02:09Z",
    "summary": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round AP News",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "'A very proud moment': Kuna celebrates grand opening of long-awaited Fire Station 2",
+   "url": "https://www.kivitv.com/kuna/a-very-proud-moment-kuna-celebrates-grand-opening-of-long-awaited-fire-station-2",
+   "published": "2026-12-20T01:48Z",
+   "summary": "City leaders, firefighters, first responders and residents gathered Saturday to celebrate the grand opening of Kuna's new Fire Station 2. The roughly $5 million facility will help improve emergency response south of the railroad tracks.",
    "has_text": false
   },
   {
@@ -6217,12 +6653,20 @@
   },
   {
    "section": "idaho",
+   "source": "Idaho Press",
+   "title": "Boise St Texas Football",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXl5RFNmVlZxaWdITHJEdzJzdHdNcVpJYURHZlRnNmw3LWl2dExfZ0ZQQTQ2aW9jNmVCNTdnT2l1aWlwX1FlT3ZETHRpeUpJdFRqUHdkZWhUWGNlUVp6WU1YYVFWRGQ5c1k2UFEtNWJ4SE80aTNYMkxHYlg4dUZ6YmFzWVpreVhxSy1zSWtTVzdDaVVHR2d2RkMxUnl4eUg0bG5UZm1NM3hTalR1OGwzLVlXaw?oc=5",
+   "published": "2026-12-20T01:23Z",
+   "summary": "Boise St Texas Football Idaho Press",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
    "source": "KTVB",
    "title": "Texas defeats Boise State 44-18 to advance in CFP, led by Arch Manning's strong performance",
    "url": "https://www.ktvb.com/article/sports/ncaa/ncaaf/boise-state-football/texas-defeats-boise-state-44-18-to-advance-in-cfp-led-by-arch-manning/277-9b3fd097-c19d-4adc-a84d-02666ad2384e",
    "published": "2026-12-20T01:13Z",
    "summary": "Boise State's College Football Playoff hopes ended with a 44-18 loss to Texas, as quarterback Arch Manning led the Longhorns to victory with a strong performance.",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -6272,6 +6716,15 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "KBOI",
+   "title": "Sunday brings mostly cloudy skies and a high near 60 with winds gusts up to 28 mph",
+   "url": "https://idahonews.com/news/local/sunday-brings-mostly-cloudy-skies-and-a-high-near-60-with-winds-gusts-up-to-28-mph",
+   "published": "2026-12-20T00:30Z",
+   "summary": "A blustery stretch of weather is expected to carry into early next week, bringing clouds, gusty winds and a slight chance of snow.On Sunday, skies will be mostly cloudy with a high near 60. Southeast winds of 14 to 18",
+   "has_text": false
+  },
+  {
    "section": "gaming",
    "source": "PC Gamer",
    "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
@@ -6287,7 +6740,6 @@
    "url": "https://www.ktvb.com/article/news/local/boise-state-celebrates-2026-winter-graduates/277-cf42d380-331e-4439-89cf-5808fee9f6b1",
    "published": "2026-12-20T00:17Z",
    "summary": "On this rainy winter Saturday, 2,737 Boise State University students celebrated starting the next chapter of their lives at ExtraMile Arena.",
-   "text_status": "fetch failed HTTPError",
    "has_text": false
   },
   {
@@ -6297,6 +6749,15 @@
    "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
    "published": "2026-12-20T00:16Z",
    "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Boise Bicycle Project celebrates 20 years by giving nearly 600 bikes to children",
+   "url": "https://www.kivitv.com/downtown-boise/boise-bicycle-project-celebrates-20-years-by-giving-nearly-600-bikes-to-children",
+   "published": "2026-12-19T23:32Z",
+   "summary": "The Boise Bicycle Project gave away 590 bikes to children in the Treasure Valley, marking 20 years of this non-profit promoting cycling in the Treasure Valley.",
    "has_text": false
   },
   {
@@ -6315,7 +6776,8 @@
    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
    "published": "2026-12-19T23:05Z",
    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "has_text": false
+   "text_status": "ok",
+   "has_text": true
   },
   {
    "section": "gaming",
@@ -6381,12 +6843,30 @@
    "has_text": false
   },
   {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "Neighbors respond to Ada County Highway District's recommendation of approval for Ibaia development",
+   "url": "https://www.kivitv.com/news/local-news/in-your-neighborhood/meridian/neighbors-respond-to-ada-county-highway-districts-recommendation-of-approval-for-ibaia-development",
+   "published": "2026-12-19T21:22Z",
+   "summary": "ACHD unanimously approved the Ibaia development transportation plat, but neighbors say traffic and safety concerns remain.",
+   "has_text": false
+  },
+  {
    "section": "inspiring",
    "source": "Good News Network",
    "title": "Your Positive Weekly Horoscope: \u2018Free Will Astrology\u2019 by Rob Brezsny",
    "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
    "published": "2026-12-19T20:54Z",
    "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob\u2019s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is also the author of Pronoia Is the Antidote for Paranoia: [\u2026] The post Your Positive Weekly Horoscope: \u2018Free Will Astrology\u2019 by Rob Brezsny appeared first on Good News Network .",
+   "has_text": false
+  },
+  {
+   "section": "idaho",
+   "source": "KIVI",
+   "title": "FINAL | Boise State's season ends in 44-18 loss to Texas in playoff",
+   "url": "https://www.kivitv.com/news/local-news/in-your-neighborhood/boise-state/game-updates-broncos-longhorns-set-to-battle-in-college-football-playoff",
+   "published": "2026-12-19T20:23Z",
+   "summary": "The Boise State Broncos and the Texas Longhorns battled Saturday in the First Round of the College Football Playoff.",
    "has_text": false
   },
   {
@@ -6428,15 +6908,6 @@
   {
    "section": "gaming",
    "source": "PC Gamer",
-   "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-   "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-   "published": "2026-12-19T18:00Z",
-   "summary": "A tale of two Dwangos.",
-   "has_text": false
-  },
-  {
-   "section": "gaming",
-   "source": "PC Gamer",
    "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
    "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
    "published": "2026-12-19T18:00Z",
@@ -6450,6 +6921,15 @@
    "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
    "published": "2026-12-19T18:00Z",
    "summary": "Get clapped, Clocky.",
+   "has_text": false
+  },
+  {
+   "section": "gaming",
+   "source": "PC Gamer",
+   "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+   "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+   "published": "2026-12-19T18:00Z",
+   "summary": "A tale of two Dwangos.",
    "has_text": false
   },
   {
@@ -6612,24 +7092,6 @@
    "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
    "published": "2026-12-19T12:00Z",
    "summary": "Today's door isn't a door. It's a cocoon, and you're on the inside. Synthsilk threads strain against you as you push through the skin of your prison. You tear and part the threads, and eventually you are free! Your synthetic wings unfurl in triumph. You turn around, and behold the bold lettering printed across the outside of the cocoon skin. Sekiguchi Genetics. It's Marathon ! Read more",
-   "has_text": false
-  },
-  {
-   "section": "gaming",
-   "source": "Eurogamer",
-   "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-   "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-   "published": "2026-12-19T11:33Z",
-   "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
-   "has_text": false
-  },
-  {
-   "section": "tech",
-   "source": "Wired",
-   "title": "Best AT&T Plan (2026): From Value to Elite",
-   "url": "https://www.wired.com/story/best-atandt-plan/",
-   "published": "2026-12-19T11:30Z",
-   "summary": "We explain all the options and highlight the best AT&T plans for different folks.",
    "has_text": false
   }
  ]
