@@ -1,0 +1,14 @@
+name: Feed probe
+on:
+  push:
+    branches: [feed-probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q trafilatura
+      - run: python3 probe/probe.py
