@@ -44,6 +44,17 @@ def tag(el, *names):
     return None
 
 
+def parse_feed(raw):
+    """XML root of a feed. Some sites send stray control characters or bare ampersands, or blank first lines."""
+    try:
+        return ET.fromstring(raw)
+    except ET.ParseError:
+        t = raw.decode("utf-8", "ignore").lstrip("\ufeff \r\n\t")
+        t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", t)
+        t = re.sub(r"&(?!#?\w+;)", "&amp;", t)
+        return ET.fromstring(re.sub(r"^<\?xml[^>]*\?>", "", t))
+
+
 def strip_tracking(u):
     if "news.google.com" in u:
         return u
@@ -123,7 +134,7 @@ for f in (root / "editions" / "archive").glob("*/a/*.json"):
 items, status = [], {}
 for f in cfg.get("feeds", []):
     try:
-        rootel = ET.fromstring(http(f["url"]).read())
+        rootel = parse_feed(http(f["url"]).read())
         kept = 0
         for it in [e for e in rootel.iter() if e.tag.split("}")[-1] in ("item", "entry")]:
             title = clean(getattr(tag(it, "title"), "text", ""), 300)
@@ -143,15 +154,16 @@ for f in cfg.get("feeds", []):
             se = tag(it, "description", "summary")
             summary = clean(se.text if se is not None else "")
             if f.get("keyword_filter") == "idaho":
-                blob = title.lower()
+                blob = (title + " " + summary).lower() if "news.google.com" not in f["url"] else title.lower()
                 if not any(k in blob for k in KEYWORDS):
                     continue
             items.append({"section": f["section"], "source": f["name"], "title": title, "url": strip_tracking(link),
                           "published": d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "summary": summary})
             kept += 1
-        status[f["name"]] = f"ok {kept}"
+        old = status.get(f["name"], "")           # an outlet can have two feeds: add them up
+        status[f["name"]] = f"ok {kept + (int(old[3:]) if old.startswith('ok ') else 0)}"
     except Exception as e:
-        status[f["name"]] = f"failed {type(e).__name__}"
+        status.setdefault(f["name"], f"failed {type(e).__name__}")
 
 items.sort(key=lambda x: x["published"], reverse=True)
 
@@ -176,13 +188,15 @@ adir = root / "sources" / "articles"
 adir.mkdir(parents=True, exist_ok=True)
 for old in adir.glob("*.json"):
     old.unlink()
-bysec, chosen = {}, []
+bysec, chosen, used = {}, [], set()
 for s, rr in order.items():
     got, tries, per_src = 0, 0, {}
     for it in rr:
         if got >= PER_SECTION or tries >= PER_SECTION * 3:
             break
         if per_src.get(it["source"], 0) >= PER_SOURCE:
+            continue
+        if it["url"] in used:                     # the same story from a second feed
             continue
         tries += 1
         if "news.google.com" in it["url"]:
@@ -194,8 +208,9 @@ for s, rr in order.items():
                 continue
             it["feed_url"], it["url"] = it["url"], strip_tracking(real)
             it["url_resolved"] = True
-            if it["url"] in seen:
+            if it["url"] in seen or it["url"] in used:
                 continue
+        used.add(it["url"])
         if NOFETCH and urllib.parse.urlsplit(it["url"]).netloc.lower().endswith(NOFETCH):
             it["text_status"] = "site blocks automated fetch; headline only"
             continue

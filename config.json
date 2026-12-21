@@ -216,16 +216,6 @@
       "url": "https://news.google.com/rss/search?q=site:apnews.com+business+when:2d&hl=en-US&gl=US&ceid=US:en"
     },
     {
-      "section": "idaho",
-      "name": "Idaho Capital Sun",
-      "url": "https://idahocapitalsun.com/feed/"
-    },
-    {
-      "section": "idaho",
-      "name": "Boise State Public Radio",
-      "url": "https://www.boisestatepublicradio.org/index.rss"
-    },
-    {
       "section": "tech",
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml"
@@ -239,30 +229,6 @@
       "section": "tech",
       "name": "Wired",
       "url": "https://www.wired.com/feed/rss"
-    },
-    {
-      "section": "idaho",
-      "name": "KIVI",
-      "url": "https://www.kivitv.com/index.rss",
-      "keyword_filter": "idaho"
-    },
-    {
-      "section": "idaho",
-      "name": "KTVB",
-      "url": "https://www.ktvb.com/feeds/syndication/rss/news/local",
-      "keyword_filter": "idaho"
-    },
-    {
-      "section": "idaho",
-      "name": "Idaho Press",
-      "url": "https://www.idahopress.com/search/?f=rss&t=article&c=news&l=25&s=start_time&sd=desc",
-      "keyword_filter": "idaho"
-    },
-    {
-      "section": "idaho",
-      "name": "Idaho Statesman",
-      "url": "https://www.idahostatesman.com/news/local/?widgetName=rssfeed&widgetContentId=712015&getXmlFeed=true",
-      "keyword_filter": "idaho"
     },
     {
       "section": "biz",
@@ -328,6 +294,55 @@
       "section": "gaming",
       "name": "Rock Paper Shotgun",
       "url": "https://www.rockpapershotgun.com/feed"
+    },
+    {
+      "section": "idaho",
+      "name": "Idaho Capital Sun",
+      "url": "https://idahocapitalsun.com/feed/"
+    },
+    {
+      "section": "idaho",
+      "name": "KIVI",
+      "url": "https://www.kivitv.com/news/local-news.rss"
+    },
+    {
+      "section": "idaho",
+      "name": "KBOI",
+      "url": "https://idahonews.com/news/local.rss"
+    },
+    {
+      "section": "idaho",
+      "name": "Idaho Education News",
+      "url": "https://www.idahoednews.org/feed/"
+    },
+    {
+      "section": "idaho",
+      "name": "Idaho Press",
+      "url": "https://news.google.com/rss/search?q=site:idahopress.com+(Boise+OR+Nampa+OR+Meridian+OR+Caldwell)+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "keyword_filter": "idaho"
+    },
+    {
+      "section": "idaho",
+      "name": "Boise State Public Radio",
+      "url": "https://news.google.com/rss/search?q=site:boisestatepublicradio.org+(Idaho+OR+Boise)+when:2d&hl=en-US&gl=US&ceid=US:en",
+      "keyword_filter": "idaho"
+    },
+    {
+      "section": "idaho",
+      "name": "Boise State Public Radio",
+      "url": "https://www.boisestatepublicradio.org/environment.rss"
+    },
+    {
+      "section": "idaho",
+      "name": "Idaho Business Review",
+      "url": "https://idahobusinessreview.com/feed/",
+      "keyword_filter": "idaho"
+    },
+    {
+      "section": "idaho",
+      "name": "KTVB",
+      "url": "https://www.ktvb.com/feeds/syndication/rss/news/local",
+      "keyword_filter": "idaho"
     }
   ],
   "idaho_keywords": [
@@ -335,7 +350,12 @@
     "Idaho",
     "Treasure Valley",
     "Nampa",
-    "Meridian"
+    "Meridian",
+    "Caldwell",
+    "Kuna",
+    "Twin Falls",
+    "Ada County",
+    "Canyon County"
   ],
   "article_fetch": {
     "per_section": 24,
