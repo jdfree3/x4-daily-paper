@@ -52,7 +52,10 @@ def parse_feed(raw):
         t = raw.decode("utf-8", "ignore").lstrip("\ufeff \r\n\t")
         t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", t)
         t = re.sub(r"&(?!#?\w+;)", "&amp;", t)
-        return ET.fromstring(re.sub(r"^<\?xml[^>]*\?>", "", t))
+        t = re.sub(r"^<\?xml[^>]*\?>", "", t)
+        t = re.sub(r"<(/?)([A-Za-z]\w*):(\w+)", r"<\1\2_\3", t)          # prefixes that were never declared
+        t = re.sub(r"(\s)([A-Za-z]\w*):(\w+)=([\"'])", r"\1\2_\3=\4", t)
+        return ET.fromstring(t)
 
 
 def strip_tracking(u):
@@ -150,6 +153,8 @@ for f in cfg.get("feeds", []):
             except Exception:
                 continue
             if d < cutoff or not title or not link:
+                continue
+            if f.get("skip_titles") and re.search(f["skip_titles"], title):
                 continue
             se = tag(it, "description", "summary")
             summary = clean(se.text if se is not None else "")

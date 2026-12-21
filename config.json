@@ -318,6 +318,7 @@
     {
       "section": "idaho",
       "name": "Idaho Press",
+      "skip_titles": " Events - |Open Mic|Obituar",
       "url": "https://news.google.com/rss/search?q=site:idahopress.com+(Boise+OR+Nampa+OR+Meridian+OR+Caldwell)+when:2d&hl=en-US&gl=US&ceid=US:en",
       "keyword_filter": "idaho"
     },
@@ -366,7 +367,8 @@
   "no_fetch_domains": [
     "apnews.com",
     "reuters.com",
-    "news.google.com"
+    "news.google.com",
+    "ktvb.com"
   ],
   "pictures": {
     "width": 432,
