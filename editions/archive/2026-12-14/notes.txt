@@ -1,2 +1,0 @@
-Inspiring not covered: feeds returned only a podcast transcript (Optimist Daily); Good News Network, Positive News and Reasons to be Cheerful had no items, and seed pages could not be fetched (provenance required). Search found no datable stories.
-Idaho not covered: the only Idaho feed items were national wire stories syndicated by Idaho Capital Sun with no Idaho angle, plus a Boise State Public Radio piece on a Native musician (Dec 11, too old and not Idaho news); Statesman and Idaho Press feeds failed. Add more working Idaho sources to config.json.

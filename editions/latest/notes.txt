@@ -1,2 +1,2 @@
-Edition 2026-12-20 built from sources/today.json generated 2026-12-19T15:54Z (about 21 hours old); stories are dated Dec 17 to 19.
-Thin sections: Inspiring has 4 of 5 (feed had only 7 items, mostly roundups and history columns). Idaho has 2 of 5 (feed items were crime, opinion, or out of state wire stories; Statesman and Idaho Press feeds still unavailable, and search could not surface current local stories).
+Edition 2026-12-21 built from sources/today.json generated 2026-12-20T16:10Z (about 21 hours old); stories are dated Dec 18 to 20.
+Thin sections: Inspiring has 1 of 5 (feed had only 6 items, mostly history columns, horoscope and a podcast transcript; searches found no current stories). Idaho has 2 of 5 (feed items were national wire stories; Statesman and Idaho Press feeds unavailable; searches found no current local stories). Gaming and the others are full. A Queen's Domain story was dropped because it ran Dec 19.

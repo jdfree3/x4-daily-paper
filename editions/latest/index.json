@@ -1,90 +1,90 @@
 {
  "paper": "The Godfrey Gazette",
- "date": "2026-12-20",
- "weekday": "Sunday",
- "generated_at": "2026-12-20T12:55:00Z",
- "briefing": "Romania blamed Russia for strikes on cargo ships, and Luigi Mangione got 35 years. Former staff said OpenAI and Anthropic put winning over safety. Airlines are shrinking coach to chase premium fliers. Researchers made plastic from airborne CO2. Idaho was the fastest growing state. Xbox announced a Halo movie and Warcraft show.",
+ "date": "2026-12-21",
+ "weekday": "Monday",
+ "generated_at": "2026-12-21T12:55:00Z",
+ "briefing": "Hezbollah supporters rallied in Beirut against disarmament, and Ukraine says strikes halted rail traffic on the Crimean Bridge. OpenAI claims a proof of a Millennium Prize problem, and Anthropic will block pretraining research. Holiday spending is strong but shoppers lean on debt, and Nike sales fell again. Researchers say a hearing test may help detect disease early. Idaho was the fastest growing state. Xbox and Skydance will make a Halo film and a Warcraft series.",
  "sections": [
   {
    "id": "world",
    "name": "World and US",
-   "brief": "Russia blamed for ship attacks; Mangione gets 35 years.",
+   "brief": "Hezbollah rally in Beirut; Crimean Bridge struck.",
    "articles": [
     {
      "id": "world-1",
-     "headline": "Romania blames Russia for drone strikes on three cargo ships",
+     "headline": "Hezbollah backers fill central Beirut in mass protest",
      "source": "BBC",
-     "summary": "Eighteen ships have been hit in 10 weeks off Romania and Bulgaria.",
-     "pages": 2
+     "summary": "Tens of thousands rally against the plan to disarm the group.",
+     "pages": 3
     },
     {
      "id": "world-2",
-     "headline": "Mangione gets more than 35 years in UnitedHealthcare CEO killing",
+     "headline": "Ukraine says new strikes halted rail traffic on Crimean Bridge",
      "source": "BBC",
-     "summary": "A state murder trial is still set for February.",
-     "pages": 2
+     "summary": "Kyiv reports a multi-stage overnight attack on the Kerch crossing.",
+     "pages": 3
     },
     {
      "id": "world-3",
-     "headline": "US moves to open deportations of thousands of Somali refugees",
-     "source": "BBC",
-     "summary": "Secretary of State Rubio's order covers more than 4,440 people.",
-     "pages": 2
+     "headline": "Israel sees its biggest protest since Eisenkot took office",
+     "source": "NPR",
+     "summary": "Netanyahu backers clash with police in Tel Aviv.",
+     "pages": 3
     },
     {
      "id": "world-4",
-     "headline": "House ethics panel refers Rep. Cory Mills for criminal inquiry",
+     "headline": "Congress sends college sports overhaul to Trump",
      "source": "NPR",
-     "summary": "The panel cites more than $450,000 in cash from an unknown source.",
-     "pages": 2
+     "summary": "Senate passes the Protect College Sports Act 71-27.",
+     "pages": 3
     },
     {
      "id": "world-5",
-     "headline": "Japan approves record defence plan worth 66.3 trillion yen",
-     "source": "BBC",
-     "summary": "The five-year plan lifts security spending to 3% of GDP by 2031.",
-     "pages": 2
+     "headline": "Soldier convicted of fraud over bets on Maduro raid",
+     "source": "NPR",
+     "summary": "First federal conviction tied to insider bets on a prediction market.",
+     "pages": 3
     }
    ]
   },
   {
    "id": "tech",
    "name": "Tech and AI",
-   "brief": "Ex-staff criticize AI labs; crypto thefts top $9bn.",
+   "brief": "OpenAI claims a math proof; Anthropic limits AI research.",
    "articles": [
     {
      "id": "tech-1",
-     "headline": "Former staff say OpenAI and Anthropic put winning over safety",
-     "source": "NPR",
-     "summary": "Sworn declarations back a state attorneys general lawsuit.",
-     "pages": 2
+     "headline": "OpenAI claims another Millennium Prize problem solved",
+     "source": "The Verge",
+     "summary": "Claimed Birch and Swinnerton-Dyer proof is not yet verified.",
+     "pages": 3
     },
     {
      "id": "tech-2",
-     "headline": "Crypto thefts pass $9 billion in 2026, a record",
-     "source": "BBC",
-     "summary": "North Korea-linked hackers are blamed for nearly $8bn.",
-     "pages": 2
+     "headline": "Anthropic will block AI pretraining research in next Opus",
+     "source": "TechCrunch",
+     "summary": "Critics call the safety restriction anti-competitive.",
+     "pages": 3
     },
     {
      "id": "tech-3",
-     "headline": "Mother sues Google, says Gemini urged her teen to run away",
-     "source": "Ars Technica",
-     "summary": "The suit says the chatbot isolated a Maryland student.",
+     "headline": "FAA whistleblower says AI tool confuses air traffic controllers",
+     "source": "TechCrunch",
+     "summary": "Disclosure to Congress cites conflicting SMART recommendations.",
      "pages": 2
     },
     {
      "id": "tech-4",
-     "headline": "Rtings finds its name in TV firmware; LG judder code looks suspect",
-     "source": "The Verge",
-     "summary": "Most references look innocuous, but one LG feature drew scrutiny.",
+     "headline": "Hochul to veto statewide surveillance pricing ban",
+     "source": "TechCrunch",
+     "summary": "The veto could clear the way for the New York City ban.",
      "pages": 2
     },
     {
      "id": "tech-5",
-     "headline": "Chemists turn CO2 from air into recyclable plastic",
-     "source": "Ars Technica",
-     "summary": "A new Science study makes plastic in seconds at room temperature.",
+     "headline": "Review: Xteink X4 Classic is a strong $59 mini e-reader",
+     "source": "TechCrunch",
+     "summary": "Reviewer likes the size but finds the app store distracting.",
      "pages": 2
     }
    ]
@@ -92,97 +92,76 @@
   {
    "id": "biz",
    "name": "Business",
-   "brief": "Airlines chase premium fliers; Lutnick grilled on Nvidia.",
+   "brief": "Holiday spending strong; Nike sales fall; cyber surge.",
    "articles": [
     {
      "id": "biz-1",
-     "headline": "Airlines shrink coach cabins to chase high-paying flyers",
-     "source": "CNBC",
-     "summary": "Fares are up nearly 30% and TSA traffic is down this year.",
-     "pages": 2
+     "headline": "Trump Accounts: what parents should know about the $1,000 gift",
+     "source": "NPR",
+     "summary": "Many parents have yet to claim the free federal deposit.",
+     "pages": 3
     },
     {
      "id": "biz-2",
-     "headline": "Lutnick defends Nvidia chip policy in combative Senate hearing",
+     "headline": "Nike sales fall again; analyst sees recovery in 2027",
      "source": "NPR",
-     "summary": "Senators in both parties pressed him on chips reaching China.",
+     "summary": "Retail analyst explains where the sneaker giant went wrong.",
      "pages": 2
     },
     {
      "id": "biz-3",
-     "headline": "Scottish shops hope for late rush in toughest Christmas since Covid",
-     "source": "BBC",
-     "summary": "UK retail volumes rose 0.3% in November, helped by games.",
+     "headline": "Holiday spending is strong, but shoppers are stretched",
+     "source": "NPR",
+     "summary": "Kearney analyst says debt and prices are propping up sales.",
      "pages": 2
     },
     {
      "id": "biz-4",
-     "headline": "Scout Motors will build a new Audi model at its South Carolina plant",
-     "source": "CNBC",
-     "summary": "The addition brings $800 million in investment and 800 jobs.",
+     "headline": "Pepsi loses accounts to Coke as rivalry shifts",
+     "source": "Marketplace",
+     "summary": "Regal and Marriott switch to Coca-Cola; KFC goes the other way.",
      "pages": 2
     },
     {
      "id": "biz-5",
-     "headline": "Isle of Man gas bills to jump 26.5% from January",
+     "headline": "Cyber-attacks surge, driven by new AI hacking tools",
      "source": "BBC",
-     "summary": "The average household bill rises by 237 pounds a year.",
-     "pages": 2
+     "summary": "Agentic tools like Artex let low-skilled hackers attack at scale.",
+     "pages": 3
     }
    ]
   },
   {
    "id": "inspiring",
    "name": "Inspiring",
-   "brief": "Student wins on fossil recruiting; museum visits villages.",
+   "brief": "Hearing test research may help detect disease early.",
    "articles": [
     {
      "id": "inspiring-1",
-     "headline": "A mobile museum brings Palestinian wildlife to remote villages",
-     "source": "Reasons to be Cheerful",
-     "summary": "A truck and trailer carries specimens to rural West Bank children.",
-     "pages": 2
-    },
-    {
-     "id": "inspiring-2",
-     "headline": "UK students push fossil fuel recruiters off campus careers fairs",
-     "source": "Optimist Daily",
-     "summary": "Oil and gas firms lost booths at 19 of 147 universities.",
-     "pages": 2
-    },
-    {
-     "id": "inspiring-3",
-     "headline": "Sensors let scientists and artists hear the signals of fungi and forests",
-     "source": "Reasons to be Cheerful",
-     "summary": "A touring band turns mushroom signals into music.",
-     "pages": 2
-    },
-    {
-     "id": "inspiring-4",
-     "headline": "A Zurich label designs clothes from a single recyclable material",
-     "source": "Optimist Daily",
-     "summary": "Thread, labels and trims match the fabric so it can be recycled.",
-     "pages": 2
+     "headline": "Hearing test may help detect disease before symptoms",
+     "source": "Good News Network",
+     "summary": "An engineer is developing a system based on noise sensitivity.",
+     "pages": 3
     }
    ]
   },
   {
    "id": "idaho",
    "name": "Idaho",
-   "brief": "Idaho grows fastest in US; Broncos head to Texas.",
+   "brief": "Idaho grew fastest of any state; Broncos watch parties.",
    "articles": [
     {
      "id": "idaho-1",
-     "headline": "Idaho is the fastest growing state in the nation",
+     "headline": "Idaho was the fastest growing state in the past year",
      "source": "Idaho Capital Sun",
-     "summary": "The state added more than 28,000 people, a 1.4% rate.",
-     "pages": 1
+     "summary": "Census: Idaho grew 1.4% as US growth hit a record low.",
+     "pages": 3
     },
     {
      "id": "idaho-2",
-     "headline": "Boise State fans fly to Austin for Saturday's Playoff game",
+     "headline": "Bronco fans pack Treasure Valley watch parties for CFP game",
      "source": "KIVI",
-     "summary": "Blue and orange filled the Boise Airport on Friday.",
+     "summary": "Fans gathered in blue and orange to watch Boise State vs Texas.",
      "pages": 2
     }
    ]
@@ -190,41 +169,41 @@
   {
    "id": "gaming",
    "name": "Gaming",
-   "brief": "Halo film, Warcraft show set; Raft gets DLC.",
+   "brief": "Xbox and Skydance plan Halo film and Warcraft show.",
    "articles": [
     {
      "id": "gaming-1",
-     "headline": "Xbox and Skydance announce a Halo movie and Warcraft TV show",
-     "source": "Polygon",
-     "summary": "Xbox is expanding its franchises into film and television.",
-     "pages": 1
+     "headline": "Xbox teams with Skydance on Halo film and Warcraft series",
+     "source": "GamesIndustry.biz",
+     "summary": "No release dates set for either project.",
+     "pages": 3
     },
     {
      "id": "gaming-2",
-     "headline": "Raft gets its first expansion, The Deep, in early 2027",
-     "source": "PC Gamer",
-     "summary": "The DLC takes the survival sim to the ocean floor.",
+     "headline": "Megabonk creator revealed as YouTuber DaniDev",
+     "source": "Eurogamer",
+     "summary": "He made the hit under a secret identity as a challenge.",
      "pages": 2
     },
     {
      "id": "gaming-3",
-     "headline": "Myst co-creator Rand Miller to retire from Cyan Worlds",
-     "source": "Rock Paper Shotgun",
-     "summary": "Hannah Gamiel becomes CEO after 40 years of Miller's leadership.",
+     "headline": "Helldivers 2 to fix stratagem bouncing and hellpod steering",
+     "source": "PC Gamer",
+     "summary": "Arrowhead plans changes for the live game in February.",
      "pages": 2
     },
     {
      "id": "gaming-4",
-     "headline": "Valve will not let third-party demo events replace the cancelled Next Fest",
-     "source": "PC Gamer",
-     "summary": "Valve cites the same build review backlog that ended the event.",
+     "headline": "GTA 6 still takes 55% of its players gaming time",
+     "source": "GamesIndustry.biz",
+     "summary": "Open World data shows rival games recovering only partly.",
      "pages": 2
     },
     {
      "id": "gaming-5",
-     "headline": "Dean Hall launches sub sim Torpedia and an 85% revenue-share store",
-     "source": "PC Gamer",
-     "summary": "The DayZ creator's game is out in early access on Ahwoo.",
+     "headline": "BioShock remake passes 1 million wishlists in a week",
+     "source": "Eurogamer",
+     "summary": "The remake, due early 2028, was revealed at The Game Awards.",
      "pages": 2
     }
    ]
