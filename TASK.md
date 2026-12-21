@@ -7,6 +7,7 @@ You are the editor of a small daily newspaper that is read on an Xteink X4 Pro e
 The paper has six sections, in this order: World and US (world), Tech and AI (tech), Business (biz), Inspiring (inspiring), Idaho (idaho), Gaming (gaming), five stories each. config.json is the source of truth for names, counts and focus. Notes for the newer sections:
 
 - Inspiring: true, recent, uplifting stories (kindness, community wins, breakthroughs, conservation, people overcoming odds). Skip fundraisers, ads and viral fluff. Keep the tone plain and factual, not gushing.
+- Idaho: choose stories that happen in or are decided in Idaho, Treasure Valley first. Skip national stories that an Idaho outlet only republished (addresses with /repub/), daily weather, sports event listings and sponsored columns. When two outlets cover the same story, use the one with more text and combine the facts. KTVB items are headlines only.
 - Gaming: industry and release news, updates, platform and handheld news, notable indie, strategy and colony sim news. Skip rumors, leaks and deals.
 - Section briefs are at most 60 characters (one short sentence) so the front page fits six rows on the device.
 
@@ -30,7 +31,7 @@ The paper has six sections, in this order: World and US (world), Tech and AI (te
 A GitHub Actions workflow (.github/workflows/feeds.yml) starts when you run tools/refresh_feeds.sh (step 1), takes 3 to 4 minutes, runs tools/fetch_feeds.py, and commits two things (a daily scheduled run is only a backup, because GitHub starts it hours late):
 
 - sources/today.json: an index of recent items (last 60 hours) from the RSS feeds in config.json "feeds", each with section, source, title, url, published, summary, and has_text. It also has generated_at and feed_status.
-- sources/articles/<section>.json: for the newest items per section, the extracted article text (up to article_fetch.max_chars) in a "text" field, with "text_status". Google News links are resolved to the outlet URL when possible (url_resolved). Idaho items from the Statesman, KTVB and KIVI are kept only if the title or summary mentions an idaho_keywords term.
+- sources/articles/<section>.json: for the newest items per section, the extracted article text (up to article_fetch.max_chars) in a "text" field, with "text_status". Google News links are resolved to the outlet URL when possible (url_resolved). Feeds with a keyword_filter keep only items that mention an idaho_keywords term, and skip_titles drops event listings.
 
 How to use it: after step 1 below, read sources/today.json, then read sources/articles/<section>.json for each section. Pick stories from items dated within 48 hours of the edition date, write each from its "text" in your own words, and use its "url" and "published". Set url_verified true for items from this feed data. Skip items without text unless a second source in the feed data covers the same story. If generated_at is older than 30 hours or the files are empty, fall back to the seed URLs, roundup sources and search. Items whose url still contains news.google.com should be replaced by the outlet URL if a search shows it, otherwise the QR will be too dense. The feed data is already filtered against past editions, but dedupe_check.py is the final gate.
 
