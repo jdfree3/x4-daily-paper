@@ -27,12 +27,12 @@ The paper has six sections, in this order: World and US (world), Tech and AI (te
 
 ## Pre-fetched feeds and article text
 
-A GitHub Actions workflow (.github/workflows/feeds.yml) runs daily at about 11:17 UTC (GitHub may start scheduled runs late), runs tools/fetch_feeds.py, and commits two things:
+A GitHub Actions workflow (.github/workflows/feeds.yml) starts when you run tools/refresh_feeds.sh (step 1), takes 3 to 4 minutes, runs tools/fetch_feeds.py, and commits two things (a daily scheduled run is only a backup, because GitHub starts it hours late):
 
 - sources/today.json: an index of recent items (last 60 hours) from the RSS feeds in config.json "feeds", each with section, source, title, url, published, summary, and has_text. It also has generated_at and feed_status.
 - sources/articles/<section>.json: for the newest items per section, the extracted article text (up to article_fetch.max_chars) in a "text" field, with "text_status". Google News links are resolved to the outlet URL when possible (url_resolved). Idaho items from the Statesman, KTVB and KIVI are kept only if the title or summary mentions an idaho_keywords term.
 
-How to use it: run git pull origin main, read sources/today.json, then read sources/articles/<section>.json for each section. Pick stories from items dated within 48 hours of the edition date, write each from its "text" in your own words, and use its "url" and "published". Set url_verified true for items from this feed data. Skip items without text unless a second source in the feed data covers the same story. If generated_at is older than 30 hours or the files are empty, fall back to the seed URLs, roundup sources and search. Items whose url still contains news.google.com should be replaced by the outlet URL if a search shows it, otherwise the QR will be too dense. The feed data is already filtered against past editions, but dedupe_check.py is the final gate.
+How to use it: after step 1 below, read sources/today.json, then read sources/articles/<section>.json for each section. Pick stories from items dated within 48 hours of the edition date, write each from its "text" in your own words, and use its "url" and "published". Set url_verified true for items from this feed data. Skip items without text unless a second source in the feed data covers the same story. If generated_at is older than 30 hours or the files are empty, fall back to the seed URLs, roundup sources and search. Items whose url still contains news.google.com should be replaced by the outlet URL if a search shows it, otherwise the QR will be too dense. The feed data is already filtered against past editions, but dedupe_check.py is the final gate.
 
 ## Pictures
 
@@ -51,7 +51,7 @@ If the pictures step fails, the edition still reads normally without photos. Sec
 
 ## Steps
 
-1. Run `git pull origin main`, then read config.json and sources/today.json. It defines the paper name, sections, how many articles each section gets, preferred sources, style, and size limits.
+1. Run `tools/refresh_feeds.sh` from the repo root before changing any file, in the foreground with a 10 minute command timeout. It asks for fresh feeds and waits for them. If it prints STALE or is cut off, run it once more; if it is still STALE, carry on with the data there is and say so in notes.txt. Then read config.json and sources/today.json. config.json defines the paper name, sections, how many articles each section gets, preferred sources, style, and size limits.
 2. For each section, search the web for today's news that fits the section focus. Prefer the listed sources. Use several searches per section. Open the best articles with WebFetch when snippets are too thin. Only use stories from the last 24 to 48 hours.
 3. Pick the requested number of articles per section. Avoid duplicates across sections and avoid anything under "avoid".
 4. Write each article in your own words in the configured style. Do not copy sentences from the source. Never quote more than a short phrase. Always name the source and keep the URL.

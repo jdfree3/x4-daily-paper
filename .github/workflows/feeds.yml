@@ -1,16 +1,23 @@
 name: Fetch feeds
 on:
-  schedule:
+  push:                       # the morning editor asks for fresh feeds (tools/refresh_feeds.sh)
+    branches: [main]
+    paths: ["sources/refresh.txt"]
+  schedule:                   # backup only: GitHub often starts this hours late
     - cron: "17 11 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: feeds
 jobs:
   feeds:
     timeout-minutes: 30
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: pip install trafilatura
       - run: python3 tools/fetch_feeds.py
       - run: |
