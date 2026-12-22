@@ -1,0 +1,411 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-22",
+ "weekday": "Tuesday",
+ "generated_at": "2026-12-22T12:55:00Z",
+ "briefing": "Israel's new prime minister meets Trump in Florida, with Iran and Gaza on the agenda, and the FTC sues Roblox over child safety. Congress passes strict AI chip export controls and sends them to Trump. Capital One agrees to buy Cars.com for about $993 million. A Brazilian barber makes free hairpieces for children, and Ohio uses floating solar panels on a water reservoir. Idaho's projected budget surplus grows to $776 million. NetEase will shut down Destiny: Rising in February.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Eisenkot meets Trump; FTC sues Roblox.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Israel PM Eisenkot meets Trump with Iran on the agenda",
+     "source": "BBC",
+     "summary": "Israel's new prime minister makes his first visit to Trump, 12 days after taking office.",
+     "picture_query": [
+      "florida beach",
+      "israel",
+      "flag"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "FTC sues Roblox and its CEO over child safety claims",
+     "source": "BBC",
+     "summary": "The agency says the platform made empty promises about protecting children.",
+     "picture_query": [
+      "video game",
+      "utah",
+      "smartphone"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Buffalo supermarket shooter convicted on federal hate crimes",
+     "source": "BBC",
+     "summary": "Payton Gendron faces a jury next month that will decide whether he gets the death penalty.",
+     "picture_query": [
+      "courthouse",
+      "buffalo",
+      "supermarket"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Nigeria closes border crossings after expulsions from Niger",
+     "source": "BBC",
+     "summary": "Nearly 13,000 people from the Mahamid Arab community have crossed into Nigeria.",
+     "picture_query": [
+      "border",
+      "nigeria",
+      "desert"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "Democrats vow to block sale of Red Cross HQ to Trump library group",
+     "source": "BBC",
+     "summary": "The reported $25m deal is under a quarter of the assessed value, per the Washington Post.",
+     "picture_query": [
+      "washington dc",
+      "capitol building",
+      "city block"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Congress curbs AI chip exports.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Congress passes strict AI chip export controls",
+     "source": "NPR",
+     "summary": "The package bans top AI chip sales to China and adds trackers. It heads to Trump.",
+     "picture_query": [
+      "circuit board",
+      "microchip",
+      "capitol"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Microsoft CEO says AI labs profit from the cyber risk they create",
+     "source": "TechCrunch",
+     "summary": "Satya Nadella urges labs to invest more in defense and cheaper access for defenders.",
+     "picture_query": [
+      "padlock",
+      "server room",
+      "keyboard"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "OpenAI loosens limits on its models for security teams",
+     "source": "TechCrunch",
+     "summary": "A new cyber model goes to vetted defenders as guardrails are relaxed.",
+     "picture_query": [
+      "laptop code",
+      "shield",
+      "data center"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-4",
+     "headline": "Starship flies its last 2026 mission; Florida launches are next",
+     "source": "Ars Technica",
+     "summary": "SpaceX says Starship is operational as it prepares its first Florida flight.",
+     "picture_query": [
+      "rocket launch",
+      "launch pad",
+      "space"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "EFF releases Just the Links extension to hide AI search summaries",
+     "source": "Ars Technica",
+     "summary": "The free, open source tool filters AI answers out of Google and Bing results.",
+     "picture_query": [
+      "magnifying glass",
+      "web browser",
+      "computer screen"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Capital One buys Cars.com for $993m.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Capital One to buy Cars.com for about $993 million",
+     "source": "CNBC",
+     "summary": "The all-cash deal is priced at $17 a share and should close in early 2027.",
+     "picture_query": [
+      "car dealership",
+      "automobile",
+      "highway"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Two banks merge to form largest Black-owned US bank",
+     "source": "NPR",
+     "summary": "Optus has $1.3 billion in assets and plans higher lending limits.",
+     "picture_query": [
+      "bank building",
+      "durham north carolina",
+      "coins"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-3",
+     "headline": "More shoppers use buy now, pay later loans for groceries",
+     "source": "NPR",
+     "summary": "About 29% of users say they financed food, more than double two years ago.",
+     "picture_query": [
+      "grocery store",
+      "shopping cart",
+      "vegetables"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-4",
+     "headline": "New York City passes limits on Amazon delivery contractors",
+     "source": "NPR",
+     "summary": "The bill could upend Amazon's delivery model in the city.",
+     "picture_query": [
+      "delivery truck",
+      "new york city",
+      "cardboard boxes"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "UK borrowing is lower than forecast in November",
+     "source": "BBC",
+     "summary": "An accounting change on student loans flattered the figure, economists say.",
+     "picture_query": [
+      "london",
+      "calculator",
+      "pound coins"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Floating solar and free hairpieces for kids.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Floating solar panels power an Ohio water plant",
+     "source": "Good News Network",
+     "summary": "A 2 megawatt array on Lima's reservoir is expected to save $10 million.",
+     "picture_query": [
+      "solar panels",
+      "reservoir",
+      "water"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Sao Paulo barber makes free hairpieces for children",
+     "source": "Good News Network",
+     "summary": "Francisco Oliveira has helped more than 200 kids who lost hair to burns or illness.",
+     "picture_query": [
+      "barber",
+      "scissors",
+      "sao paulo"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Canberra man recycles 1 million cans and bottles for charity",
+     "source": "Good News Network",
+     "summary": "Ryan Gilligan has raised AUD 32,000 through his social enterprise.",
+     "picture_query": [
+      "recycling bin",
+      "canberra",
+      "aluminum cans"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Prague turns kindergarten drawings into Christmas lights",
+     "source": "Good News Network",
+     "summary": "Seven new designs join five from last year in the city's third district.",
+     "picture_query": [
+      "christmas lights",
+      "prague",
+      "street"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "Halifax startup makes compostable food wrap from seaweed",
+     "source": "Optimist Daily",
+     "summary": "Alaagi says its film breaks down in a home compost bin within six months.",
+     "picture_query": [
+      "seaweed",
+      "laboratory",
+      "compost"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Idaho surplus grows to $776 million.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Idaho's projected budget surplus grows to $776 million",
+     "source": "Idaho Capital Sun",
+     "summary": "Revenue is beating forecasts as the 2027 legislative session nears.",
+     "picture_query": [
+      "idaho capitol",
+      "state capitol",
+      "money"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Idaho Medicaid work rules start next year; many are unaware",
+     "source": "Idaho Capital Sun",
+     "summary": "Enrollees must show 80 hours a month of work, volunteering or school.",
+     "picture_query": [
+      "hospital",
+      "paperwork",
+      "health insurance"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Twin Falls adopts zoning rules for data centers",
+     "source": "KIVI",
+     "summary": "The rules limit them to industrial land and require public hearings.",
+     "picture_query": [
+      "twin falls",
+      "server room",
+      "city hall"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "New downtown Boise YMCA runs on geothermal heat",
+     "source": "KIVI",
+     "summary": "Visits have roughly doubled since the building opened earlier this month.",
+     "picture_query": [
+      "swimming pool",
+      "boise",
+      "geothermal"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Idaho hop harvest rebounds, retaking second place",
+     "source": "Boise State Public Radio",
+     "summary": "Production rose 11% to 12.9 million pounds, ahead of Oregon.",
+     "picture_query": [
+      "hops",
+      "farm field",
+      "beer"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Destiny: Rising shuts down in February.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Destiny: Rising to shut down in February 2027",
+     "source": "GamesIndustry.biz",
+     "summary": "The NetEase mobile spin-off is already off all storefronts.",
+     "picture_query": [
+      "smartphone game",
+      "mobile phone",
+      "shutdown"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Bungie product head promises a Destiny reset and update for Marathon",
+     "source": "PC Gamer",
+     "summary": "Josh Deane says most resources go to Destiny's future in 2027.",
+     "picture_query": [
+      "controller",
+      "space",
+      "gamer"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Epic bars AI training on Fortnite; Sweeney says reading too much",
+     "source": "Eurogamer",
+     "summary": "New terms take effect in January for Fortnite, Fall Guys and others.",
+     "picture_query": [
+      "video game",
+      "computer",
+      "server"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Alundra developer disowns Steam remaster, vows action",
+     "source": "Rock Paper Shotgun",
+     "summary": "Matrix Corporation says it had no part in the listing and is working with Sony.",
+     "picture_query": [
+      "retro game",
+      "game console",
+      "japan"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Parallels organisers apologise to Unpacking developer",
+     "source": "Rock Paper Shotgun",
+     "summary": "The Freeplay board says it unjustly removed Wren Brier as a donor.",
+     "picture_query": [
+      "conference hall",
+      "australia",
+      "microphone"
+     ],
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}

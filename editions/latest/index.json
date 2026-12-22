@@ -1,1 +1,411 @@
-{"paper": "The Godfrey Gazette", "date": "2026-12-21", "weekday": "Monday", "generated_at": "2026-12-21T12:55:00Z", "briefing": "Hezbollah supporters rallied in Beirut against disarmament, and Ukraine says strikes halted rail traffic on the Crimean Bridge. OpenAI claims a proof of a Millennium Prize problem, and Anthropic will block pretraining research. Holiday spending is strong but shoppers lean on debt, and Nike sales fell again. Researchers say a hearing test may help detect disease early. Idaho was the fastest growing state. Xbox and Skydance will make a Halo film and a Warcraft series.", "sections": [{"id": "world", "name": "World and US", "brief": "Hezbollah rally in Beirut; Crimean Bridge struck.", "articles": [{"id": "world-1", "headline": "Hezbollah backers fill central Beirut in mass protest", "source": "BBC", "summary": "Tens of thousands rally against the plan to disarm the group.", "pages": 3, "picture_query": ["beirut", "lebanon"], "picture": {"file": "p/world-1.jpg", "w": 432, "h": 180, "credit": "djedj, Pixabay", "id": 3698917, "page": "https://pixabay.com/photos/street-pedestrian-street-paved-shop-3698917/"}}, {"id": "world-2", "headline": "Ukraine says new strikes halted rail traffic on Crimean Bridge", "source": "BBC", "summary": "Kyiv reports a multi-stage overnight attack on the Kerch crossing.", "pages": 3, "picture_query": ["train tracks", "railway"], "picture": {"file": "p/world-2.jpg", "w": 432, "h": 180, "credit": "thilina_alagiyawanna, Pixabay", "id": 10442256, "page": "https://pixabay.com/photos/railway-track-sun-sunset-landscape-10442256/"}}, {"id": "world-3", "headline": "Israel sees its biggest protest since Eisenkot took office", "source": "NPR", "summary": "Netanyahu backers clash with police in Tel Aviv.", "pages": 3, "picture_query": ["tel aviv", "israel flag"], "picture": {"file": "p/world-3.jpg", "w": 432, "h": 180, "credit": "Pix-Off, Pixabay", "id": 7626789, "page": "https://pixabay.com/photos/tel-aviv-city-beach-coast-sea-7626789/"}}, {"id": "world-4", "headline": "Congress sends college sports overhaul to Trump", "source": "NPR", "summary": "Senate passes the Protect College Sports Act 71-27.", "pages": 3, "picture_query": ["capitol washington", "football stadium"], "picture": {"file": "p/world-4.jpg", "w": 432, "h": 180, "credit": "Proulain, Pixabay", "id": 1273914, "page": "https://pixabay.com/photos/us-capitol-washington-dc-government-1273914/"}}, {"id": "world-5", "headline": "Soldier convicted of fraud over bets on Maduro raid", "source": "NPR", "summary": "First federal conviction tied to insider bets on a prediction market.", "pages": 3, "picture_query": ["courthouse", "justice scales"], "picture": {"file": "p/world-5.jpg", "w": 432, "h": 180, "credit": "Felix-Mittermeier, Pixabay", "id": 3385958, "page": "https://pixabay.com/photos/munich-architecture-court-of-justice-3385958/"}}], "picture": {"file": "p/sec_world.jpg", "w": 432, "h": 116, "credit": "djedj, Pixabay", "id": 3698917, "page": "https://pixabay.com/photos/street-pedestrian-street-paved-shop-3698917/"}}, {"id": "tech", "name": "Tech and AI", "brief": "OpenAI claims a math proof; Anthropic limits AI research.", "articles": [{"id": "tech-1", "headline": "OpenAI claims another Millennium Prize problem solved", "source": "The Verge", "summary": "Claimed Birch and Swinnerton-Dyer proof is not yet verified.", "pages": 3, "picture_query": ["mathematics blackboard", "mathematics formula"], "picture": {"file": "p/tech-1.jpg", "w": 432, "h": 180, "credit": "geralt, Pixabay", "id": 4126483, "page": "https://pixabay.com/photos/book-read-college-student-students-4126483/"}}, {"id": "tech-2", "headline": "Anthropic will block AI pretraining research in next Opus", "source": "TechCrunch", "summary": "Critics call the safety restriction anti-competitive.", "pages": 3, "picture_query": ["server", "data center"], "picture": {"file": "p/tech-2.jpg", "w": 432, "h": 180, "credit": "Schferle, Pixabay", "id": 2160321, "page": "https://pixabay.com/photos/server-space-the-server-room-dark-2160321/"}}, {"id": "tech-3", "headline": "FAA whistleblower says AI tool confuses air traffic controllers", "source": "TechCrunch", "summary": "Disclosure to Congress cites conflicting SMART recommendations.", "pages": 2, "picture_query": ["airplane landing", "airport runway"], "picture": {"file": "p/tech-3.jpg", "w": 432, "h": 180, "credit": "garten-gg, Pixabay", "id": 1362586, "page": "https://pixabay.com/photos/aircraft-sunset-silhouette-clouds-1362586/"}}, {"id": "tech-4", "headline": "Hochul to veto statewide surveillance pricing ban", "source": "TechCrunch", "summary": "The veto could clear the way for the New York City ban.", "pages": 2, "picture_query": ["price tag", "supermarket"], "picture": {"file": "p/tech-4.jpg", "w": 432, "h": 180, "credit": "BRRT, Pixabay", "id": 3150731, "page": "https://pixabay.com/photos/label-kraft-blank-design-paper-3150731/"}}, {"id": "tech-5", "headline": "Review: Xteink X4 Classic is a strong $59 mini e-reader", "source": "TechCrunch", "summary": "Reviewer likes the size but finds the app store distracting.", "pages": 2, "picture_query": ["ebook reader", "book reading"], "picture": {"file": "p/tech-5.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1867751, "page": "https://pixabay.com/photos/kindle-ereader-tablet-e-reader-1867751/"}}], "picture": {"file": "p/sec_tech.jpg", "w": 432, "h": 116, "credit": "geralt, Pixabay", "id": 4126483, "page": "https://pixabay.com/photos/book-read-college-student-students-4126483/"}}, {"id": "biz", "name": "Business", "brief": "Holiday spending strong; Nike sales fall; cyber surge.", "articles": [{"id": "biz-1", "headline": "Trump Accounts: what parents should know about the $1,000 gift", "source": "NPR", "summary": "Many parents have yet to claim the free federal deposit.", "pages": 3, "picture_query": ["piggy bank", "savings coins"], "picture": {"file": "p/biz-1.jpg", "w": 432, "h": 180, "credit": "Alexas_Fotos, Pixabay", "id": 1993688, "page": "https://pixabay.com/photos/good-luck-handful-happiness-piggy-1993688/"}}, {"id": "biz-2", "headline": "Nike sales fall again; analyst sees recovery in 2027", "source": "NPR", "summary": "Retail analyst explains where the sneaker giant went wrong.", "pages": 2, "picture_query": ["sneakers", "running shoes"], "picture": {"file": "p/biz-2.jpg", "w": 432, "h": 180, "credit": "kinkate, Pixabay", "id": 2343558, "page": "https://pixabay.com/photos/jogging-run-sport-jog-sporty-race-2343558/"}}, {"id": "biz-3", "headline": "Holiday spending is strong, but shoppers are stretched", "source": "NPR", "summary": "Kearney analyst says debt and prices are propping up sales.", "pages": 2, "picture_query": ["christmas market", "christmas lights"], "picture": {"file": "p/biz-3.jpg", "w": 432, "h": 180, "credit": "sontung57, Pixabay", "id": 5893714, "page": "https://pixabay.com/photos/dresden-christmas-market-city-5893714/"}}, {"id": "biz-4", "headline": "Pepsi loses accounts to Coke as rivalry shifts", "source": "Marketplace", "summary": "Regal and Marriott switch to Coca-Cola; KFC goes the other way.", "pages": 2, "picture_query": ["soda glass", "cola"], "picture": {"file": "p/biz-4.jpg", "w": 432, "h": 180, "credit": "stevepb, Pixabay", "id": 907124, "page": "https://pixabay.com/photos/lime-drink-glass-club-soda-907124/"}}, {"id": "biz-5", "headline": "Cyber-attacks surge, driven by new AI hacking tools", "source": "BBC", "summary": "Agentic tools like Artex let low-skilled hackers attack at scale.", "pages": 3, "picture_query": ["keyboard hacker", "computer security"], "picture": {"file": "p/biz-5.jpg", "w": 432, "h": 180, "credit": "genesis3g, Pixabay", "id": 1569744, "page": "https://pixabay.com/photos/hacker-internet-technology-1569744/"}}], "picture": {"file": "p/sec_biz.jpg", "w": 432, "h": 116, "credit": "Alexas_Fotos, Pixabay", "id": 1993688, "page": "https://pixabay.com/photos/good-luck-handful-happiness-piggy-1993688/"}}, {"id": "inspiring", "name": "Inspiring", "brief": "Hearing test research may help detect disease early.", "articles": [{"id": "inspiring-1", "headline": "Hearing test may help detect disease before symptoms", "source": "Good News Network", "summary": "An engineer is developing a system based on noise sensitivity.", "pages": 3, "picture_query": ["headphones", "ear"], "picture": {"file": "p/inspiring-1.jpg", "w": 432, "h": 180, "credit": "HOerwin56, Pixabay", "id": 3683983, "page": "https://pixabay.com/photos/headphones-music-audio-3683983/"}}], "picture": {"file": "p/sec_inspiring.jpg", "w": 432, "h": 116, "credit": "HOerwin56, Pixabay", "id": 3683983, "page": "https://pixabay.com/photos/headphones-music-audio-3683983/"}}, {"id": "idaho", "name": "Idaho", "brief": "Idaho grew fastest of any state; Broncos watch parties.", "articles": [{"id": "idaho-1", "headline": "Idaho was the fastest growing state in the past year", "source": "Idaho Capital Sun", "summary": "Census: Idaho grew 1.4% as US growth hit a record low.", "pages": 3, "picture_query": ["boise", "idaho"], "picture": {"file": "p/idaho-1.jpg", "w": 432, "h": 180, "credit": "donwhite84, Pixabay", "id": 943210, "page": "https://pixabay.com/photos/boise-panorama-idaho-cityscape-943210/"}}, {"id": "idaho-2", "headline": "Bronco fans pack Treasure Valley watch parties for CFP game", "source": "KIVI", "summary": "Fans gathered in blue and orange to watch Boise State vs Texas.", "pages": 2, "picture_query": ["american football", "stadium"], "picture": {"file": "p/idaho-2.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1851168, "page": "https://pixabay.com/photos/american-football-athlete-ball-1851168/"}}], "picture": {"file": "p/sec_idaho.jpg", "w": 432, "h": 116, "credit": "donwhite84, Pixabay", "id": 943210, "page": "https://pixabay.com/photos/boise-panorama-idaho-cityscape-943210/"}}, {"id": "gaming", "name": "Gaming", "brief": "Xbox and Skydance plan Halo film and Warcraft show.", "articles": [{"id": "gaming-1", "headline": "Xbox teams with Skydance on Halo film and Warcraft series", "source": "GamesIndustry.biz", "summary": "No release dates set for either project.", "pages": 3, "picture_query": ["cinema", "movie projector"], "picture": {"file": "p/gaming-1.jpg", "w": 432, "h": 180, "credit": "wernerredlich, Pixabay", "id": 8569119, "page": "https://pixabay.com/photos/theater-noordwijk-cinema-8569119/"}}, {"id": "gaming-2", "headline": "Megabonk creator revealed as YouTuber DaniDev", "source": "Eurogamer", "summary": "He made the hit under a secret identity as a challenge.", "pages": 2, "picture_query": ["gaming keyboard", "computer game"], "picture": {"file": "p/gaming-2.jpg", "w": 432, "h": 180, "credit": "tianya1223, Pixabay", "id": 4759502, "page": "https://pixabay.com/photos/keyboard-technology-office-internet-4759502/"}}, {"id": "gaming-3", "headline": "Helldivers 2 to fix stratagem bouncing and hellpod steering", "source": "PC Gamer", "summary": "Arrowhead plans changes for the live game in February.", "pages": 2, "picture_query": ["game controller", "gamepad"], "picture": {"file": "p/gaming-3.jpg", "w": 432, "h": 180, "credit": "InspiredImages, Pixabay", "id": 2326616, "page": "https://pixabay.com/photos/ps4-playstation-playstation-4-2326616/"}}, {"id": "gaming-4", "headline": "GTA 6 still takes 55% of its players gaming time", "source": "GamesIndustry.biz", "summary": "Open World data shows rival games recovering only partly.", "pages": 2, "picture_query": ["city night cars", "city street night"], "picture": {"file": "p/gaming-4.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1283801, "page": "https://pixabay.com/photos/city-cars-night-street-sidewalk-1283801/"}}, {"id": "gaming-5", "headline": "BioShock remake passes 1 million wishlists in a week", "source": "Eurogamer", "summary": "The remake, due early 2028, was revealed at The Game Awards.", "pages": 2, "picture_query": ["diving helmet", "lighthouse"], "picture": {"file": "p/gaming-5.jpg", "w": 432, "h": 180, "credit": "seth0s, Pixabay", "id": 677990, "page": "https://pixabay.com/photos/dive-old-under-water-underwater-677990/"}}], "picture": {"file": "p/sec_gaming.jpg", "w": 432, "h": 116, "credit": "wernerredlich, Pixabay", "id": 8569119, "page": "https://pixabay.com/photos/theater-noordwijk-cinema-8569119/"}}]}
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-22",
+ "weekday": "Tuesday",
+ "generated_at": "2026-12-22T12:55:00Z",
+ "briefing": "Israel's new prime minister meets Trump in Florida, with Iran and Gaza on the agenda, and the FTC sues Roblox over child safety. Congress passes strict AI chip export controls and sends them to Trump. Capital One agrees to buy Cars.com for about $993 million. A Brazilian barber makes free hairpieces for children, and Ohio uses floating solar panels on a water reservoir. Idaho's projected budget surplus grows to $776 million. NetEase will shut down Destiny: Rising in February.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Eisenkot meets Trump; FTC sues Roblox.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Israel PM Eisenkot meets Trump with Iran on the agenda",
+     "source": "BBC",
+     "summary": "Israel's new prime minister makes his first visit to Trump, 12 days after taking office.",
+     "picture_query": [
+      "florida beach",
+      "israel",
+      "flag"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "FTC sues Roblox and its CEO over child safety claims",
+     "source": "BBC",
+     "summary": "The agency says the platform made empty promises about protecting children.",
+     "picture_query": [
+      "video game",
+      "utah",
+      "smartphone"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Buffalo supermarket shooter convicted on federal hate crimes",
+     "source": "BBC",
+     "summary": "Payton Gendron faces a jury next month that will decide whether he gets the death penalty.",
+     "picture_query": [
+      "courthouse",
+      "buffalo",
+      "supermarket"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Nigeria closes border crossings after expulsions from Niger",
+     "source": "BBC",
+     "summary": "Nearly 13,000 people from the Mahamid Arab community have crossed into Nigeria.",
+     "picture_query": [
+      "border",
+      "nigeria",
+      "desert"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "Democrats vow to block sale of Red Cross HQ to Trump library group",
+     "source": "BBC",
+     "summary": "The reported $25m deal is under a quarter of the assessed value, per the Washington Post.",
+     "picture_query": [
+      "washington dc",
+      "capitol building",
+      "city block"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Congress curbs AI chip exports.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Congress passes strict AI chip export controls",
+     "source": "NPR",
+     "summary": "The package bans top AI chip sales to China and adds trackers. It heads to Trump.",
+     "picture_query": [
+      "circuit board",
+      "microchip",
+      "capitol"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Microsoft CEO says AI labs profit from the cyber risk they create",
+     "source": "TechCrunch",
+     "summary": "Satya Nadella urges labs to invest more in defense and cheaper access for defenders.",
+     "picture_query": [
+      "padlock",
+      "server room",
+      "keyboard"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "OpenAI loosens limits on its models for security teams",
+     "source": "TechCrunch",
+     "summary": "A new cyber model goes to vetted defenders as guardrails are relaxed.",
+     "picture_query": [
+      "laptop code",
+      "shield",
+      "data center"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-4",
+     "headline": "Starship flies its last 2026 mission; Florida launches are next",
+     "source": "Ars Technica",
+     "summary": "SpaceX says Starship is operational as it prepares its first Florida flight.",
+     "picture_query": [
+      "rocket launch",
+      "launch pad",
+      "space"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "EFF releases Just the Links extension to hide AI search summaries",
+     "source": "Ars Technica",
+     "summary": "The free, open source tool filters AI answers out of Google and Bing results.",
+     "picture_query": [
+      "magnifying glass",
+      "web browser",
+      "computer screen"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Capital One buys Cars.com for $993m.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Capital One to buy Cars.com for about $993 million",
+     "source": "CNBC",
+     "summary": "The all-cash deal is priced at $17 a share and should close in early 2027.",
+     "picture_query": [
+      "car dealership",
+      "automobile",
+      "highway"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Two banks merge to form largest Black-owned US bank",
+     "source": "NPR",
+     "summary": "Optus has $1.3 billion in assets and plans higher lending limits.",
+     "picture_query": [
+      "bank building",
+      "durham north carolina",
+      "coins"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-3",
+     "headline": "More shoppers use buy now, pay later loans for groceries",
+     "source": "NPR",
+     "summary": "About 29% of users say they financed food, more than double two years ago.",
+     "picture_query": [
+      "grocery store",
+      "shopping cart",
+      "vegetables"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-4",
+     "headline": "New York City passes limits on Amazon delivery contractors",
+     "source": "NPR",
+     "summary": "The bill could upend Amazon's delivery model in the city.",
+     "picture_query": [
+      "delivery truck",
+      "new york city",
+      "cardboard boxes"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "UK borrowing is lower than forecast in November",
+     "source": "BBC",
+     "summary": "An accounting change on student loans flattered the figure, economists say.",
+     "picture_query": [
+      "london",
+      "calculator",
+      "pound coins"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Floating solar and free hairpieces for kids.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Floating solar panels power an Ohio water plant",
+     "source": "Good News Network",
+     "summary": "A 2 megawatt array on Lima's reservoir is expected to save $10 million.",
+     "picture_query": [
+      "solar panels",
+      "reservoir",
+      "water"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Sao Paulo barber makes free hairpieces for children",
+     "source": "Good News Network",
+     "summary": "Francisco Oliveira has helped more than 200 kids who lost hair to burns or illness.",
+     "picture_query": [
+      "barber",
+      "scissors",
+      "sao paulo"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Canberra man recycles 1 million cans and bottles for charity",
+     "source": "Good News Network",
+     "summary": "Ryan Gilligan has raised AUD 32,000 through his social enterprise.",
+     "picture_query": [
+      "recycling bin",
+      "canberra",
+      "aluminum cans"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Prague turns kindergarten drawings into Christmas lights",
+     "source": "Good News Network",
+     "summary": "Seven new designs join five from last year in the city's third district.",
+     "picture_query": [
+      "christmas lights",
+      "prague",
+      "street"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "Halifax startup makes compostable food wrap from seaweed",
+     "source": "Optimist Daily",
+     "summary": "Alaagi says its film breaks down in a home compost bin within six months.",
+     "picture_query": [
+      "seaweed",
+      "laboratory",
+      "compost"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Idaho surplus grows to $776 million.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Idaho's projected budget surplus grows to $776 million",
+     "source": "Idaho Capital Sun",
+     "summary": "Revenue is beating forecasts as the 2027 legislative session nears.",
+     "picture_query": [
+      "idaho capitol",
+      "state capitol",
+      "money"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Idaho Medicaid work rules start next year; many are unaware",
+     "source": "Idaho Capital Sun",
+     "summary": "Enrollees must show 80 hours a month of work, volunteering or school.",
+     "picture_query": [
+      "hospital",
+      "paperwork",
+      "health insurance"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Twin Falls adopts zoning rules for data centers",
+     "source": "KIVI",
+     "summary": "The rules limit them to industrial land and require public hearings.",
+     "picture_query": [
+      "twin falls",
+      "server room",
+      "city hall"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "New downtown Boise YMCA runs on geothermal heat",
+     "source": "KIVI",
+     "summary": "Visits have roughly doubled since the building opened earlier this month.",
+     "picture_query": [
+      "swimming pool",
+      "boise",
+      "geothermal"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Idaho hop harvest rebounds, retaking second place",
+     "source": "Boise State Public Radio",
+     "summary": "Production rose 11% to 12.9 million pounds, ahead of Oregon.",
+     "picture_query": [
+      "hops",
+      "farm field",
+      "beer"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Destiny: Rising shuts down in February.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Destiny: Rising to shut down in February 2027",
+     "source": "GamesIndustry.biz",
+     "summary": "The NetEase mobile spin-off is already off all storefronts.",
+     "picture_query": [
+      "smartphone game",
+      "mobile phone",
+      "shutdown"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Bungie product head promises a Destiny reset and update for Marathon",
+     "source": "PC Gamer",
+     "summary": "Josh Deane says most resources go to Destiny's future in 2027.",
+     "picture_query": [
+      "controller",
+      "space",
+      "gamer"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Epic bars AI training on Fortnite; Sweeney says reading too much",
+     "source": "Eurogamer",
+     "summary": "New terms take effect in January for Fortnite, Fall Guys and others.",
+     "picture_query": [
+      "video game",
+      "computer",
+      "server"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Alundra developer disowns Steam remaster, vows action",
+     "source": "Rock Paper Shotgun",
+     "summary": "Matrix Corporation says it had no part in the listing and is working with Sony.",
+     "picture_query": [
+      "retro game",
+      "game console",
+      "japan"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Parallels organisers apologise to Unpacking developer",
+     "source": "Rock Paper Shotgun",
+     "summary": "The Freeplay board says it unjustly removed Wren Brier as a donor.",
+     "picture_query": [
+      "conference hall",
+      "australia",
+      "microphone"
+     ],
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}
