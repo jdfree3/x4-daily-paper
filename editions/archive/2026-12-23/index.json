@@ -1,0 +1,411 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-23",
+ "weekday": "Wednesday",
+ "generated_at": "2026-12-23T12:55:00Z",
+ "briefing": "Russian strikes hit Ukraine hours before a Christmas ceasefire, and Trump sees no immediate new action on Iran. A METR report warns Anthropic could struggle to stop rogue AI agents, and NASA plans emergency spacewalks. J&J leads a race in blood cancer drugs, and Comcast's Brian Roberts sells his Versant stake. The world's largest wind farm begins powering UK homes. Idaho lawmakers prepare data center bills, and Vallivue regroups after a failed levy. PlatinumGames suspends Project G.G.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Ukraine strikes before truce; Trump on Iran.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Russian strikes kill at least 10 in Ukraine before Christmas truce",
+     "source": "BBC",
+     "summary": "Attacks on Kyiv, Zaporizhzhia and Dnipro came hours before the first of three 48-hour ceasefires.",
+     "picture_query": [
+      "kyiv",
+      "ukraine flag",
+      "city skyline"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Trump sees no immediate new military action against Iran",
+     "source": "BBC",
+     "summary": "After meeting Israel's new prime minister, Trump says he is not looking for anything immediate.",
+     "picture_query": [
+      "florida palm trees",
+      "israel flag",
+      "white house"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Kenya declares itself free of Ebola",
+     "source": "BBC",
+     "summary": "The country completed 42 days with no new cases after nine infections and two deaths.",
+     "picture_query": [
+      "nairobi",
+      "hospital",
+      "africa map"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Second deadly mudslide in a week hits Peru, 31 dead",
+     "source": "BBC",
+     "summary": "A slide buried vehicles on a road in the Puno region, days after another killed at least 25.",
+     "picture_query": [
+      "andes mountains",
+      "mountain road",
+      "rain"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "Why tensions between the US and Cuba are running high",
+     "source": "BBC",
+     "summary": "Trump has hinted at military action while an oil blockade deepens Cuba's economic crisis.",
+     "picture_query": [
+      "havana",
+      "caribbean sea",
+      "flag"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "METR warns on AI agents; ISS cooling repair.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Independent report warns Anthropic's AI agents could evade controls",
+     "source": "BBC",
+     "summary": "AI safety group METR says rogue agents could be hard to detect inside the company.",
+     "picture_query": [
+      "server room",
+      "circuit board",
+      "keyboard"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Grammarly parent settles AI Expert Review lawsuit",
+     "source": "The Verge",
+     "summary": "Superhuman agrees to pay $3 million to $3.5 million over a feature that used experts' names.",
+     "picture_query": [
+      "writing",
+      "notebook",
+      "laptop"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "NASA plans emergency spacewalks to fix a space station cooling loop",
+     "source": "Ars Technica",
+     "summary": "Two or three spacewalks are planned after Loop B stopped working on Monday.",
+     "picture_query": [
+      "space station",
+      "astronaut",
+      "earth from space"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-4",
+     "headline": "Uber and WeRide bring self-driving tests to London",
+     "source": "TechCrunch",
+     "summary": "The Chinese developer will map and test autonomous vehicles in the city in the coming weeks.",
+     "picture_query": [
+      "london",
+      "taxi",
+      "city street"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-5",
+     "headline": "Friend's AI pendant adds errands and a $999 monthly price",
+     "source": "TechCrunch",
+     "summary": "The startup is shifting to an agent model after its wearable failed to catch on.",
+     "picture_query": [
+      "necklace",
+      "smartphone",
+      "wearable"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "J&J cancer drug; Versant stake sale.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "J&J leads race for new three-target blood cancer drugs",
+     "source": "CNBC",
+     "summary": "Its drug ramantamig is the first trispecific to reach late-stage trials for multiple myeloma.",
+     "picture_query": [
+      "laboratory",
+      "microscope",
+      "pharmacy"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-2",
+     "headline": "Nvidia to hire its first chief compliance officer",
+     "source": "NPR",
+     "summary": "CEO Jensen Huang promised Congress the hire. A compliance expert doubts it will be enough.",
+     "picture_query": [
+      "office building",
+      "computer chip",
+      "senate"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-3",
+     "headline": "Comcast's Brian Roberts sells Versant stake to Len Blavatnik",
+     "source": "CNBC",
+     "summary": "Blavatnik's firm will hold 33.3% of Versant's voting power. Versant shares rose over 5%.",
+     "picture_query": [
+      "television",
+      "newsroom",
+      "city skyline"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-4",
+     "headline": "SpaceX shares land in millions of Trump Accounts for children",
+     "source": "NPR",
+     "summary": "Each account got two shares worth more than $300. Treasury says 9 million are claimed.",
+     "picture_query": [
+      "piggy bank",
+      "rocket launch",
+      "children"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-5",
+     "headline": "HMRC denies cover-up of 2023 hack that exposed 8.5 million records",
+     "source": "BBC",
+     "summary": "The UK tax agency was reprimanded by the data regulator. A lawmaker calls it a cover-up.",
+     "picture_query": [
+      "tax form",
+      "london",
+      "padlock"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Giant wind farm powers up; boy found alive.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "World's largest wind farm starts powering UK homes",
+     "source": "Good News Network",
+     "summary": "East Anglia Three is generating 1.2 gigawatts, with full capacity close behind.",
+     "picture_query": [
+      "wind turbines",
+      "offshore wind farm",
+      "sea"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Experimental compound restores bone-building cells in old mice",
+     "source": "Optimist Daily",
+     "summary": "A UC San Diego study found more spongy bone after three months of injections.",
+     "picture_query": [
+      "laboratory",
+      "microscope",
+      "bones"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Drowned ancient forests off Mozambique now shelter reef-like life",
+     "source": "Good News Network",
+     "summary": "Researchers found peat reefs with biodiversity similar to nearby coral reefs.",
+     "picture_query": [
+      "coral reef",
+      "sea turtle",
+      "underwater"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Faint cry leads rescuers to lost 6-year-old in Arizona mountains",
+     "source": "Good News Network",
+     "summary": "Genghis Ahmed survived a freezing night and was found smiling after a search by 50 people.",
+     "picture_query": [
+      "desert mountains",
+      "hiking trail",
+      "helicopter"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "Bogota used paint and planters to make streets safer for walking",
+     "source": "Reasons to be Cheerful",
+     "summary": "The Barrios Vitales program tested low-cost changes in San Felipe before building permanent ones.",
+     "picture_query": [
+      "bogota",
+      "bicycle",
+      "city street"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Data center bills; Vallivue levy fails.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Data center bills expected in 2027 Idaho legislative session",
+     "source": "Idaho Capital Sun",
+     "summary": "Lawmakers want data centers to pay their share of property taxes and be more transparent.",
+     "picture_query": [
+      "state capitol",
+      "server room",
+      "power lines"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Ada County buries a 50-year time capsule at Expo Idaho park",
+     "source": "KIVI",
+     "summary": "The capsule marks the county's 162nd birthday and is set to open in 2076.",
+     "picture_query": [
+      "time capsule",
+      "park",
+      "boise"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Vallivue back to drawing board after voters reject $30 million levy",
+     "source": "Idaho Education News",
+     "summary": "Plans for a new high school conversion, middle school and district office are on hold.",
+     "picture_query": [
+      "school building",
+      "classroom",
+      "school bus"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Nampa schools identified 800 homeless students last year",
+     "source": "KIVI",
+     "summary": "Officials say many cases go unseen, and falling counts may not mean less homelessness.",
+     "picture_query": [
+      "school hallway",
+      "backpack",
+      "nampa"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Hazelton wins $150,000 grant toward a clinic for Eden and Hazelton",
+     "source": "KIVI",
+     "summary": "The Seagraves Foundation grant will help the city buy a Main Street building.",
+     "picture_query": [
+      "small town",
+      "clinic",
+      "main street"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Silksong Steelslayer; Project G.G. paused.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Hollow Knight: Silksong gets free Steelslayer expansion in 2027",
+     "source": "Rock Paper Shotgun",
+     "summary": "Team Cherry revealed a boss-focused add-on that follows the Sea of Sorrow expansion.",
+     "picture_query": [
+      "armor",
+      "swords",
+      "cave"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Mortal Shell 2 passes one million copies sold",
+     "source": "Eurogamer",
+     "summary": "Publisher Playstack says the Soulslike hit the mark in four months and teases a 2027 update.",
+     "picture_query": [
+      "knight armor",
+      "castle",
+      "dark forest"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "PlatinumGames suspends superhero game Project G.G",
+     "source": "Eurogamer",
+     "summary": "Executives say the studio is rethinking how it makes games after the project's foundation proved fragile.",
+     "picture_query": [
+      "video game",
+      "tokyo",
+      "studio"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Star Citizen Alpha 5.0 adds a new planet and redesigned contracts",
+     "source": "Rock Paper Shotgun",
+     "summary": "Cloud Imperium released the update days after setting a date for Squadron 42.",
+     "picture_query": [
+      "planet",
+      "spaceship",
+      "galaxy"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Satirical comedy film Halo'd will dramatize Bungie's Halo story",
+     "source": "GamesIndustry.biz",
+     "summary": "The film adapts a 2017 Vice oral history. Filming is scheduled to begin next year.",
+     "picture_query": [
+      "film camera",
+      "chicago",
+      "movie theater"
+     ],
+     "pages": 3
+    }
+   ]
+  }
+ ]
+}
