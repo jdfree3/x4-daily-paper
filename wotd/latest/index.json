@@ -1,17 +1,17 @@
 {
- "date": "2026-12-22",
- "weekday": "Tuesday",
- "word": "hagioscope",
- "pron": "HAG-ee-uh-skohp",
+ "date": "2026-12-23",
+ "weekday": "Wednesday",
+ "word": "ferroequinology",
+ "pron": "feh-roh-ee-kwuh-NOL-uh-jee",
  "pos": "noun",
- "definition": "A small opening cut through an interior church wall so worshippers can see the altar from a side area.",
- "etymology": "",
- "image": "village-church-framed",
- "connection": "A church is the home of the hagioscope, a squint hole built to give a view of the altar.",
- "generated_at": "2026-12-22T12:24:02Z",
+ "definition": "The humorous study of railways, especially locomotives; the hobby of the railfan.",
+ "etymology": "From Latin ferrum, iron, and equus, horse: the iron horse, a locomotive.",
+ "image": "steam-locomotive",
+ "connection": "A steam locomotive is the classic iron horse, which is exactly what the word studies.",
+ "generated_at": "2026-12-23T12:23:54Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 328,
-  "h": 66
+  "w": 327,
+  "h": 47
  }
 }

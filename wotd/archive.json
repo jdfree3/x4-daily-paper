@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "word": "ferroequinology",
+   "image": "steam-locomotive"
+  },
+  {
    "date": "2026-12-22",
    "weekday": "Tuesday",
    "word": "hagioscope",
@@ -173,12 +179,6 @@
    "weekday": "Sunday",
    "word": "pavid",
    "image": "hare-sitting"
-  },
-  {
-   "date": "2026-11-21",
-   "weekday": "Saturday",
-   "word": "obdormition",
-   "image": "cat-sleeping-curled-up"
   }
  ]
 }
