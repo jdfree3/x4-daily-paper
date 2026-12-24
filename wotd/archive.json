@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "word": "pandiculation",
+   "image": "cat-sleeping-curled-up"
+  },
+  {
    "date": "2026-12-23",
    "weekday": "Wednesday",
    "word": "ferroequinology",
@@ -173,12 +179,6 @@
    "weekday": "Monday",
    "word": "empyreumatic",
    "image": "cowboy-by-campfire"
-  },
-  {
-   "date": "2026-11-22",
-   "weekday": "Sunday",
-   "word": "pavid",
-   "image": "hare-sitting"
   }
  ]
 }
