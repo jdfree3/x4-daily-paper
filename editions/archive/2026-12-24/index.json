@@ -1,0 +1,411 @@
+{
+  "paper": "The Godfrey Gazette",
+  "date": "2026-12-24",
+  "weekday": "Thursday",
+  "generated_at": "2026-12-24T12:55:00Z",
+  "briefing": "Ukraine's 48-hour Christmas ceasefire is holding as allies urge a longer truce, and storms hit US holiday travel. A Dutch court ordered Meta to stop selling smart glasses. The US and China extended their trade truce six months, and diesel fell below 5 dollars. Thailand raised its rooftop solar subsidy. In Idaho, a judge ordered State Police to hand over officer records. Team Cherry announced a free Silksong expansion for 2027.",
+  "sections": [
+    {
+      "id": "world",
+      "name": "World and US",
+      "brief": "Ukraine truce holds; storms snarl US holiday travel.",
+      "articles": [
+        {
+          "id": "world-1",
+          "headline": "Christmas ceasefire holds in Ukraine as allies urge longer truce",
+          "source": "BBC",
+          "summary": "A 48-hour truce began Wednesday night; Kyiv and allies want it extended into January.",
+          "picture_query": [
+            "kyiv",
+            "ukraine flag",
+            "church"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "world-2",
+          "headline": "Storms disrupt Christmas Eve travel across nearly 40 US states",
+          "source": "BBC",
+          "summary": "Snow, floods and tornado risks hit flights and roads as millions head home.",
+          "picture_query": [
+            "airport",
+            "snow",
+            "highway"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "world-3",
+          "headline": "Suicide bomber kills 27 at funeral in northwestern Pakistan",
+          "source": "NPR",
+          "summary": "At least 27 died and about 20 were hurt in Khyber Pakhtunkhwa; no group claimed it.",
+          "picture_query": [
+            "pakistan",
+            "mountains",
+            "flag"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "world-4",
+          "headline": "Taliban remove women from Afghanistan's polio vaccination teams",
+          "source": "NPR",
+          "summary": "A November directive bars female vaccinators as polio cases rise.",
+          "picture_query": [
+            "afghanistan",
+            "vaccine",
+            "children"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "world-5",
+          "headline": "US and China extend trade truce by six months",
+          "source": "BBC",
+          "summary": "The pause now runs to at least July 10, as a chip export bill awaits Trump.",
+          "picture_query": [
+            "container port",
+            "cargo ship",
+            "handshake"
+          ],
+          "pages": 3
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech and AI",
+      "brief": "Dutch court bars Meta glasses; Altman urges AI agency.",
+      "articles": [
+        {
+          "id": "tech-1",
+          "headline": "Dutch court orders Meta to halt smart glasses sales",
+          "source": "The Verge",
+          "summary": "The judge cited privacy safeguards and GDPR violations; Meta has until Jan 18.",
+          "picture_query": [
+            "amsterdam",
+            "glasses",
+            "courthouse"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "tech-2",
+          "headline": "Altman proposes a new federal agency for AI safety",
+          "source": "TechCrunch",
+          "summary": "OpenAI's CEO wants capability limits for the most powerful AI labs.",
+          "picture_query": [
+            "capitol building",
+            "government",
+            "computer"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "tech-3",
+          "headline": "Tesla delivers first Cybercab to a private buyer",
+          "source": "TechCrunch",
+          "summary": "The two-seat robotaxi is sold to select buyers while a federal probe continues.",
+          "picture_query": [
+            "electric car",
+            "austin",
+            "road"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "tech-4",
+          "headline": "FCC bans products from nine firms tied to DJI",
+          "source": "The Verge",
+          "summary": "Rebranded DJI cameras and drones can no longer be imported or sold in the US.",
+          "picture_query": [
+            "drone",
+            "camera",
+            "antenna"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "tech-5",
+          "headline": "SpaceX says it deliberately slowed Starlink in Ukraine",
+          "source": "Ars Technica",
+          "summary": "The company explains an October limit as lawmakers open inquiries.",
+          "picture_query": [
+            "satellite",
+            "antenna dish",
+            "rocket"
+          ],
+          "pages": 3
+        }
+      ]
+    },
+    {
+      "id": "biz",
+      "name": "Business",
+      "brief": "Diesel dips under $5; Imperial Brands eyes takeover.",
+      "articles": [
+        {
+          "id": "biz-1",
+          "headline": "Diesel falls below 5 dollars a gallon for the first time in months",
+          "source": "NPR",
+          "summary": "The national average is 4.99 dollars, down about 20 cents in a week.",
+          "picture_query": [
+            "truck",
+            "gas pump",
+            "highway"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "biz-2",
+          "headline": "Imperial Brands leans toward 30 billion pound takeover",
+          "source": "BBC",
+          "summary": "Altria and Japan Tobacco bid 40 pounds a share; a decision is due by Jan 15.",
+          "picture_query": [
+            "cigarette",
+            "london skyline",
+            "stock market"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "biz-3",
+          "headline": "South Korea's top court ends SK chairman's 700 million dollar divorce case",
+          "source": "BBC",
+          "summary": "Chey Tae-won must pay about 944 billion won to his ex-wife.",
+          "picture_query": [
+            "seoul",
+            "courthouse",
+            "skyscraper"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "biz-4",
+          "headline": "Record 1.4 million UK workers hold two jobs, study finds",
+          "source": "BBC",
+          "summary": "Lancaster University researchers link the rise to cost of living pressure.",
+          "picture_query": [
+            "office",
+            "pottery",
+            "calendar"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "biz-5",
+          "headline": "Nearly four in 10 pints tested in Lancashire were short",
+          "source": "BBC",
+          "summary": "Trading standards found 23 of 60 pubs served more than 5 percent short.",
+          "picture_query": [
+            "beer",
+            "pub",
+            "pint glass"
+          ],
+          "pages": 2
+        }
+      ]
+    },
+    {
+      "id": "inspiring",
+      "name": "Inspiring",
+      "brief": "Thai solar aid grows; a coast cleanup ends.",
+      "articles": [
+        {
+          "id": "inspiring-1",
+          "headline": "Thailand raises rooftop solar subsidy so small systems may cost nothing",
+          "source": "Optimist Daily",
+          "summary": "The grant rises to 75,000 baht and now covers 3 kilowatt systems.",
+          "picture_query": [
+            "solar panels",
+            "rooftop",
+            "thailand"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "inspiring-2",
+          "headline": "A seven year trek removes 1.6 tons of plastic from Portugal's coast",
+          "source": "Good News Network",
+          "summary": "Andreas Noe also gathered 1.1 million cigarette butts across mainland and islands.",
+          "picture_query": [
+            "beach",
+            "portugal",
+            "coastline"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "inspiring-3",
+          "headline": "Memphis judge frees man jailed nearly 20 years for a murder he did not commit",
+          "source": "Good News Network",
+          "summary": "Andrew Hayes went home in time for Christmas after his conviction was vacated.",
+          "picture_query": [
+            "courthouse",
+            "gavel",
+            "family"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "inspiring-4",
+          "headline": "Operation Christmas Drop marks 75th year with a record 300 bundles",
+          "source": "Good News Network",
+          "summary": "Aircraft dropped aid to 63 Pacific islands, reaching over 40,000 people.",
+          "picture_query": [
+            "cargo plane",
+            "pacific island",
+            "parachute"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "inspiring-5",
+          "headline": "102 year old great-grandmother has stitched 129 ornaments for her family",
+          "source": "Good News Network",
+          "summary": "Toni Tuttle of Naples, Florida mails one to each of nine great-grandchildren yearly.",
+          "picture_query": [
+            "christmas tree",
+            "needlepoint",
+            "ornament"
+          ],
+          "pages": 3
+        }
+      ]
+    },
+    {
+      "id": "idaho",
+      "name": "Idaho",
+      "brief": "ISP told to release records; Nampa tenants organize.",
+      "articles": [
+        {
+          "id": "idaho-1",
+          "headline": "Judge orders Idaho State Police to hand over officer records by New Year's Eve",
+          "source": "Idaho Capital Sun",
+          "summary": "An Ada County judge also found a 28,500 dollar fee unreasonable.",
+          "picture_query": [
+            "boise",
+            "police car",
+            "courthouse"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "idaho-2",
+          "headline": "Nampa 55-plus park residents form tenants union over rising lot rents",
+          "source": "KIVI",
+          "summary": "More than half of West Pine Manor households joined to seek lower rent.",
+          "picture_query": [
+            "mobile home",
+            "nampa",
+            "neighborhood"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "idaho-3",
+          "headline": "Judge orders Boise State to release more records tied to OB-GYN study",
+          "source": "Idaho Education News",
+          "summary": "Ruling gives an anti-abortion group 14 more documents but not all it sought.",
+          "picture_query": [
+            "boise state",
+            "university",
+            "documents"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "idaho-4",
+          "headline": "Federal judge dismisses Idaho teacher's lawsuit over classroom posters",
+          "source": "Idaho Capital Sun",
+          "summary": "Judge Nye called the posters government speech but allows an amended complaint.",
+          "picture_query": [
+            "classroom",
+            "federal courthouse",
+            "school"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "idaho-5",
+          "headline": "Idaho Fish and Game seeks comment on mountain goat, sheep and moose hunts",
+          "source": "Idaho Capital Sun",
+          "summary": "Comments are open through Jan. 5, with an open house in Nampa on Dec. 30.",
+          "picture_query": [
+            "mountain goat",
+            "idaho mountains",
+            "wildlife"
+          ],
+          "pages": 2
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "brief": "Silksong expansion due 2027; Pearl Abyss plans MMO.",
+      "articles": [
+        {
+          "id": "gaming-1",
+          "headline": "Pearl Abyss plans new Desert MMO and Crimson Desert for Switch 2",
+          "source": "Eurogamer",
+          "summary": "The studio also confirmed more DLC and several unannounced games.",
+          "picture_query": [
+            "desert",
+            "game console",
+            "dunes"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "gaming-2",
+          "headline": "Hollow Knight: Silksong gets a free Steelslayer expansion in 2027",
+          "source": "PC Gamer",
+          "summary": "Team Cherry announced it less than two weeks after Sea of Sorrow.",
+          "picture_query": [
+            "sword",
+            "medieval castle",
+            "forest"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "gaming-3",
+          "headline": "Brotato pauses Steam Workshop over malicious AI-made mods",
+          "source": "PC Gamer",
+          "summary": "New mods will need developer approval before the Workshop returns.",
+          "picture_query": [
+            "computer keyboard",
+            "laptop",
+            "padlock"
+          ],
+          "pages": 3
+        },
+        {
+          "id": "gaming-4",
+          "headline": "Some Fortnite players receive refunds from the Epic and FTC settlement",
+          "source": "Eurogamer",
+          "summary": "Payments stem from a 520 million dollar penalty over dark patterns.",
+          "picture_query": [
+            "credit card",
+            "piggy bank",
+            "online shopping"
+          ],
+          "pages": 2
+        },
+        {
+          "id": "gaming-5",
+          "headline": "Capcom credits repeated playtests and strong QA for its run of hits",
+          "source": "Eurogamer",
+          "summary": "A Pragmata producer says test sessions helped shape the final game.",
+          "picture_query": [
+            "video game",
+            "office",
+            "headphones"
+          ],
+          "pages": 2
+        }
+      ]
+    }
+  ]
+}
