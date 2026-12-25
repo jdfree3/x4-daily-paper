@@ -1,0 +1,3 @@
+Edition 2026-12-25 built from sources/today.json generated 2026-12-25T12:49Z (fresh).
+Thin sections: Inspiring has 4 of 5 (feed had only four current uplifting stories; web search returned nothing dated), Gaming has 3 of 5 (rest of the feed was year-end lists, reviews, Fortnite refunds and Silksong/Brotato already covered, or off-topic), Biz and World full at 5. Tech and Idaho full at 5.
+Biz feed was thin on markets news (AP and Reuters items have no fetchable text), so Canada cash demand was placed in Biz.

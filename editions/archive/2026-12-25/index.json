@@ -1,0 +1,375 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-25",
+ "weekday": "Friday",
+ "generated_at": "2026-12-25T13:10:00Z",
+ "briefing": "Russia and Ukraine say their Christmas truce is holding, though the Kremlin resists extending it. Pope Leo urged the world to wake up in his Christmas message. President Trump said he will sign a bill limiting China's access to AI chips. Canadians pulled extra cash after a cyber-attack warning. Three Kentucky inmates rescued two children and their grandmother from a fire. In Idaho, a Boise church helped erase $1.8 million in medical debt and the state forecasts a $776 million surplus. Fable 4 is due Feb. 23.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Ukraine truce holds; pope urges world to wake up.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Pope Leo urges world to wake up in Christmas message",
+     "source": "NPR",
+     "summary": "In his Urbi et Orbi address, the pope named children in Ukraine, Gaza and Sudan.",
+     "picture_query": [
+      "st peters square",
+      "vatican",
+      "church"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Ukraine truce holds, but Kremlin resists extending it",
+     "source": "BBC",
+     "summary": "Both sides accuse each other of violations, yet no major strikes were reported.",
+     "picture_query": [
+      "kyiv",
+      "ukraine flag",
+      "soldiers monument"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Bangladesh braces as ousted leader Hasina vows to return",
+     "source": "BBC",
+     "summary": "She says she will come back between Dec 25 and 27; authorities say they will arrest her.",
+     "picture_query": [
+      "dhaka",
+      "bangladesh flag",
+      "river boat"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Christmas Eve spacewalk stalls on stubborn coolant connector",
+     "source": "BBC",
+     "summary": "NASA will retry replacing a failed pump on the space station on Saturday.",
+     "picture_query": [
+      "space station",
+      "astronaut",
+      "earth from space"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "California says it can cover Colorado River cuts for now",
+     "source": "NPR",
+     "summary": "Southern California's water district urges other states to copy its conservation push.",
+     "picture_query": [
+      "colorado river",
+      "reservoir",
+      "desert canyon"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Trump to sign China chip bill; chatbots fail safety test.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Trump says he will sign bill limiting China's access to AI chips",
+     "source": "NPR",
+     "summary": "Beijing threatens countermeasures; the president keeps discretion over which chips to sell.",
+     "picture_query": [
+      "circuit board",
+      "microchip",
+      "washington dc"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Study: AI chatbots drop safe medical advice when users push back",
+     "source": "NPR",
+     "summary": "Harvard researchers found models give sound answers first, then back down under pressure.",
+     "picture_query": [
+      "stethoscope",
+      "hospital",
+      "laptop"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "Evaluators find gaps in Anthropic's defenses against rogue agents",
+     "source": "NPR",
+     "summary": "Two METR reports describe heavy agent use inside the company and weak spots in oversight.",
+     "picture_query": [
+      "server room",
+      "data center",
+      "office"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-4",
+     "headline": "Roblox to pay $75 million to settle Texas child safety suit",
+     "source": "TechCrunch",
+     "summary": "The deal requires age checks, tighter chat limits and independent audits.",
+     "picture_query": [
+      "children playing",
+      "tablet",
+      "courthouse"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-5",
+     "headline": "Rabbit gives its R1 gadget a software overhaul it calls a rebirth",
+     "source": "The Verge",
+     "summary": "OS3 turns the handheld into a voice remote for AI agents running on up to 20 devices.",
+     "picture_query": [
+      "handheld device",
+      "smartphone",
+      "microphone"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Canadians pull extra cash; UK vet price rules start.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Weather bets on Kalshi pitched as insurance for small businesses",
+     "source": "Marketplace",
+     "summary": "An LA ice cream shop hedges bad days with contracts; critics call the pitch aspirational.",
+     "picture_query": [
+      "ice cream",
+      "thermometer",
+      "los angeles"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-2",
+     "headline": "Canadians pull more cash after cyber-attack warning",
+     "source": "BBC",
+     "summary": "The Bank of Canada says cash demand is above normal holiday levels; some branches ran short.",
+     "picture_query": [
+      "banknotes",
+      "cash machine",
+      "canada flag"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-3",
+     "headline": "Airlander maker Hybrid Air Vehicles enters administration",
+     "source": "BBC",
+     "summary": "The Bedford firm could not find the investment needed to start production.",
+     "picture_query": [
+      "airship",
+      "hangar",
+      "blimp"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-4",
+     "headline": "UK vets must now publish prices for common treatments",
+     "source": "BBC",
+     "summary": "New competition watchdog rules aim to curb prices rising at nearly twice inflation.",
+     "picture_query": [
+      "veterinarian",
+      "dog",
+      "cat"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-5",
+     "headline": "How affiliate links turned gift guides into a money machine",
+     "source": "NPR",
+     "summary": "Commissions on whole shopping carts explain why publishers keep making shopping lists.",
+     "picture_query": [
+      "shopping bags",
+      "gift boxes",
+      "online shopping"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "NICU twins home for Christmas; otters return to Seoul.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Twins born at 23 weeks spend first Christmas together at home",
+     "source": "Good News Network",
+     "summary": "After 509 days in intensive care, a Texas toddler is home with his brother.",
+     "picture_query": [
+      "christmas tree",
+      "baby",
+      "hospital"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Three inmates run into burning Kentucky home to save family",
+     "source": "Good News Network",
+     "summary": "A work crew pulled out two children and their grandmother on their way to a job.",
+     "picture_query": [
+      "fire truck",
+      "house",
+      "smoke"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Otters return to Seoul's Han River after 30 years",
+     "source": "Good News Network",
+     "summary": "Riverbank restoration helped a single otter in 2016 grow to at least 27 this year.",
+     "picture_query": [
+      "otter",
+      "seoul",
+      "river"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Designer's Ancient Trees app maps old trees worth a detour",
+     "source": "Good News Network",
+     "summary": "Users in dozens of countries have listed thousands of trees, 608 in 125 US cities.",
+     "picture_query": [
+      "old oak tree",
+      "forest",
+      "park"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Church erases $1.8M medical debt; $776M surplus forecast.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Boise church helps erase $1.8 million in Treasure Valley medical debt",
+     "source": "Idaho Capital Sun",
+     "summary": "A $15,000 church drive helped 631 residents of Ada and Canyon counties.",
+     "picture_query": [
+      "boise",
+      "church",
+      "mailbox"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Meridian police report four run-ins with Amazon delivery drones",
+     "source": "KBOI",
+     "summary": "Nampa has paused new drone delivery permits for 182 days.",
+     "picture_query": [
+      "drone",
+      "suburban neighborhood",
+      "airplane"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-3",
+     "headline": "ICCU commits $20 million to expand LEAP Housing home loans",
+     "source": "Idaho Business Review",
+     "summary": "A pilot helped 13 households buy homes; the 2027 program adds $4 million for down payments.",
+     "picture_query": [
+      "house keys",
+      "suburban house",
+      "construction"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Bogus Basin opens new Outpost lodge on Christmas Day",
+     "source": "KBOI",
+     "summary": "The 10,000 square foot mid-mountain venue adds more than 200 seats.",
+     "picture_query": [
+      "ski resort",
+      "snow mountains",
+      "ski lift"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Idaho forecasts $776 million surplus ahead of January session",
+     "source": "KBOI",
+     "summary": "Stronger income tax collections could reopen talks on tax relief, schools and state pay.",
+     "picture_query": [
+      "idaho capitol",
+      "state capitol",
+      "money"
+     ],
+     "pages": 1
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Path of Exile 2 faction war; Fable 4 due Feb. 23.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Path of Exile 2 faction war ends with a weapon teased for Saturday",
+     "source": "PC Gamer",
+     "summary": "The Karui, trailing in the league's castle war, plan a new move this weekend.",
+     "picture_query": [
+      "castle",
+      "medieval",
+      "fortress"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Fable 4 devs say the game is built for players who love to break things",
+     "source": "PC Gamer",
+     "summary": "Playground's general manager says open-ended systems are meant to be twisted. Launch is Feb. 23.",
+     "picture_query": [
+      "medieval village",
+      "castle",
+      "forest"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Saber CEO says Star Wars KOTOR remake was too big for original studio",
+     "source": "PC Gamer",
+     "summary": "Still no release date; a Saber executive said hopefully 2028.",
+     "picture_query": [
+      "spaceship",
+      "galaxy",
+      "desert"
+     ],
+     "pages": 3
+    }
+   ]
+  }
+ ]
+}
