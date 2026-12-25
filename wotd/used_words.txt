@@ -30,5 +30,6 @@ sphragistics
 strigine
 subsultory
 tendriliferous
+triforium
 venatic
 volitation

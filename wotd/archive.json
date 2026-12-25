@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "word": "triforium",
+   "image": "cathedral-in-landscape"
+  },
+  {
    "date": "2026-12-24",
    "weekday": "Thursday",
    "word": "pandiculation",
@@ -173,12 +179,6 @@
    "weekday": "Tuesday",
    "word": "alectryomancy",
    "image": "rooster-on-crossed-trumpets"
-  },
-  {
-   "date": "2026-11-23",
-   "weekday": "Monday",
-   "word": "empyreumatic",
-   "image": "cowboy-by-campfire"
   }
  ]
 }

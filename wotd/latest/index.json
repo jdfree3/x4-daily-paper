@@ -1,17 +1,17 @@
 {
- "date": "2026-12-24",
- "weekday": "Thursday",
- "word": "pandiculation",
- "pron": "pan-dik-yuh-LAY-shun",
+ "date": "2026-12-25",
+ "weekday": "Friday",
+ "word": "triforium",
+ "pron": "try-FOR-ee-um",
  "pos": "noun",
- "definition": "The stretching of the limbs and trunk, often with a yawn, as on waking or when drowsy.",
- "etymology": "From the Latin pandiculari, to stretch oneself.",
- "image": "cat-sleeping-curled-up",
- "connection": "A cat curled up asleep will soon uncurl in a long, yawning stretch, which is exactly pandiculation.",
- "generated_at": "2026-12-24T12:23:57Z",
+ "definition": "An arcaded gallery forming an upper story along the aisle of a church, below the clerestory.",
+ "etymology": "From Medieval Latin.",
+ "image": "cathedral-in-landscape",
+ "connection": "A triforium is a gallery in the walls of a great church like the cathedral pictured.",
+ "generated_at": "2026-12-25T12:29:15Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 328,
-  "h": 54
+  "w": 303,
+  "h": 73
  }
 }
