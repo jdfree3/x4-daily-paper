@@ -1,17 +1,17 @@
 {
- "date": "2026-12-25",
- "weekday": "Friday",
- "word": "triforium",
- "pron": "try-FOR-ee-um",
+ "date": "2026-12-26",
+ "weekday": "Saturday",
+ "word": "eclosion",
+ "pron": "ih-KLOH-zhun",
  "pos": "noun",
- "definition": "An arcaded gallery forming an upper story along the aisle of a church, below the clerestory.",
- "etymology": "From Medieval Latin.",
- "image": "cathedral-in-landscape",
- "connection": "A triforium is a gallery in the walls of a great church like the cathedral pictured.",
- "generated_at": "2026-12-25T12:29:15Z",
+ "definition": "The emergence of an adult insect from its pupal case, or of a larva from its egg.",
+ "etymology": "Borrowed from French eclosion, from eclore, to hatch.",
+ "image": "swallowtail-butterfly",
+ "connection": "A swallowtail butterfly is the creature that undergoes eclosion, leaving its chrysalis as a winged adult.",
+ "generated_at": "2026-12-26T12:29:13Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 303,
+  "w": 272,
   "h": 73
  }
 }
