@@ -1,2 +1,0 @@
-Edition 2026-12-19 built from sources/today.json generated 2026-12-18T16:47Z (about 20 hours old), so stories are dated Dec 17 or 18, within 48 hours.
-Thin section: Idaho has 1 of 5 articles. The Idaho Statesman and Idaho Press feeds failed (HTTPError, TimeoutError), KIVI and Boise State Public Radio returned few usable items, and the other Idaho Capital Sun items were national or out of state wire stories or opinion. KTVB and KIVI listing pages could not be dated, so they were not used. Consider fixing the Statesman and Idaho Press feeds.

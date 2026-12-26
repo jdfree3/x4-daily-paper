@@ -1,1 +1,351 @@
-{"paper": "The Godfrey Gazette", "date": "2026-12-25", "weekday": "Friday", "generated_at": "2026-12-25T13:10:00Z", "briefing": "Russia and Ukraine say their Christmas truce is holding, though the Kremlin resists extending it. Pope Leo urged the world to wake up in his Christmas message. President Trump said he will sign a bill limiting China's access to AI chips. Canadians pulled extra cash after a cyber-attack warning. Three Kentucky inmates rescued two children and their grandmother from a fire. In Idaho, a Boise church helped erase $1.8 million in medical debt and the state forecasts a $776 million surplus. Fable 4 is due Feb. 23.", "sections": [{"id": "world", "name": "World and US", "brief": "Ukraine truce holds; pope urges world to wake up.", "articles": [{"id": "world-1", "headline": "Pope Leo urges world to wake up in Christmas message", "source": "NPR", "summary": "In his Urbi et Orbi address, the pope named children in Ukraine, Gaza and Sudan.", "picture_query": ["st peters square", "vatican", "church"], "pages": 3, "picture": {"file": "p/world-1.jpg", "w": 432, "h": 180, "credit": "Severinson, Pixabay", "id": 173472, "page": "https://pixabay.com/photos/rome-italy-antiquity-st-peter-173472/"}}, {"id": "world-2", "headline": "Ukraine truce holds, but Kremlin resists extending it", "source": "BBC", "summary": "Both sides accuse each other of violations, yet no major strikes were reported.", "picture_query": ["kyiv", "ukraine flag", "soldiers monument"], "pages": 3, "picture": {"file": "p/world-2.jpg", "w": 432, "h": 180, "credit": "Kebkalalina, Pixabay", "id": 1120968, "page": "https://pixabay.com/photos/river-sheet-autumn-sky-water-1120968/"}}, {"id": "world-3", "headline": "Bangladesh braces as ousted leader Hasina vows to return", "source": "BBC", "summary": "She says she will come back between Dec 25 and 27; authorities say they will arrest her.", "picture_query": ["dhaka", "bangladesh flag", "river boat"], "pages": 3, "picture": {"file": "p/world-3.jpg", "w": 432, "h": 180, "credit": "19661338, Pixabay", "id": 5963960, "page": "https://pixabay.com/photos/women-crowd-protest-protesters-5963960/"}}, {"id": "world-4", "headline": "Christmas Eve spacewalk stalls on stubborn coolant connector", "source": "BBC", "summary": "NASA will retry replacing a failed pump on the space station on Saturday.", "picture_query": ["space station", "astronaut", "earth from space"], "pages": 3, "picture": {"file": "p/world-4.jpg", "w": 432, "h": 180, "credit": "wal_172619, Pixabay", "id": 7855485, "page": "https://pixabay.com/photos/clock-time-clock-face-station-clock-7855485/"}}, {"id": "world-5", "headline": "California says it can cover Colorado River cuts for now", "source": "NPR", "summary": "Southern California's water district urges other states to copy its conservation push.", "picture_query": ["colorado river", "reservoir", "desert canyon"], "pages": 3, "picture": {"file": "p/world-5.jpg", "w": 432, "h": 180, "credit": "KeYang, Pixabay", "id": 1908283, "page": "https://pixabay.com/photos/horseshoe-bend-grand-canyon-1908283/"}}], "picture": {"file": "p/sec_world.jpg", "w": 432, "h": 116, "credit": "Severinson, Pixabay", "id": 173472, "page": "https://pixabay.com/photos/rome-italy-antiquity-st-peter-173472/"}}, {"id": "tech", "name": "Tech and AI", "brief": "Trump to sign China chip bill; chatbots fail safety test.", "articles": [{"id": "tech-1", "headline": "Trump says he will sign bill limiting China's access to AI chips", "source": "NPR", "summary": "Beijing threatens countermeasures; the president keeps discretion over which chips to sell.", "picture_query": ["circuit board", "microchip", "washington dc"], "pages": 3, "picture": {"file": "p/tech-1.jpg", "w": 432, "h": 180, "credit": "Surprising_Media, Pixabay", "id": 9365237, "page": "https://pixabay.com/photos/circuit-electronic-phone-samsung-9365237/"}}, {"id": "tech-2", "headline": "Study: AI chatbots drop safe medical advice when users push back", "source": "NPR", "summary": "Harvard researchers found models give sound answers first, then back down under pressure.", "picture_query": ["stethoscope", "hospital", "laptop"], "pages": 3, "picture": {"file": "p/tech-2.jpg", "w": 432, "h": 180, "credit": "Free-Photos, Pixabay", "id": 1149148, "page": "https://pixabay.com/photos/computer-business-typing-keyboard-1149148/"}}, {"id": "tech-3", "headline": "Evaluators find gaps in Anthropic's defenses against rogue agents", "source": "NPR", "summary": "Two METR reports describe heavy agent use inside the company and weak spots in oversight.", "picture_query": ["server room", "data center", "office"], "pages": 3, "picture": {"file": "p/tech-3.jpg", "w": 432, "h": 180, "credit": "Akela999, Pixabay", "id": 2476790, "page": "https://pixabay.com/photos/data-center-engine-room-2476790/"}}, {"id": "tech-4", "headline": "Roblox to pay $75 million to settle Texas child safety suit", "source": "TechCrunch", "summary": "The deal requires age checks, tighter chat limits and independent audits.", "picture_query": ["children playing", "tablet", "courthouse"], "pages": 3, "picture": {"file": "p/tech-4.jpg", "w": 432, "h": 180, "credit": "Sunriseforever, Pixabay", "id": 5022349, "page": "https://pixabay.com/photos/kids-games-pillow-fight-family-5022349/"}}, {"id": "tech-5", "headline": "Rabbit gives its R1 gadget a software overhaul it calls a rebirth", "source": "The Verge", "summary": "OS3 turns the handheld into a voice remote for AI agents running on up to 20 devices.", "picture_query": ["handheld device", "smartphone", "microphone"], "pages": 3, "picture": {"file": "p/tech-5.jpg", "w": 432, "h": 180, "credit": "WikimediaImages, Pixabay", "id": 2202589, "page": "https://pixabay.com/photos/video-game-console-video-game-play-2202589/"}}], "picture": {"file": "p/sec_tech.jpg", "w": 432, "h": 116, "credit": "Surprising_Media, Pixabay", "id": 9365237, "page": "https://pixabay.com/photos/circuit-electronic-phone-samsung-9365237/"}}, {"id": "biz", "name": "Business", "brief": "Canadians pull extra cash; UK vet price rules start.", "articles": [{"id": "biz-1", "headline": "Weather bets on Kalshi pitched as insurance for small businesses", "source": "Marketplace", "summary": "An LA ice cream shop hedges bad days with contracts; critics call the pitch aspirational.", "picture_query": ["ice cream", "thermometer", "los angeles"], "pages": 3, "picture": {"file": "p/biz-1.jpg", "w": 432, "h": 180, "credit": "StockSnap, Pixabay", "id": 926426, "page": "https://pixabay.com/photos/ice-cream-cone-strawberry-ice-cream-926426/"}}, {"id": "biz-2", "headline": "Canadians pull more cash after cyber-attack warning", "source": "BBC", "summary": "The Bank of Canada says cash demand is above normal holiday levels; some branches ran short.", "picture_query": ["banknotes", "cash machine", "canada flag"], "pages": 3, "picture": {"file": "p/biz-2.jpg", "w": 432, "h": 180, "credit": "moritz320, Pixabay", "id": 4418922, "page": "https://pixabay.com/photos/money-banknotes-euro-finance-4418922/"}}, {"id": "biz-3", "headline": "Airlander maker Hybrid Air Vehicles enters administration", "source": "BBC", "summary": "The Bedford firm could not find the investment needed to start production.", "picture_query": ["airship", "hangar", "blimp"], "pages": 3, "picture": {"file": "p/biz-3.jpg", "w": 432, "h": 180, "credit": "mwewering, Pixabay", "id": 4380733, "page": "https://pixabay.com/photos/zeppelin-hindenburg-lz129-airship-4380733/"}}, {"id": "biz-4", "headline": "UK vets must now publish prices for common treatments", "source": "BBC", "summary": "New competition watchdog rules aim to curb prices rising at nearly twice inflation.", "picture_query": ["veterinarian", "dog", "cat"], "pages": 3, "picture": {"file": "p/biz-4.jpg", "w": 432, "h": 180, "credit": "12019, Pixabay", "id": 91765, "page": "https://pixabay.com/photos/dog-puppy-canine-vet-veterinarian-91765/"}}, {"id": "biz-5", "headline": "How affiliate links turned gift guides into a money machine", "source": "NPR", "summary": "Commissions on whole shopping carts explain why publishers keep making shopping lists.", "picture_query": ["shopping bags", "gift boxes", "online shopping"], "pages": 3, "picture": {"file": "p/biz-5.jpg", "w": 432, "h": 180, "credit": "gonghuimin468, Pixabay", "id": 3040029, "page": "https://pixabay.com/photos/happy-holidays-woman-shopping-3040029/"}}], "picture": {"file": "p/sec_biz.jpg", "w": 432, "h": 116, "credit": "StockSnap, Pixabay", "id": 926426, "page": "https://pixabay.com/photos/ice-cream-cone-strawberry-ice-cream-926426/"}}, {"id": "inspiring", "name": "Inspiring", "brief": "NICU twins home for Christmas; otters return to Seoul.", "articles": [{"id": "inspiring-1", "headline": "Twins born at 23 weeks spend first Christmas together at home", "source": "Good News Network", "summary": "After 509 days in intensive care, a Texas toddler is home with his brother.", "picture_query": ["christmas tree", "baby", "hospital"], "pages": 3, "picture": {"file": "p/inspiring-1.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1869902, "page": "https://pixabay.com/photos/christmas-background-christmas-1869902/"}}, {"id": "inspiring-2", "headline": "Three inmates run into burning Kentucky home to save family", "source": "Good News Network", "summary": "A work crew pulled out two children and their grandmother on their way to a job.", "picture_query": ["fire truck", "house", "smoke"], "pages": 3, "picture": {"file": "p/inspiring-2.jpg", "w": 432, "h": 180, "credit": "automatic6517, Pixabay", "id": 6820125, "page": "https://pixabay.com/photos/firetruck-fire-emergency-siren-6820125/"}}, {"id": "inspiring-3", "headline": "Otters return to Seoul's Han River after 30 years", "source": "Good News Network", "summary": "Riverbank restoration helped a single otter in 2016 grow to at least 27 this year.", "picture_query": ["otter", "seoul", "river"], "pages": 2, "picture": {"file": "p/inspiring-3.jpg", "w": 432, "h": 180, "credit": "KnipsKaline, Pixabay", "id": 7427340, "page": "https://pixabay.com/photos/otter-clawed-otter-predator-7427340/"}}, {"id": "inspiring-4", "headline": "Designer's Ancient Trees app maps old trees worth a detour", "source": "Good News Network", "summary": "Users in dozens of countries have listed thousands of trees, 608 in 125 US cities.", "picture_query": ["old oak tree", "forest", "park"], "pages": 2, "picture": {"file": "p/inspiring-4.jpg", "w": 432, "h": 180, "credit": "ericspaete, Pixabay", "id": 227381, "page": "https://pixabay.com/photos/oak-tree-nature-heaven-still-life-227381/"}}], "picture": {"file": "p/sec_inspiring.jpg", "w": 432, "h": 116, "credit": "Pexels, Pixabay", "id": 1869902, "page": "https://pixabay.com/photos/christmas-background-christmas-1869902/"}}, {"id": "idaho", "name": "Idaho", "brief": "Church erases $1.8M medical debt; $776M surplus forecast.", "articles": [{"id": "idaho-1", "headline": "Boise church helps erase $1.8 million in Treasure Valley medical debt", "source": "Idaho Capital Sun", "summary": "A $15,000 church drive helped 631 residents of Ada and Canyon counties.", "picture_query": ["boise", "church", "mailbox"], "pages": 2, "picture": {"file": "p/idaho-1.jpg", "w": 432, "h": 180, "credit": "1Thess59, Pixabay", "id": 4849469, "page": "https://pixabay.com/photos/city-capital-boise-trees-summer-4849469/"}}, {"id": "idaho-2", "headline": "Meridian police report four run-ins with Amazon delivery drones", "source": "KBOI", "summary": "Nampa has paused new drone delivery permits for 182 days.", "picture_query": ["drone", "suburban neighborhood", "airplane"], "pages": 3, "picture": {"file": "p/idaho-2.jpg", "w": 432, "h": 180, "credit": "12019, Pixabay", "id": 1993704, "page": "https://pixabay.com/photos/maldives-tropics-tropical-1993704/"}}, {"id": "idaho-3", "headline": "ICCU commits $20 million to expand LEAP Housing home loans", "source": "Idaho Business Review", "summary": "A pilot helped 13 households buy homes; the 2027 program adds $4 million for down payments.", "picture_query": ["house keys", "suburban house", "construction"], "pages": 2, "picture": {"file": "p/idaho-3.jpg", "w": 432, "h": 180, "credit": "stevepb, Pixabay", "id": 525732, "page": "https://pixabay.com/photos/keys-open-locks-security-unlock-525732/"}}, {"id": "idaho-4", "headline": "Bogus Basin opens new Outpost lodge on Christmas Day", "source": "KBOI", "summary": "The 10,000 square foot mid-mountain venue adds more than 200 seats.", "picture_query": ["ski resort", "snow mountains", "ski lift"], "pages": 2, "picture": {"file": "p/idaho-4.jpg", "w": 432, "h": 180, "credit": "Ri_Ya, Pixabay", "id": 4763731, "page": "https://pixabay.com/photos/snowboarding-ski-resort-slopes-4763731/"}}, {"id": "idaho-5", "headline": "Idaho forecasts $776 million surplus ahead of January session", "source": "KBOI", "summary": "Stronger income tax collections could reopen talks on tax relief, schools and state pay.", "picture_query": ["idaho capitol", "state capitol", "money"], "pages": 1, "picture": {"file": "p/idaho-5.jpg", "w": 432, "h": 180, "credit": "donwhite84, Pixabay", "id": 943207, "page": "https://pixabay.com/photos/boise-idaho-capital-dome-943207/"}}], "picture": {"file": "p/sec_idaho.jpg", "w": 432, "h": 116, "credit": "1Thess59, Pixabay", "id": 4849469, "page": "https://pixabay.com/photos/city-capital-boise-trees-summer-4849469/"}}, {"id": "gaming", "name": "Gaming", "brief": "Path of Exile 2 faction war; Fable 4 due Feb. 23.", "articles": [{"id": "gaming-1", "headline": "Path of Exile 2 faction war ends with a weapon teased for Saturday", "source": "PC Gamer", "summary": "The Karui, trailing in the league's castle war, plan a new move this weekend.", "picture_query": ["castle", "medieval", "fortress"], "pages": 3, "picture": {"file": "p/gaming-1.jpg", "w": 432, "h": 180, "credit": "fotshot, Pixabay", "id": 453164, "page": "https://pixabay.com/photos/dunrobin-castle-garden-453164/"}}, {"id": "gaming-2", "headline": "Fable 4 devs say the game is built for players who love to break things", "source": "PC Gamer", "summary": "Playground's general manager says open-ended systems are meant to be twisted. Launch is Feb. 23.", "picture_query": ["medieval village", "castle", "forest"], "pages": 2, "picture": {"file": "p/gaming-2.jpg", "w": 432, "h": 180, "credit": "Tama66, Pixabay", "id": 1690053, "page": "https://pixabay.com/photos/alley-road-middle-ages-ivy-1690053/"}}, {"id": "gaming-3", "headline": "Saber CEO says Star Wars KOTOR remake was too big for original studio", "source": "PC Gamer", "summary": "Still no release date; a Saber executive said hopefully 2028.", "picture_query": ["spaceship", "galaxy", "desert"], "pages": 3, "picture": {"file": "p/gaming-3.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1840936, "page": "https://pixabay.com/photos/astronaut-cosmonaut-space-suit-nasa-1840936/"}}], "picture": {"file": "p/sec_gaming.jpg", "w": 432, "h": 116, "credit": "fotshot, Pixabay", "id": 453164, "page": "https://pixabay.com/photos/dunrobin-castle-garden-453164/"}}]}
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-26",
+ "weekday": "Saturday",
+ "generated_at": "2026-12-26T13:10:00Z",
+ "briefing": "Russia resumed strikes on Ukraine, including Kyiv, when a Christmas truce ended, and a retirement home fire in Brazil killed at least 14. In tech, SpaceX confirmed it capped Starshield speeds in Ukraine and a Dutch court barred Meta smart glasses sales. In business, the US and China extended their trade truce to July 2027 as Beijing warned over a US chip bill. Bhutan was certified malaria free. In Idaho, the state won a $30 million drug price fixing settlement. In gaming, ROM site Vimm's Lair went offline after an AI assisted malware attack.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Russia resumes strikes after truce; Brazil fire kills 14.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Fire at Brazilian retirement home kills at least 14",
+     "source": "BBC",
+     "summary": "Eight others were hurt in the blaze in Porto Belo, Santa Catarina.",
+     "picture_query": [
+      "fire truck",
+      "brazil",
+      "coast"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Russia hits Kyiv as Christmas truce expires",
+     "source": "BBC and NPR",
+     "summary": "Strikes hit several cities within minutes of the 48 hour ceasefire ending.",
+     "picture_query": [
+      "kyiv",
+      "ukraine flag",
+      "city skyline"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Boko Haram attack kills 56 Chadian soldiers",
+     "source": "BBC and NPR",
+     "summary": "Chad's army says 145 more were wounded near the Niger border.",
+     "picture_query": [
+      "lake",
+      "africa",
+      "savanna"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Winter storms disrupt Christmas travel across the US",
+     "source": "BBC and NPR",
+     "summary": "Power cuts and flight delays hit both coasts as more storms loom.",
+     "picture_query": [
+      "snow storm",
+      "airport",
+      "power lines"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "Pakistan bans Al Jazeera over coverage of mine attack",
+     "source": "BBC",
+     "summary": "The network calls the move a serious escalation against press freedom.",
+     "picture_query": [
+      "television studio",
+      "pakistan",
+      "microphone"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "SpaceX caps Ukraine speeds; Dutch court bans Meta glasses.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "SpaceX confirms it capped Starshield speeds in Ukraine",
+     "source": "BBC",
+     "summary": "The company says Ukraine broke contract terms by using it for drones.",
+     "picture_query": [
+      "satellite",
+      "rocket launch",
+      "antenna"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "Court bans sale of Meta smart glasses in the Netherlands",
+     "source": "BBC",
+     "summary": "An Amsterdam court cites weak privacy safeguards. Meta will appeal.",
+     "picture_query": [
+      "amsterdam",
+      "eyeglasses",
+      "canal"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Filing says Meta staff knew AI answers could hurt publishers",
+     "source": "The Verge",
+     "summary": "An unredacted court filing quotes employees in a copyright suit.",
+     "picture_query": [
+      "library",
+      "newspaper",
+      "books"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "German voice actors split over Netflix AI contract",
+     "source": "BBC",
+     "summary": "Some dubbing artists keep boycotting despite a union deal on consent.",
+     "picture_query": [
+      "microphone",
+      "recording studio",
+      "headphones"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "US and China extend trade truce; chip law fears grow.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "US and China extend trade truce to July 2027",
+     "source": "NPR",
+     "summary": "Both sides keep tariffs low and ease export limits for six months.",
+     "picture_query": [
+      "container port",
+      "cargo ship",
+      "flags"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "China warns US chip law will cause supply chain chaos",
+     "source": "BBC",
+     "summary": "Beijing vows countermeasures as Trump says he will sign the bill.",
+     "picture_query": [
+      "semiconductor",
+      "factory",
+      "microchip"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Personal incomes rose 4.8 percent in November",
+     "source": "Marketplace",
+     "summary": "Wage growth is healthy, but inflation is keeping pace.",
+     "picture_query": [
+      "paycheck",
+      "calculator",
+      "cash"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Crashes surge near Meta's Louisiana data center",
+     "source": "NPR",
+     "summary": "An investigation links the building boom to a jump in road crashes.",
+     "picture_query": [
+      "dump truck",
+      "rural road",
+      "construction site"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "European automakers build better EVs but face US tariffs",
+     "source": "The Verge",
+     "summary": "BMW, Mercedes and Volvo beat Tesla on range, but imports are costly.",
+     "picture_query": [
+      "electric car",
+      "charging station",
+      "car factory"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Bhutan beats malaria; a teen ends a decade of drives.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Bhutan certified malaria free by WHO",
+     "source": "Good News Network",
+     "summary": "It becomes the 48th country to eliminate the disease.",
+     "picture_query": [
+      "himalayas",
+      "mountain village",
+      "monastery"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Teen ends 10 years of winter clothing drives at 20,000 items",
+     "source": "Good News Network",
+     "summary": "Aiden Silverton began at age 7 after seeing a man with a hole in his sock.",
+     "picture_query": [
+      "socks",
+      "winter clothing",
+      "kentucky"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "81 year old who mowed lawns daily retires after viral video",
+     "source": "Good News Network",
+     "summary": "Donations from around the world let Paul McCarthy spend time with his wife.",
+     "picture_query": [
+      "lawn mower",
+      "garden",
+      "suburban house"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Car lease company turns old ambulance into Santa's sleigh for toy drive",
+     "source": "Good News Network",
+     "summary": "The rebuilt 1990 Ford collected gifts for families through United Way.",
+     "picture_query": [
+      "sleigh",
+      "christmas lights",
+      "gifts"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Idaho wins $30M drug settlement; Caldwell plans Potato Drop.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Idaho gets $30 million settlement over generic drug price fixing",
+     "source": "Idaho Capital Sun",
+     "summary": "Some Idahoans who bought certain generics may be eligible for payments.",
+     "picture_query": [
+      "pharmacy",
+      "prescription pills",
+      "capitol building"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Pizzuto and Creech sue to block Idaho firing squad executions",
+     "source": "KBOI",
+     "summary": "The federal suit argues the state's procedures violate the Constitution.",
+     "picture_query": [
+      "courthouse",
+      "gavel",
+      "prison fence"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Caldwell prepares for its first Idaho Potato Drop",
+     "source": "KBOI",
+     "summary": "The New Year's Eve event is scaled back, with no fireworks.",
+     "picture_query": [
+      "potato",
+      "new years eve",
+      "downtown street"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Kuna care home burns on Christmas, owners plan to rebuild",
+     "source": "KBOI",
+     "summary": "All residents and two dogs escaped the fire at Treasure Valley In-Home Care.",
+     "picture_query": [
+      "fire truck",
+      "house",
+      "firefighters"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "INL hosts nuclear cybersecurity course for global participants",
+     "source": "Idaho Business Review",
+     "summary": "About 35 people trained in Idaho Falls to protect nuclear computer systems.",
+     "picture_query": [
+      "nuclear plant",
+      "computer security",
+      "laboratory"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "ROM site felled by AI malware; handheld award named.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "ROM site Vimm's Lair taken down after AI agent malware attack",
+     "source": "Eurogamer",
+     "summary": "The 29 year old site was seeded with infected files on Dec. 21.",
+     "picture_query": [
+      "computer security",
+      "laptop",
+      "keyboard"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "PC Gamer names Acer Predator Atlas 8 best handheld of 2026",
+     "source": "PC Gamer",
+     "summary": "It is the cheapest way to get Intel's G3 Extreme chip.",
+     "picture_query": [
+      "handheld console",
+      "gaming",
+      "circuit board"
+     ],
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}

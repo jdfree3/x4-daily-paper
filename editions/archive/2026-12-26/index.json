@@ -1,0 +1,351 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-26",
+ "weekday": "Saturday",
+ "generated_at": "2026-12-26T13:10:00Z",
+ "briefing": "Russia resumed strikes on Ukraine, including Kyiv, when a Christmas truce ended, and a retirement home fire in Brazil killed at least 14. In tech, SpaceX confirmed it capped Starshield speeds in Ukraine and a Dutch court barred Meta smart glasses sales. In business, the US and China extended their trade truce to July 2027 as Beijing warned over a US chip bill. Bhutan was certified malaria free. In Idaho, the state won a $30 million drug price fixing settlement. In gaming, ROM site Vimm's Lair went offline after an AI assisted malware attack.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Russia resumes strikes after truce; Brazil fire kills 14.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Fire at Brazilian retirement home kills at least 14",
+     "source": "BBC",
+     "summary": "Eight others were hurt in the blaze in Porto Belo, Santa Catarina.",
+     "picture_query": [
+      "fire truck",
+      "brazil",
+      "coast"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Russia hits Kyiv as Christmas truce expires",
+     "source": "BBC and NPR",
+     "summary": "Strikes hit several cities within minutes of the 48 hour ceasefire ending.",
+     "picture_query": [
+      "kyiv",
+      "ukraine flag",
+      "city skyline"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Boko Haram attack kills 56 Chadian soldiers",
+     "source": "BBC and NPR",
+     "summary": "Chad's army says 145 more were wounded near the Niger border.",
+     "picture_query": [
+      "lake",
+      "africa",
+      "savanna"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Winter storms disrupt Christmas travel across the US",
+     "source": "BBC and NPR",
+     "summary": "Power cuts and flight delays hit both coasts as more storms loom.",
+     "picture_query": [
+      "snow storm",
+      "airport",
+      "power lines"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "Pakistan bans Al Jazeera over coverage of mine attack",
+     "source": "BBC",
+     "summary": "The network calls the move a serious escalation against press freedom.",
+     "picture_query": [
+      "television studio",
+      "pakistan",
+      "microphone"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "SpaceX caps Ukraine speeds; Dutch court bans Meta glasses.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "SpaceX confirms it capped Starshield speeds in Ukraine",
+     "source": "BBC",
+     "summary": "The company says Ukraine broke contract terms by using it for drones.",
+     "picture_query": [
+      "satellite",
+      "rocket launch",
+      "antenna"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "Court bans sale of Meta smart glasses in the Netherlands",
+     "source": "BBC",
+     "summary": "An Amsterdam court cites weak privacy safeguards. Meta will appeal.",
+     "picture_query": [
+      "amsterdam",
+      "eyeglasses",
+      "canal"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Filing says Meta staff knew AI answers could hurt publishers",
+     "source": "The Verge",
+     "summary": "An unredacted court filing quotes employees in a copyright suit.",
+     "picture_query": [
+      "library",
+      "newspaper",
+      "books"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "German voice actors split over Netflix AI contract",
+     "source": "BBC",
+     "summary": "Some dubbing artists keep boycotting despite a union deal on consent.",
+     "picture_query": [
+      "microphone",
+      "recording studio",
+      "headphones"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "US and China extend trade truce; chip law fears grow.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "US and China extend trade truce to July 2027",
+     "source": "NPR",
+     "summary": "Both sides keep tariffs low and ease export limits for six months.",
+     "picture_query": [
+      "container port",
+      "cargo ship",
+      "flags"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "China warns US chip law will cause supply chain chaos",
+     "source": "BBC",
+     "summary": "Beijing vows countermeasures as Trump says he will sign the bill.",
+     "picture_query": [
+      "semiconductor",
+      "factory",
+      "microchip"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Personal incomes rose 4.8 percent in November",
+     "source": "Marketplace",
+     "summary": "Wage growth is healthy, but inflation is keeping pace.",
+     "picture_query": [
+      "paycheck",
+      "calculator",
+      "cash"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Crashes surge near Meta's Louisiana data center",
+     "source": "NPR",
+     "summary": "An investigation links the building boom to a jump in road crashes.",
+     "picture_query": [
+      "dump truck",
+      "rural road",
+      "construction site"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "European automakers build better EVs but face US tariffs",
+     "source": "The Verge",
+     "summary": "BMW, Mercedes and Volvo beat Tesla on range, but imports are costly.",
+     "picture_query": [
+      "electric car",
+      "charging station",
+      "car factory"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Bhutan beats malaria; a teen ends a decade of drives.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Bhutan certified malaria free by WHO",
+     "source": "Good News Network",
+     "summary": "It becomes the 48th country to eliminate the disease.",
+     "picture_query": [
+      "himalayas",
+      "mountain village",
+      "monastery"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Teen ends 10 years of winter clothing drives at 20,000 items",
+     "source": "Good News Network",
+     "summary": "Aiden Silverton began at age 7 after seeing a man with a hole in his sock.",
+     "picture_query": [
+      "socks",
+      "winter clothing",
+      "kentucky"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "81 year old who mowed lawns daily retires after viral video",
+     "source": "Good News Network",
+     "summary": "Donations from around the world let Paul McCarthy spend time with his wife.",
+     "picture_query": [
+      "lawn mower",
+      "garden",
+      "suburban house"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Car lease company turns old ambulance into Santa's sleigh for toy drive",
+     "source": "Good News Network",
+     "summary": "The rebuilt 1990 Ford collected gifts for families through United Way.",
+     "picture_query": [
+      "sleigh",
+      "christmas lights",
+      "gifts"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Idaho wins $30M drug settlement; Caldwell plans Potato Drop.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Idaho gets $30 million settlement over generic drug price fixing",
+     "source": "Idaho Capital Sun",
+     "summary": "Some Idahoans who bought certain generics may be eligible for payments.",
+     "picture_query": [
+      "pharmacy",
+      "prescription pills",
+      "capitol building"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Pizzuto and Creech sue to block Idaho firing squad executions",
+     "source": "KBOI",
+     "summary": "The federal suit argues the state's procedures violate the Constitution.",
+     "picture_query": [
+      "courthouse",
+      "gavel",
+      "prison fence"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Caldwell prepares for its first Idaho Potato Drop",
+     "source": "KBOI",
+     "summary": "The New Year's Eve event is scaled back, with no fireworks.",
+     "picture_query": [
+      "potato",
+      "new years eve",
+      "downtown street"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Kuna care home burns on Christmas, owners plan to rebuild",
+     "source": "KBOI",
+     "summary": "All residents and two dogs escaped the fire at Treasure Valley In-Home Care.",
+     "picture_query": [
+      "fire truck",
+      "house",
+      "firefighters"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "INL hosts nuclear cybersecurity course for global participants",
+     "source": "Idaho Business Review",
+     "summary": "About 35 people trained in Idaho Falls to protect nuclear computer systems.",
+     "picture_query": [
+      "nuclear plant",
+      "computer security",
+      "laboratory"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "ROM site felled by AI malware; handheld award named.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "ROM site Vimm's Lair taken down after AI agent malware attack",
+     "source": "Eurogamer",
+     "summary": "The 29 year old site was seeded with infected files on Dec. 21.",
+     "picture_query": [
+      "computer security",
+      "laptop",
+      "keyboard"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "PC Gamer names Acer Predator Atlas 8 best handheld of 2026",
+     "source": "PC Gamer",
+     "summary": "It is the cheapest way to get Intel's G3 Extreme chip.",
+     "picture_query": [
+      "handheld console",
+      "gaming",
+      "circuit board"
+     ],
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}
