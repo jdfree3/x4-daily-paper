@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-27",
+   "weekday": "Sunday",
+   "word": "rangiferine",
+   "image": "reindeer-and-dogs-landscape"
+  },
+  {
    "date": "2026-12-26",
    "weekday": "Saturday",
    "word": "eclosion",
@@ -173,12 +179,6 @@
    "weekday": "Thursday",
    "word": "accipitrine",
    "image": "goshawk-perched"
-  },
-  {
-   "date": "2026-11-25",
-   "weekday": "Wednesday",
-   "word": "venatic",
-   "image": "dog-with-rifle-and-game"
   }
  ]
 }
