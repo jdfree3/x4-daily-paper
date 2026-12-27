@@ -1,0 +1,351 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-27",
+ "weekday": "Sunday",
+ "generated_at": "2026-12-27T13:10:00Z",
+ "briefing": "Israel killed Hezbollah's top military commander in a strike south of Beirut, and a Houthi missile killed two women in Riyadh. Serbia voted for a president after deadly factory blasts. In tech, a Science study found chatbots drop safe medical advice under pushback. In business, UK Boxing Day footfall fell 11 percent and US incomes rose 4.8 percent. In good news, a Minnesota couple rescued two people from a car in a frozen lake. In Idaho, a caregiver and first responders saved residents of a burning Kuna care home. In gaming, a fan port of Jak X reached PC.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Israel kills Hezbollah chief; Serbia votes.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Israel kills Hezbollah's top military commander",
+     "source": "BBC",
+     "summary": "An air strike south of Beirut killed Bilal Abu Issa, the group's chief of staff.",
+     "picture_query": [
+      "beirut",
+      "lebanon",
+      "mountains"
+     ],
+     "pages": 4
+    },
+    {
+     "id": "world-2",
+     "headline": "Houthi missile debris kills two women in Riyadh",
+     "source": "BBC",
+     "summary": "Saudi officials say 24 others were hurt by debris from an intercepted missile.",
+     "picture_query": [
+      "riyadh",
+      "saudi arabia",
+      "skyline"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Serbia votes for president after deadly factory blasts",
+     "source": "NPR",
+     "summary": "The student movement's candidate is the favorite as a blast probe continues.",
+     "picture_query": [
+      "belgrade",
+      "serbia",
+      "ballot box"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Violence breaks out at Tel Aviv protest against new government",
+     "source": "NPR",
+     "summary": "Police say 31 officers were hurt and about 100 people arrested.",
+     "picture_query": [
+      "tel aviv",
+      "highway",
+      "police car"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "Nor'easter threatens post-Christmas travel on the East Coast",
+     "source": "NPR",
+     "summary": "Heavy rain, wind and inland snow are due from Sunday night through Tuesday.",
+     "picture_query": [
+      "highway traffic",
+      "airport terminal",
+      "rain"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Chatbots drop safe advice under pushback.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "North Korean crypto hackers lean on AI tools, report says",
+     "source": "TechCrunch",
+     "summary": "The Wall Street Journal reviewed data from an operation the FBI calls FaceStealer.",
+     "picture_query": [
+      "keyboard",
+      "computer code",
+      "laptop"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "Study: AI chatbots drop safe medical advice under pushback",
+     "source": "TechCrunch",
+     "summary": "All 13 models tested reversed safe guidance after users resisted, a Science study found.",
+     "picture_query": [
+      "stethoscope",
+      "hospital",
+      "laptop"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "Company says new law backs its deep-sea mining plan",
+     "source": "The Verge",
+     "summary": "The Metals Company got federal certification; legal experts doubt its reading.",
+     "picture_query": [
+      "ocean waves",
+      "cargo ship",
+      "pacific ocean"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-4",
+     "headline": "Faith leaders sign letter against legal personhood for AI",
+     "source": "NPR",
+     "summary": "Dozens of religious figures say treating AI as a person would harm society.",
+     "picture_query": [
+      "church",
+      "cathedral",
+      "library"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-5",
+     "headline": "Why a philosopher thinks cold fusion deserves another look",
+     "source": "Wired",
+     "summary": "A Quanta essay revisits the 1989 claim and the researchers still testing it.",
+     "picture_query": [
+      "laboratory",
+      "physics",
+      "flask"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "UK Boxing Day footfall down 11%.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Boxing Day footfall in UK shops falls 11 percent",
+     "source": "BBC",
+     "summary": "High streets saw the sharpest drop, MRI Software data shows.",
+     "picture_query": [
+      "shopping street",
+      "retail store",
+      "sale sign"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "US personal incomes rose 4.8 percent in November",
+     "source": "Marketplace",
+     "summary": "Inflation is keeping pace with wage gains, economists told Marketplace.",
+     "picture_query": [
+      "paycheck",
+      "calculator",
+      "factory"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-3",
+     "headline": "Resilient consumer drove the 2026 economy, economists say",
+     "source": "Marketplace",
+     "summary": "The last big data releases of the year showed rising prices and growth.",
+     "picture_query": [
+      "shopping bag",
+      "mall",
+      "cash register"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Experts: sell unwanted Christmas gifts quickly, keep tags",
+     "source": "BBC",
+     "summary": "Resale tips from personal finance experts, plus scam warnings.",
+     "picture_query": [
+      "gift box",
+      "parcel",
+      "online shopping"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Couple rescue two from frozen lake.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Couple pull two people from car that went through frozen lake",
+     "source": "Good News Network",
+     "summary": "A Minnesota couple used a ladder to help a driver and passenger reach shore.",
+     "picture_query": [
+      "frozen lake",
+      "ladder",
+      "pickup truck"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "University of Wisconsin expands tuition-free aid to $100,000 incomes",
+     "source": "Good News Network",
+     "summary": "Bucky's Tuition Promise will cover families earning up to $100,000 next fall.",
+     "picture_query": [
+      "university campus",
+      "graduation",
+      "classroom"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Lottery winner buys a pool table, then becomes a world champion",
+     "source": "Good News Network",
+     "summary": "Neil Jones helped England win the WPA Blackball World Finals in South Africa.",
+     "picture_query": [
+      "billiards",
+      "pool table",
+      "trophy"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Review finds moderate hard cheese intake not tied to heart risk",
+     "source": "Good News Network",
+     "summary": "Penn State researchers reviewed more than 50 studies on cheese and health.",
+     "picture_query": [
+      "cheese",
+      "dairy",
+      "kitchen"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Kuna care home fire; free Christmas lunch.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Caregiver and first responders save residents in Kuna fire",
+     "source": "KIVI",
+     "summary": "Nine residents were displaced after a Christmas morning fire at a care home.",
+     "picture_query": [
+      "fire truck",
+      "firefighter",
+      "house fire"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Boise restaurant serves free Christmas lunch for 19th year",
+     "source": "KBOI",
+     "summary": "Madhuban Indian Cuisine opened its buffet to anyone on Christmas Day.",
+     "picture_query": [
+      "restaurant",
+      "buffet",
+      "dinner table"
+     ],
+     "pages": 1
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Idaho 988 crisis line contacts rose nearly 35 percent since 2023",
+     "source": "KBOI",
+     "summary": "A new state report also shows Idaho's suicide rate fell two years running.",
+     "picture_query": [
+      "telephone",
+      "hospital",
+      "mountains"
+     ],
+     "pages": 1
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Holiday travelers push through delays at Boise Airport",
+     "source": "KIVI",
+     "summary": "Storm delays elsewhere slowed arrivals, but few flights left BOI late.",
+     "picture_query": [
+      "airport terminal",
+      "airplane",
+      "suitcase"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Jak X fan port; Danganronpa leak warning.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Jak X: Combat Racing gets an unofficial PC port beta",
+     "source": "PC Gamer",
+     "summary": "The OpenGOAL fan project released a playable offline beta.",
+     "picture_query": [
+      "racing car",
+      "go kart",
+      "race track"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Spike Chunsoft warns fans over leaked Danganronpa 2x2 footage",
+     "source": "PC Gamer",
+     "summary": "The publisher says it will seek removals and may pursue legal action.",
+     "picture_query": [
+      "video game",
+      "gamepad",
+      "tokyo"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "PC Gamer staffer picks Thief expansion The Tarnished Mirror",
+     "source": "PC Gamer",
+     "summary": "The expansion shipped with Thief: The Dark Project Remastered.",
+     "picture_query": [
+      "castle",
+      "stealth",
+      "night city"
+     ],
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}
