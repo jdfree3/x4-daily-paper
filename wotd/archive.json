@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-28",
+   "weekday": "Monday",
+   "word": "ansate",
+   "image": "ornate-door-handle"
+  },
+  {
    "date": "2026-12-27",
    "weekday": "Sunday",
    "word": "rangiferine",
@@ -173,12 +179,6 @@
    "weekday": "Friday",
    "word": "lignicolous",
    "image": "mushrooms-on-log"
-  },
-  {
-   "date": "2026-11-26",
-   "weekday": "Thursday",
-   "word": "accipitrine",
-   "image": "goshawk-perched"
   }
  ]
 }

@@ -1,17 +1,17 @@
 {
- "date": "2026-12-27",
- "weekday": "Sunday",
- "word": "rangiferine",
- "pron": "ran-JIF-uh-rine",
+ "date": "2026-12-28",
+ "weekday": "Monday",
+ "word": "ansate",
+ "pron": "AN-sayt",
  "pos": "adjective",
- "definition": "Relating to or resembling reindeer or caribou.",
- "etymology": "",
- "image": "reindeer-and-dogs-landscape",
- "connection": "The picture shows reindeer, and rangiferine is the adjective for them.",
- "generated_at": "2026-12-27T12:24:10Z",
+ "definition": "Having a handle, or a part shaped like a handle.",
+ "etymology": "From the Latin ansatus, from ansa, handle.",
+ "image": "ornate-door-handle",
+ "connection": "The picture shows a door handle, and ansate describes anything that has a handle.",
+ "generated_at": "2026-12-28T12:24:23Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 328,
-  "h": 66
+  "w": 218,
+  "h": 73
  }
 }
