@@ -1,3 +1,1 @@
-Edition 2026-12-27 built from sources/today.json generated 2026-12-27T12:49Z (fresh).
-Thin sections: Business has 4 of 5, Inspiring 4 of 5, Idaho 4 of 5, Gaming 3 of 5 (holiday weekend; feeds were mostly year-end lists, deals and republished interviews; Marketplace items undated by URL or audio only were skipped). World and Tech full at 5.
-Biz piece on gift resale is a BBC consumer finance explainer; Tech cold fusion piece is a Wired republish of a Quanta essay.
+Edition 2026-12-28. Feeds were fresh. Thin or reprint-heavy sections: Inspiring (several Optimist Daily items are Best of 2026 reprints, so only one was used), Idaho (KIVI items are short; two stories are fire rescues because little else was dated within 48 hours), Gaming (year-end features and Best of reprints dominate; GPU award used as fifth story).

@@ -1,0 +1,411 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-28",
+ "weekday": "Monday",
+ "generated_at": "2026-12-28T12:55:00Z",
+ "briefing": "The US struck military targets in Havana, and Cuba called the attack unjustified. Serbia's student movement won the presidency, and Bangladesh blocked Sheikh Hasina at the border. In tech, Singapore charged Megaspeed over Nvidia servers and Google added limits on Gemini and cryptography. In business, Trump said he will not sign the chip export bill and Paris store BHV closed after 170 years. London plans to reopen buried rivers. In Idaho, a cut nutrition program won a $1.6M grant, and Kuna and Payette first responders rescued residents from fires. In gaming, Kingdom Hearts 4 is set for 2027.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "US strikes Cuba; Serbia elects student leader.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "US strikes Havana military site, Cuba calls it unjustified",
+     "source": "BBC",
+     "summary": "Trump says a precision strike hit a drone and missile site and a shipyard.",
+     "picture_query": [
+      "havana",
+      "cuba",
+      "harbor"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Serbia student movement wins presidency with over 80 percent",
+     "source": "BBC",
+     "summary": "Radomir Saicic wins the vote; turnout was 33 percent.",
+     "picture_query": [
+      "belgrade",
+      "serbia",
+      "ballot box"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Organisers detained after 21 die in Cameroon concert crush",
+     "source": "BBC",
+     "summary": "The crowd crush hit the Tiakola concert in Yaounde on Saturday.",
+     "picture_query": [
+      "stadium",
+      "cameroon",
+      "africa"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Ousted leader Sheikh Hasina vows to try again to enter Bangladesh",
+     "source": "BBC",
+     "summary": "She was blocked at the border; six people died in clashes nearby.",
+     "picture_query": [
+      "border gate",
+      "bangladesh",
+      "dhaka"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "Ukraine says it hit Russia using only home-made missiles",
+     "source": "BBC",
+     "summary": "Zelensky says the strike used Ukrainian ballistic and cruise missiles.",
+     "picture_query": [
+      "missile",
+      "ukraine",
+      "factory"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Megaspeed charged; Google limits Gemini on crypto.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Singapore charges Megaspeed over Nvidia chip server transfers",
+     "source": "NPR",
+     "summary": "The firm is the seventh company charged; the case returns Feb. 22.",
+     "picture_query": [
+      "singapore",
+      "server room",
+      "circuit board"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Google adds guardrails so Gemini cannot be used to weaken encryption",
+     "source": "TechCrunch",
+     "summary": "The policy and model changes start with Gemini models Carbon and Neon.",
+     "picture_query": [
+      "padlock",
+      "keyboard",
+      "data center"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "President will now pick the head of the Copyright Office",
+     "source": "NPR",
+     "summary": "A stopgap funding bill changed who appoints the Register of Copyrights.",
+     "picture_query": [
+      "library",
+      "books",
+      "capitol building"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-4",
+     "headline": "Indian start-ups test AI to cut a 50 million case court backlog",
+     "source": "BBC",
+     "summary": "Adalat AI is used in about 6,500 courtrooms across 12 states.",
+     "picture_query": [
+      "courthouse",
+      "india",
+      "gavel"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "Asia-Pacific ends 2026 on high cyber alert after string of breaches",
+     "source": "TechCrunch",
+     "summary": "AI-assisted attacks hit Chinese payment firms; Japan, Korea, Singapore report breaches.",
+     "picture_query": [
+      "server",
+      "tokyo",
+      "network cables"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Trump skips signing chip bill; BHV store closes.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Trump will not sign AI chip export bill but lets it become law",
+     "source": "BBC",
+     "summary": "The Export Controls Modernization Act passed Congress unanimously.",
+     "picture_query": [
+      "semiconductor",
+      "container port",
+      "circuit board"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-2",
+     "headline": "Paris department store BHV closes after 170 years",
+     "source": "BBC",
+     "summary": "The BHV Marais and a suburban branch shut for good on Sunday.",
+     "picture_query": [
+      "paris",
+      "department store",
+      "shopping"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Landlord claims to evict tenants hit a record before ban took effect",
+     "source": "BBC",
+     "summary": "Ministry of Justice data show 12,156 claims from July to September.",
+     "picture_query": [
+      "apartment building",
+      "london",
+      "house keys"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "China tested a weapon in orbit, Reuters reports",
+     "source": "Marketplace",
+     "summary": "A satellite weapon reportedly tried to intercept missiles in October.",
+     "picture_query": [
+      "satellite",
+      "earth orbit",
+      "rocket launch"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "What UK shoppers can do about unwanted Christmas gifts",
+     "source": "BBC",
+     "summary": "Faulty goods can go back; bad taste has fewer protections.",
+     "picture_query": [
+      "gift box",
+      "shopping bags",
+      "receipt"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "London rivers, LA rain capture, a Greek mosaic.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "London plans to bring buried rivers back into the open",
+     "source": "Good News Network",
+     "summary": "City Hall wants London to be the world capital of river daylighting.",
+     "picture_query": [
+      "london",
+      "river",
+      "wetland"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Los Angeles captured 3.3 billion gallons of storm water",
+     "source": "Good News Network",
+     "summary": "Enough for the yearly water needs of more than 40,000 households.",
+     "picture_query": [
+      "rain",
+      "reservoir",
+      "los angeles"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Greek archaeologists uncover huge mosaic in Aristotle's school",
+     "source": "Good News Network",
+     "summary": "The 2,500-year-old pebble floor covers 150 square meters in Mieza.",
+     "picture_query": [
+      "greece",
+      "mosaic",
+      "ancient ruins"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Bison return helps Mexican desert reserve recover",
+     "source": "Optimist Daily",
+     "summary": "Pumas, lynx and peccaries are back near the herd in Cuatrocienegas.",
+     "picture_query": [
+      "bison",
+      "desert",
+      "grassland"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "Families reunite at Heathrow for Christmas",
+     "source": "Good News Network",
+     "summary": "About a quarter of a million people passed through to see family.",
+     "picture_query": [
+      "airport terminal",
+      "airplane",
+      "suitcase"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Nutrition program revived; officers rescue residents.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Cut Idaho nutrition program revived with $1.6M rural health grant",
+     "source": "Idaho Capital Sun",
+     "summary": "Eat Smart Idaho lost SNAP-Ed money but gets a new federal grant.",
+     "picture_query": [
+      "nutrition",
+      "vegetables",
+      "idaho"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Idaho couple turns 1974 camper into a solar-powered coffee shop",
+     "source": "KIVI",
+     "summary": "The Ridge Espresso and Soda now serves events across the Treasure Valley.",
+     "picture_query": [
+      "coffee",
+      "camper",
+      "espresso"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Cascade to raise a giant fiberglass perch on New Year's Eve",
+     "source": "KIVI",
+     "summary": "Perch Palooza is a kid-friendly party built around Lake Cascade's record perch.",
+     "picture_query": [
+      "perch",
+      "frozen lake",
+      "mountains"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Payette police pull woman from burning home",
+     "source": "KIVI",
+     "summary": "Officers entered the house and carried her out; she is hospitalized.",
+     "picture_query": [
+      "fire truck",
+      "house",
+      "firefighter"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Kuna deputies and crews rescue care home resident on Christmas",
+     "source": "KIVI",
+     "summary": "Nine people were evacuated; a deputy used a gas mask to reach a resident.",
+     "picture_query": [
+      "fire truck",
+      "ambulance",
+      "smoke"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Kingdom Hearts 4 due 2027; VRChat sets record.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Saber says it has discussed taking on Mass Effect",
+     "source": "Polygon",
+     "summary": "The KOTOR remake developer is interested but EA has not sold the license.",
+     "picture_query": [
+      "space",
+      "spaceship",
+      "galaxy"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Game Freak says Pokemon Winds and Waves is going strong",
+     "source": "Eurogamer",
+     "summary": "The 2027 window is unchanged; the games are Switch 2 exclusives.",
+     "picture_query": [
+      "tropical island",
+      "ocean",
+      "game console"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Kingdom Hearts 4 will finish development and launch in 2027",
+     "source": "Eurogamer",
+     "summary": "Co-director Tai Yasue confirmed the plan in Famitsu's year-end feature.",
+     "picture_query": [
+      "castle",
+      "night sky",
+      "game controller"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "VRChat sets a new all-time Steam player record",
+     "source": "PC Gamer",
+     "summary": "It peaked at 89,979 concurrent players, per SteamDB.",
+     "picture_query": [
+      "virtual reality headset",
+      "concert",
+      "crowd"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "PC Gamer names the Radeon RX 9070 GRE its best GPU of 2026",
+     "source": "PC Gamer",
+     "summary": "It is the pick in a year with no new Nvidia consumer GPUs.",
+     "picture_query": [
+      "graphics card",
+      "computer",
+      "circuit board"
+     ],
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}
