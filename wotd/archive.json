@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-29",
+   "weekday": "Tuesday",
+   "word": "titubate",
+   "image": "white-wagtail-bird"
+  },
+  {
    "date": "2026-12-28",
    "weekday": "Monday",
    "word": "ansate",
@@ -173,12 +179,6 @@
    "weekday": "Saturday",
    "word": "delitescent",
    "image": "boy-hiding-face-on-bench"
-  },
-  {
-   "date": "2026-11-27",
-   "weekday": "Friday",
-   "word": "lignicolous",
-   "image": "mushrooms-on-log"
   }
  ]
 }
