@@ -1,0 +1,411 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-29",
+ "weekday": "Tuesday",
+ "generated_at": "2026-12-29T12:55:00Z",
+ "briefing": "The US struck Cuban military sites, the UN Security Council meets on it, and Democrats plan a war powers vote. Putin admitted a Russian missile entered Finland. In tech, Trump will let the AI chip export bill become law and Anthropic pulled a device scanning test. In business, the US goods trade deficit hit a record and Poundstretcher neared administration. A wireless eye implant restored reading for many patients. In Idaho, Bogus Basin snow is near normal and Greenbelt repairs began. In gaming, Tabletop Simulator's AI use drew scrutiny.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "US strikes on Cuba; UN meets, Democrats object.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "UN Security Council meets on US strikes on Cuba",
+     "source": "NPR",
+     "summary": "China and Russia called the session; many US allies criticized the strikes.",
+     "picture_query": [
+      "united nations",
+      "new york city",
+      "flags"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Democrats plan war powers vote after Cuba strikes",
+     "source": "BBC",
+     "summary": "Schumer and Jeffries say the briefing showed no imminent threat.",
+     "picture_query": [
+      "capitol building",
+      "congress",
+      "washington dc"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "UN warns of alarming reports from eastern Sudan",
+     "source": "BBC",
+     "summary": "Fighting in Gedaref raises fears of a wider conflict with Ethiopia.",
+     "picture_query": [
+      "sudan",
+      "refugee camp",
+      "africa map"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Putin admits Russian missile entered Finnish airspace",
+     "source": "BBC",
+     "summary": "He called it a technical malfunction and promised an investigation.",
+     "picture_query": [
+      "finland",
+      "fighter jet",
+      "forest"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "Gaza death toll passes 75,000, health ministry says",
+     "source": "NPR",
+     "summary": "Israeli operations continue despite a fragile ceasefire.",
+     "picture_query": [
+      "gaza",
+      "tents",
+      "ceasefire"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "AI chip bill becomes law; Claude scan removed.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Trump will let AI chip export bill become law unsigned",
+     "source": "The Verge",
+     "summary": "He calls the bill misguided but will not veto it.",
+     "picture_query": [
+      "microchip",
+      "capitol building",
+      "circuit board"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Springer Nature sites stay offline after cyberattack",
+     "source": "The Verge",
+     "summary": "Nature and BioMed Central have been down since December 24.",
+     "picture_query": [
+      "laboratory",
+      "library",
+      "server room"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Singapore charges Megaspeed over Nvidia servers",
+     "source": "TechCrunch",
+     "summary": "The case involves 576 servers worth about $162 million.",
+     "picture_query": [
+      "singapore",
+      "data center",
+      "courthouse"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Anthropic pulls Claude Desktop device scanning module",
+     "source": "The Verge",
+     "summary": "Anthropic says the test was for fraud prevention and has ended.",
+     "picture_query": [
+      "laptop",
+      "keyboard",
+      "computer screen"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "AI may drive a surge in security flaws and jobs",
+     "source": "TechCrunch",
+     "summary": "Software flaw reports have more than doubled, a year-end review finds.",
+     "picture_query": [
+      "cybersecurity",
+      "padlock",
+      "office"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Record trade deficit; Cuba disrupts flights.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Poundstretcher moves toward administration",
+     "source": "BBC",
+     "summary": "The UK discounter has about 300 shops and 3,000 staff.",
+     "picture_query": [
+      "shopping street",
+      "retail store",
+      "london"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Cuba airspace closure disrupts airlines",
+     "source": "CNBC",
+     "summary": "American paused Cuba flights; full service is expected January 2.",
+     "picture_query": [
+      "airport runway",
+      "airplane",
+      "airline"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Canada auto tariffs could double to 50 percent Jan. 1",
+     "source": "CNBC",
+     "summary": "It is unclear if the increase will take effect.",
+     "picture_query": [
+      "car factory",
+      "automobile",
+      "border crossing"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "US goods trade deficit hits record on AI imports",
+     "source": "Marketplace",
+     "summary": "November's gap reached nearly $163 billion, driven by capital goods.",
+     "picture_query": [
+      "container port",
+      "cargo ship",
+      "shipping"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "Well-timed Polymarket bets on Cuba strike raise questions",
+     "source": "NPR",
+     "summary": "Research firm BetInt flagged at least 61 new accounts.",
+     "picture_query": [
+      "smartphone",
+      "trading screen",
+      "casino chips"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Eye implant restores reading; volunteering record.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Wireless eye implant restores reading for many patients",
+     "source": "Optimist Daily",
+     "summary": "A trial found 81 percent regained meaningful central vision.",
+     "picture_query": [
+      "eye",
+      "glasses",
+      "hospital"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Americans set a record for formal volunteering",
+     "source": "Good News Network",
+     "summary": "83.8 million people volunteered through groups in 2025.",
+     "picture_query": [
+      "volunteers",
+      "food bank",
+      "community garden"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "99-year-old Navy veteran becomes UCF's oldest graduate",
+     "source": "Good News Network",
+     "summary": "Ed Cerni left school in eighth grade and just earned a degree.",
+     "picture_query": [
+      "graduation",
+      "diploma",
+      "university"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Clones of ancient sequoias planted in Detroit",
+     "source": "Optimist Daily",
+     "summary": "Volunteers are planting saplings cloned from California giants.",
+     "picture_query": [
+      "sequoia",
+      "tree planting",
+      "forest"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "New CT scanner cuts radiation exposure by up to 90 percent",
+     "source": "Good News Network",
+     "summary": "Chinese hospitals now use a photon-counting design.",
+     "picture_query": [
+      "x-ray",
+      "medical scanner",
+      "radiology"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Bogus Basin snow; Kuna rescue; Greenbelt work.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Bogus Basin snow improves, but rain has caused closures",
+     "source": "KBOI",
+     "summary": "Snow depth is near normal after a strong El Nino start.",
+     "picture_query": [
+      "ski resort",
+      "snow mountain",
+      "boise"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Fire district merger helped rescue Kuna woman on Christmas",
+     "source": "KIVI",
+     "summary": "A second Kuna fire station had opened less than a week earlier.",
+     "picture_query": [
+      "fire truck",
+      "firefighter",
+      "house fire"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Boise protest and Simpson support follow Cuba strike",
+     "source": "KBOI",
+     "summary": "About 100 rallied at City Hall as Rep. Simpson backed the strike.",
+     "picture_query": [
+      "city hall",
+      "protest sign",
+      "boise"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Boise Greenbelt repairs begin near Warm Springs",
+     "source": "KBOI",
+     "summary": "Four aging sections will be rebuilt in concrete by mid-April.",
+     "picture_query": [
+      "bike path",
+      "river path",
+      "boise river"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Idaho DMV adds online registration right after a car purchase",
+     "source": "Idaho Business Review",
+     "summary": "Dealer portal changes launched Dec. 17 and skip a DMV trip.",
+     "picture_query": [
+      "car dealership",
+      "automobile",
+      "license plate"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Tabletop Simulator AI row; Resident Evil Requiem.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Tabletop Simulator dev confirms AI-assisted programming",
+     "source": "PC Gamer",
+     "summary": "Berserk Games says no player-facing assets used generative AI.",
+     "picture_query": [
+      "board game",
+      "dice",
+      "computer"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-2",
+     "headline": "PlayStation UK post on PS5 boxes draws a correction",
+     "source": "Eurogamer",
+     "summary": "Its own returns page says to keep original packaging.",
+     "picture_query": [
+      "cardboard box",
+      "gift",
+      "christmas"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Resident Evil Requiem producer eyes more characters",
+     "source": "Polygon",
+     "summary": "Masato Kumazawa wants new players and more side stories.",
+     "picture_query": [
+      "horror",
+      "castle",
+      "night"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Indie studio releases game on Roblox to beat AI clones",
+     "source": "Polygon",
+     "summary": "Bluespy Studios published Draw a Lie before its Steam launch.",
+     "picture_query": [
+      "roblox",
+      "smartphone",
+      "game controller"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Fuse Games used a small core team for Star Wars: Galactic Racer",
+     "source": "GamesIndustry.biz",
+     "summary": "A year-end rerun of an October interview on distributed development.",
+     "picture_query": [
+      "racing car",
+      "office",
+      "spaceship"
+     ],
+     "pages": 3
+    }
+   ]
+  }
+ ]
+}

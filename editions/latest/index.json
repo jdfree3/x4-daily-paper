@@ -1,1 +1,411 @@
-{"paper": "The Godfrey Gazette", "date": "2026-12-28", "weekday": "Monday", "generated_at": "2026-12-28T12:55:00Z", "briefing": "The US struck military targets in Havana, and Cuba called the attack unjustified. Serbia's student movement won the presidency, and Bangladesh blocked Sheikh Hasina at the border. In tech, Singapore charged Megaspeed over Nvidia servers and Google added limits on Gemini and cryptography. In business, Trump said he will not sign the chip export bill and Paris store BHV closed after 170 years. London plans to reopen buried rivers. In Idaho, a cut nutrition program won a $1.6M grant, and Kuna and Payette first responders rescued residents from fires. In gaming, Kingdom Hearts 4 is set for 2027.", "sections": [{"id": "world", "name": "World and US", "brief": "US strikes Cuba; Serbia elects student leader.", "articles": [{"id": "world-1", "headline": "US strikes Havana military site, Cuba calls it unjustified", "source": "BBC", "summary": "Trump says a precision strike hit a drone and missile site and a shipyard.", "picture_query": ["havana", "cuba", "harbor"], "pages": 3, "picture": {"file": "p/world-1.jpg", "w": 432, "h": 180, "credit": "flunkey0, Pixabay", "id": 2151324, "page": "https://pixabay.com/photos/car-sunrise-havana-night-travel-2151324/"}}, {"id": "world-2", "headline": "Serbia student movement wins presidency with over 80 percent", "source": "BBC", "summary": "Radomir Saicic wins the vote; turnout was 33 percent.", "picture_query": ["belgrade", "serbia", "ballot box"], "pages": 3, "picture": {"file": "p/world-2.jpg", "w": 432, "h": 180, "credit": "Djordjeuuu, Pixabay", "id": 4569751, "page": "https://pixabay.com/photos/geo-zavod-belgrade-serbia-4569751/"}}, {"id": "world-3", "headline": "Organisers detained after 21 die in Cameroon concert crush", "source": "BBC", "summary": "The crowd crush hit the Tiakola concert in Yaounde on Saturday.", "picture_query": ["stadium", "cameroon", "africa"], "pages": 3, "picture": {"file": "p/world-3.jpg", "w": 432, "h": 180, "credit": "3093594, Pixabay", "id": 1590576, "page": "https://pixabay.com/photos/stadium-olympic-stadium-structure-1590576/"}}, {"id": "world-4", "headline": "Ousted leader Sheikh Hasina vows to try again to enter Bangladesh", "source": "BBC", "summary": "She was blocked at the border; six people died in clashes nearby.", "picture_query": ["border gate", "bangladesh", "dhaka"], "pages": 3, "picture": {"file": "p/world-4.jpg", "w": 432, "h": 180, "credit": "MarcVanduffel, Pixabay", "id": 1073604, "page": "https://pixabay.com/photos/fence-border-closed-structure-1073604/"}}, {"id": "world-5", "headline": "Ukraine says it hit Russia using only home-made missiles", "source": "BBC", "summary": "Zelensky says the strike used Ukrainian ballistic and cruise missiles.", "picture_query": ["missile", "ukraine", "factory"], "pages": 2, "picture": {"file": "p/world-5.jpg", "w": 432, "h": 180, "credit": "WikiImages, Pixabay", "id": 63028, "page": "https://pixabay.com/photos/aircraft-fighter-jet-flying-flight-63028/"}}], "picture": {"file": "p/sec_world.jpg", "w": 432, "h": 116, "credit": "flunkey0, Pixabay", "id": 2151324, "page": "https://pixabay.com/photos/car-sunrise-havana-night-travel-2151324/"}}, {"id": "tech", "name": "Tech and AI", "brief": "Megaspeed charged; Google limits Gemini on crypto.", "articles": [{"id": "tech-1", "headline": "Singapore charges Megaspeed over Nvidia chip server transfers", "source": "NPR", "summary": "The firm is the seventh company charged; the case returns Feb. 22.", "picture_query": ["singapore", "server room", "circuit board"], "pages": 3, "picture": {"file": "p/tech-1.jpg", "w": 432, "h": 180, "credit": "cegoh, Pixabay", "id": 255116, "page": "https://pixabay.com/photos/skyline-cityscape-buildings-255116/"}}, {"id": "tech-2", "headline": "Google adds guardrails so Gemini cannot be used to weaken encryption", "source": "TechCrunch", "summary": "The policy and model changes start with Gemini models Carbon and Neon.", "picture_query": ["padlock", "keyboard", "data center"], "pages": 3, "picture": {"file": "p/tech-2.jpg", "w": 432, "h": 180, "credit": "neelam279, Pixabay", "id": 10092768, "page": "https://pixabay.com/photos/heart-castle-padlock-lock-fence-10092768/"}}, {"id": "tech-3", "headline": "President will now pick the head of the Copyright Office", "source": "NPR", "summary": "A stopgap funding bill changed who appoints the Register of Copyrights.", "picture_query": ["library", "books", "capitol building"], "pages": 3, "picture": {"file": "p/tech-3.jpg", "w": 432, "h": 180, "credit": "jarmoluk, Pixabay", "id": 488690, "page": "https://pixabay.com/photos/library-books-bookcases-bookshelves-488690/"}}, {"id": "tech-4", "headline": "Indian start-ups test AI to cut a 50 million case court backlog", "source": "BBC", "summary": "Adalat AI is used in about 6,500 courtrooms across 12 states.", "picture_query": ["courthouse", "india", "gavel"], "pages": 2, "picture": {"file": "p/tech-4.jpg", "w": 432, "h": 180, "credit": "Felix-Mittermeier, Pixabay", "id": 3385958, "page": "https://pixabay.com/photos/munich-architecture-court-of-justice-3385958/"}}, {"id": "tech-5", "headline": "Asia-Pacific ends 2026 on high cyber alert after string of breaches", "source": "TechCrunch", "summary": "AI-assisted attacks hit Chinese payment firms; Japan, Korea, Singapore report breaches.", "picture_query": ["server", "tokyo", "network cables"], "pages": 3, "picture": {"file": "p/tech-5.jpg", "w": 432, "h": 180, "credit": "Schferle, Pixabay", "id": 2160321, "page": "https://pixabay.com/photos/server-space-the-server-room-dark-2160321/"}}], "picture": {"file": "p/sec_tech.jpg", "w": 432, "h": 116, "credit": "cegoh, Pixabay", "id": 255116, "page": "https://pixabay.com/photos/skyline-cityscape-buildings-255116/"}}, {"id": "biz", "name": "Business", "brief": "Trump skips signing chip bill; BHV store closes.", "articles": [{"id": "biz-1", "headline": "Trump will not sign AI chip export bill but lets it become law", "source": "BBC", "summary": "The Export Controls Modernization Act passed Congress unanimously.", "picture_query": ["semiconductor", "container port", "circuit board"], "pages": 3, "picture": {"file": "p/biz-1.jpg", "w": 432, "h": 180, "credit": "jplenio, Pixabay", "id": 3092486, "page": "https://pixabay.com/photos/technology-industry-big-data-cpu-3092486/"}}, {"id": "biz-2", "headline": "Paris department store BHV closes after 170 years", "source": "BBC", "summary": "The BHV Marais and a suburban branch shut for good on Sunday.", "picture_query": ["paris", "department store", "shopping"], "pages": 2, "picture": {"file": "p/biz-2.jpg", "w": 432, "h": 180, "credit": "smoraillon, Pixabay", "id": 2298320, "page": "https://pixabay.com/photos/paris-eiffel-tower-2298320/"}}, {"id": "biz-3", "headline": "Landlord claims to evict tenants hit a record before ban took effect", "source": "BBC", "summary": "Ministry of Justice data show 12,156 claims from July to September.", "picture_query": ["apartment building", "london", "house keys"], "pages": 2, "picture": {"file": "p/biz-3.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1845884, "page": "https://pixabay.com/photos/apartments-architecture-balconies-1845884/"}}, {"id": "biz-4", "headline": "China tested a weapon in orbit, Reuters reports", "source": "Marketplace", "summary": "A satellite weapon reportedly tried to intercept missiles in October.", "picture_query": ["satellite", "earth orbit", "rocket launch"], "pages": 2, "picture": {"file": "p/biz-4.jpg", "w": 432, "h": 180, "credit": "Ponciano, Pixabay", "id": 1527501, "page": "https://pixabay.com/photos/moon-sky-luna-craters-lunar-1527501/"}}, {"id": "biz-5", "headline": "What UK shoppers can do about unwanted Christmas gifts", "source": "BBC", "summary": "Faulty goods can go back; bad taste has fewer protections.", "picture_query": ["gift box", "shopping bags", "receipt"], "pages": 2, "picture": {"file": "p/biz-5.jpg", "w": 432, "h": 180, "credit": "blickpixel, Pixabay", "id": 553149, "page": "https://pixabay.com/photos/pink-gifts-boxes-presents-553149/"}}], "picture": {"file": "p/sec_biz.jpg", "w": 432, "h": 116, "credit": "jplenio, Pixabay", "id": 3092486, "page": "https://pixabay.com/photos/technology-industry-big-data-cpu-3092486/"}}, {"id": "inspiring", "name": "Inspiring", "brief": "London rivers, LA rain capture, a Greek mosaic.", "articles": [{"id": "inspiring-1", "headline": "London plans to bring buried rivers back into the open", "source": "Good News Network", "summary": "City Hall wants London to be the world capital of river daylighting.", "picture_query": ["london", "river", "wetland"], "pages": 3, "picture": {"file": "p/inspiring-1.jpg", "w": 432, "h": 180, "credit": "dimitrisvetsikas1969, Pixabay", "id": 6547089, "page": "https://pixabay.com/photos/ferris-wheel-london-eye-river-ride-6547089/"}}, {"id": "inspiring-2", "headline": "Los Angeles captured 3.3 billion gallons of storm water", "source": "Good News Network", "summary": "Enough for the yearly water needs of more than 40,000 households.", "picture_query": ["rain", "reservoir", "los angeles"], "pages": 2, "picture": {"file": "p/inspiring-2.jpg", "w": 432, "h": 180, "credit": "fietzfotos, Pixabay", "id": 4047523, "page": "https://pixabay.com/photos/rainbow-cloud-evening-sun-rain-4047523/"}}, {"id": "inspiring-3", "headline": "Greek archaeologists uncover huge mosaic in Aristotle's school", "source": "Good News Network", "summary": "The 2,500-year-old pebble floor covers 150 square meters in Mieza.", "picture_query": ["greece", "mosaic", "ancient ruins"], "pages": 2, "picture": {"file": "p/inspiring-3.jpg", "w": 432, "h": 180, "credit": "Michelle-Maria, Pixabay", "id": 416136, "page": "https://pixabay.com/photos/santorini-greece-buildings-houses-416136/"}}, {"id": "inspiring-4", "headline": "Bison return helps Mexican desert reserve recover", "source": "Optimist Daily", "summary": "Pumas, lynx and peccaries are back near the herd in Cuatrocienegas.", "picture_query": ["bison", "desert", "grassland"], "pages": 2, "picture": {"file": "p/inspiring-4.jpg", "w": 432, "h": 180, "credit": "WikiImages, Pixabay", "id": 60592, "page": "https://pixabay.com/photos/bison-buffalo-beef-wild-wilderness-60592/"}}, {"id": "inspiring-5", "headline": "Families reunite at Heathrow for Christmas", "source": "Good News Network", "summary": "About a quarter of a million people passed through to see family.", "picture_query": ["airport terminal", "airplane", "suitcase"], "pages": 2, "picture": {"file": "p/inspiring-5.jpg", "w": 432, "h": 180, "credit": "ClickerHappy, Pixabay", "id": 1822133, "page": "https://pixabay.com/photos/airport-terminal-man-travel-1822133/"}}], "picture": {"file": "p/sec_inspiring.jpg", "w": 432, "h": 116, "credit": "dimitrisvetsikas1969, Pixabay", "id": 6547089, "page": "https://pixabay.com/photos/ferris-wheel-london-eye-river-ride-6547089/"}}, {"id": "idaho", "name": "Idaho", "brief": "Nutrition program revived; officers rescue residents.", "articles": [{"id": "idaho-1", "headline": "Cut Idaho nutrition program revived with $1.6M rural health grant", "source": "Idaho Capital Sun", "summary": "Eat Smart Idaho lost SNAP-Ed money but gets a new federal grant.", "picture_query": ["nutrition", "vegetables", "idaho"], "pages": 2, "picture": {"file": "p/idaho-1.jpg", "w": 432, "h": 180, "credit": "dbreen, Pixabay", "id": 1085063, "page": "https://pixabay.com/photos/vegetables-fruits-food-ingredients-1085063/"}}, {"id": "idaho-2", "headline": "Idaho couple turns 1974 camper into a solar-powered coffee shop", "source": "KIVI", "summary": "The Ridge Espresso and Soda now serves events across the Treasure Valley.", "picture_query": ["coffee", "camper", "espresso"], "pages": 2, "picture": {"file": "p/idaho-2.jpg", "w": 432, "h": 180, "credit": "eliasfalla, Pixabay", "id": 206142, "page": "https://pixabay.com/photos/coffee-coffee-grinds-cafe-206142/"}}, {"id": "idaho-3", "headline": "Cascade to raise a giant fiberglass perch on New Year's Eve", "source": "KIVI", "summary": "Perch Palooza is a kid-friendly party built around Lake Cascade's record perch.", "picture_query": ["perch", "frozen lake", "mountains"], "pages": 2, "picture": {"file": "p/idaho-3.jpg", "w": 432, "h": 180, "credit": "balouriarajesh, Pixabay", "id": 6930700, "page": "https://pixabay.com/photos/bird-avian-animal-nature-6930700/"}}, {"id": "idaho-4", "headline": "Payette police pull woman from burning home", "source": "KIVI", "summary": "Officers entered the house and carried her out; she is hospitalized.", "picture_query": ["fire truck", "house", "firefighter"], "pages": 2, "picture": {"file": "p/idaho-4.jpg", "w": 432, "h": 180, "credit": "ArtisticOperations, Pixabay", "id": 3252193, "page": "https://pixabay.com/photos/fire-in-houston-houston-texas-texas-3252193/"}}, {"id": "idaho-5", "headline": "Kuna deputies and crews rescue care home resident on Christmas", "source": "KIVI", "summary": "Nine people were evacuated; a deputy used a gas mask to reach a resident.", "picture_query": ["fire truck", "ambulance", "smoke"], "pages": 2, "picture": {"file": "p/idaho-5.jpg", "w": 432, "h": 180, "credit": "garten-gg, Pixabay", "id": 4233202, "page": "https://pixabay.com/photos/transport-traffic-fire-truck-4233202/"}}], "picture": {"file": "p/sec_idaho.jpg", "w": 432, "h": 116, "credit": "dbreen, Pixabay", "id": 1085063, "page": "https://pixabay.com/photos/vegetables-fruits-food-ingredients-1085063/"}}, {"id": "gaming", "name": "Gaming", "brief": "Kingdom Hearts 4 due 2027; VRChat sets record.", "articles": [{"id": "gaming-1", "headline": "Saber says it has discussed taking on Mass Effect", "source": "Polygon", "summary": "The KOTOR remake developer is interested but EA has not sold the license.", "picture_query": ["space", "spaceship", "galaxy"], "pages": 2, "picture": {"file": "p/gaming-1.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1837306, "page": "https://pixabay.com/photos/stars-sky-night-starry-sky-1837306/"}}, {"id": "gaming-2", "headline": "Game Freak says Pokemon Winds and Waves is going strong", "source": "Eurogamer", "summary": "The 2027 window is unchanged; the games are Switch 2 exclusives.", "picture_query": ["tropical island", "ocean", "game console"], "pages": 2, "picture": {"file": "p/gaming-2.jpg", "w": 432, "h": 180, "credit": "Kanenori, Pixabay", "id": 7373484, "page": "https://pixabay.com/photos/landscape-rainbow-tropical-atoll-7373484/"}}, {"id": "gaming-3", "headline": "Kingdom Hearts 4 will finish development and launch in 2027", "source": "Eurogamer", "summary": "Co-director Tai Yasue confirmed the plan in Famitsu's year-end feature.", "picture_query": ["castle", "night sky", "game controller"], "pages": 2, "picture": {"file": "p/gaming-3.jpg", "w": 432, "h": 180, "credit": "Paul_Henri, Pixabay", "id": 5328719, "page": "https://pixabay.com/photos/hohenzollern-castle-hill-panorama-5328719/"}}, {"id": "gaming-4", "headline": "VRChat sets a new all-time Steam player record", "source": "PC Gamer", "summary": "It peaked at 89,979 concurrent players, per SteamDB.", "picture_query": ["virtual reality headset", "concert", "crowd"], "pages": 2, "picture": {"file": "p/gaming-4.jpg", "w": 432, "h": 180, "credit": "JESHOOTS-com, Pixabay", "id": 3460451, "page": "https://pixabay.com/photos/virtual-virtual-reality-technology-3460451/"}}, {"id": "gaming-5", "headline": "PC Gamer names the Radeon RX 9070 GRE its best GPU of 2026", "source": "PC Gamer", "summary": "It is the pick in a year with no new Nvidia consumer GPUs.", "picture_query": ["graphics card", "computer", "circuit board"], "pages": 2, "picture": {"file": "p/gaming-5.jpg", "w": 432, "h": 180, "credit": "olkbp, Pixabay", "id": 791192, "page": "https://pixabay.com/photos/typography-sentence-black-white-791192/"}}], "picture": {"file": "p/sec_gaming.jpg", "w": 432, "h": 116, "credit": "Pexels, Pixabay", "id": 1837306, "page": "https://pixabay.com/photos/stars-sky-night-starry-sky-1837306/"}}]}
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-29",
+ "weekday": "Tuesday",
+ "generated_at": "2026-12-29T12:55:00Z",
+ "briefing": "The US struck Cuban military sites, the UN Security Council meets on it, and Democrats plan a war powers vote. Putin admitted a Russian missile entered Finland. In tech, Trump will let the AI chip export bill become law and Anthropic pulled a device scanning test. In business, the US goods trade deficit hit a record and Poundstretcher neared administration. A wireless eye implant restored reading for many patients. In Idaho, Bogus Basin snow is near normal and Greenbelt repairs began. In gaming, Tabletop Simulator's AI use drew scrutiny.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "US strikes on Cuba; UN meets, Democrats object.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "UN Security Council meets on US strikes on Cuba",
+     "source": "NPR",
+     "summary": "China and Russia called the session; many US allies criticized the strikes.",
+     "picture_query": [
+      "united nations",
+      "new york city",
+      "flags"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Democrats plan war powers vote after Cuba strikes",
+     "source": "BBC",
+     "summary": "Schumer and Jeffries say the briefing showed no imminent threat.",
+     "picture_query": [
+      "capitol building",
+      "congress",
+      "washington dc"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "UN warns of alarming reports from eastern Sudan",
+     "source": "BBC",
+     "summary": "Fighting in Gedaref raises fears of a wider conflict with Ethiopia.",
+     "picture_query": [
+      "sudan",
+      "refugee camp",
+      "africa map"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Putin admits Russian missile entered Finnish airspace",
+     "source": "BBC",
+     "summary": "He called it a technical malfunction and promised an investigation.",
+     "picture_query": [
+      "finland",
+      "fighter jet",
+      "forest"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "Gaza death toll passes 75,000, health ministry says",
+     "source": "NPR",
+     "summary": "Israeli operations continue despite a fragile ceasefire.",
+     "picture_query": [
+      "gaza",
+      "tents",
+      "ceasefire"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "AI chip bill becomes law; Claude scan removed.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Trump will let AI chip export bill become law unsigned",
+     "source": "The Verge",
+     "summary": "He calls the bill misguided but will not veto it.",
+     "picture_query": [
+      "microchip",
+      "capitol building",
+      "circuit board"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Springer Nature sites stay offline after cyberattack",
+     "source": "The Verge",
+     "summary": "Nature and BioMed Central have been down since December 24.",
+     "picture_query": [
+      "laboratory",
+      "library",
+      "server room"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Singapore charges Megaspeed over Nvidia servers",
+     "source": "TechCrunch",
+     "summary": "The case involves 576 servers worth about $162 million.",
+     "picture_query": [
+      "singapore",
+      "data center",
+      "courthouse"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Anthropic pulls Claude Desktop device scanning module",
+     "source": "The Verge",
+     "summary": "Anthropic says the test was for fraud prevention and has ended.",
+     "picture_query": [
+      "laptop",
+      "keyboard",
+      "computer screen"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "AI may drive a surge in security flaws and jobs",
+     "source": "TechCrunch",
+     "summary": "Software flaw reports have more than doubled, a year-end review finds.",
+     "picture_query": [
+      "cybersecurity",
+      "padlock",
+      "office"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Record trade deficit; Cuba disrupts flights.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Poundstretcher moves toward administration",
+     "source": "BBC",
+     "summary": "The UK discounter has about 300 shops and 3,000 staff.",
+     "picture_query": [
+      "shopping street",
+      "retail store",
+      "london"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "Cuba airspace closure disrupts airlines",
+     "source": "CNBC",
+     "summary": "American paused Cuba flights; full service is expected January 2.",
+     "picture_query": [
+      "airport runway",
+      "airplane",
+      "airline"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Canada auto tariffs could double to 50 percent Jan. 1",
+     "source": "CNBC",
+     "summary": "It is unclear if the increase will take effect.",
+     "picture_query": [
+      "car factory",
+      "automobile",
+      "border crossing"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "US goods trade deficit hits record on AI imports",
+     "source": "Marketplace",
+     "summary": "November's gap reached nearly $163 billion, driven by capital goods.",
+     "picture_query": [
+      "container port",
+      "cargo ship",
+      "shipping"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "Well-timed Polymarket bets on Cuba strike raise questions",
+     "source": "NPR",
+     "summary": "Research firm BetInt flagged at least 61 new accounts.",
+     "picture_query": [
+      "smartphone",
+      "trading screen",
+      "casino chips"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Eye implant restores reading; volunteering record.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Wireless eye implant restores reading for many patients",
+     "source": "Optimist Daily",
+     "summary": "A trial found 81 percent regained meaningful central vision.",
+     "picture_query": [
+      "eye",
+      "glasses",
+      "hospital"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Americans set a record for formal volunteering",
+     "source": "Good News Network",
+     "summary": "83.8 million people volunteered through groups in 2025.",
+     "picture_query": [
+      "volunteers",
+      "food bank",
+      "community garden"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "99-year-old Navy veteran becomes UCF's oldest graduate",
+     "source": "Good News Network",
+     "summary": "Ed Cerni left school in eighth grade and just earned a degree.",
+     "picture_query": [
+      "graduation",
+      "diploma",
+      "university"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Clones of ancient sequoias planted in Detroit",
+     "source": "Optimist Daily",
+     "summary": "Volunteers are planting saplings cloned from California giants.",
+     "picture_query": [
+      "sequoia",
+      "tree planting",
+      "forest"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "New CT scanner cuts radiation exposure by up to 90 percent",
+     "source": "Good News Network",
+     "summary": "Chinese hospitals now use a photon-counting design.",
+     "picture_query": [
+      "x-ray",
+      "medical scanner",
+      "radiology"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Bogus Basin snow; Kuna rescue; Greenbelt work.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Bogus Basin snow improves, but rain has caused closures",
+     "source": "KBOI",
+     "summary": "Snow depth is near normal after a strong El Nino start.",
+     "picture_query": [
+      "ski resort",
+      "snow mountain",
+      "boise"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Fire district merger helped rescue Kuna woman on Christmas",
+     "source": "KIVI",
+     "summary": "A second Kuna fire station had opened less than a week earlier.",
+     "picture_query": [
+      "fire truck",
+      "firefighter",
+      "house fire"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Boise protest and Simpson support follow Cuba strike",
+     "source": "KBOI",
+     "summary": "About 100 rallied at City Hall as Rep. Simpson backed the strike.",
+     "picture_query": [
+      "city hall",
+      "protest sign",
+      "boise"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Boise Greenbelt repairs begin near Warm Springs",
+     "source": "KBOI",
+     "summary": "Four aging sections will be rebuilt in concrete by mid-April.",
+     "picture_query": [
+      "bike path",
+      "river path",
+      "boise river"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Idaho DMV adds online registration right after a car purchase",
+     "source": "Idaho Business Review",
+     "summary": "Dealer portal changes launched Dec. 17 and skip a DMV trip.",
+     "picture_query": [
+      "car dealership",
+      "automobile",
+      "license plate"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Tabletop Simulator AI row; Resident Evil Requiem.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Tabletop Simulator dev confirms AI-assisted programming",
+     "source": "PC Gamer",
+     "summary": "Berserk Games says no player-facing assets used generative AI.",
+     "picture_query": [
+      "board game",
+      "dice",
+      "computer"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-2",
+     "headline": "PlayStation UK post on PS5 boxes draws a correction",
+     "source": "Eurogamer",
+     "summary": "Its own returns page says to keep original packaging.",
+     "picture_query": [
+      "cardboard box",
+      "gift",
+      "christmas"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Resident Evil Requiem producer eyes more characters",
+     "source": "Polygon",
+     "summary": "Masato Kumazawa wants new players and more side stories.",
+     "picture_query": [
+      "horror",
+      "castle",
+      "night"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Indie studio releases game on Roblox to beat AI clones",
+     "source": "Polygon",
+     "summary": "Bluespy Studios published Draw a Lie before its Steam launch.",
+     "picture_query": [
+      "roblox",
+      "smartphone",
+      "game controller"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Fuse Games used a small core team for Star Wars: Galactic Racer",
+     "source": "GamesIndustry.biz",
+     "summary": "A year-end rerun of an October interview on distributed development.",
+     "picture_query": [
+      "racing car",
+      "office",
+      "spaceship"
+     ],
+     "pages": 3
+    }
+   ]
+  }
+ ]
+}
