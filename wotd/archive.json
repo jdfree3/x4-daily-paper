@@ -1,6 +1,12 @@
 {
  "words": [
   {
+   "date": "2026-12-30",
+   "weekday": "Wednesday",
+   "word": "cynegetic",
+   "image": "dog-with-rifle-and-game"
+  },
+  {
    "date": "2026-12-29",
    "weekday": "Tuesday",
    "word": "titubate",
@@ -173,12 +179,6 @@
    "weekday": "Sunday",
    "word": "ichthyophagous",
    "image": "cat-fishing-ornate-border"
-  },
-  {
-   "date": "2026-11-28",
-   "weekday": "Saturday",
-   "word": "delitescent",
-   "image": "boy-hiding-face-on-bench"
   }
  ]
 }

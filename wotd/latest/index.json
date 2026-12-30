@@ -1,17 +1,17 @@
 {
- "date": "2026-12-29",
- "weekday": "Tuesday",
- "word": "titubate",
- "pron": "TIT-yoo-bayt",
- "pos": "verb",
- "definition": "To stagger or stumble as if tipsy; to totter unsteadily.",
- "etymology": "From the Latin titubatus, past participle of titubare.",
- "image": "white-wagtail-bird",
- "connection": "The wagtail bobs and teeters on its feet, a loose echo of titubating.",
- "generated_at": "2026-12-29T12:23:56Z",
+ "date": "2026-12-30",
+ "weekday": "Wednesday",
+ "word": "cynegetic",
+ "pron": "sin-uh-JET-ik",
+ "pos": "adjective",
+ "definition": "Relating to hunting, especially hunting with dogs.",
+ "etymology": "From Greek kynegetikos, of hunting, from kyon, dog, and hegetes, leader.",
+ "image": "dog-with-rifle-and-game",
+ "connection": "The picture shows a hunting dog with a rifle and game, and cynegetic means hunting with dogs.",
+ "generated_at": "2026-12-30T12:29:07Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 264,
+  "w": 314,
   "h": 73
  }
 }
