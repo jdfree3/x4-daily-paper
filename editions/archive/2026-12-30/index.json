@@ -1,0 +1,399 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-30",
+ "weekday": "Wednesday",
+ "generated_at": "2026-12-30T12:55:00Z",
+ "briefing": "Trump told Latin American allies he wants a free Cuba a day after US strikes, while a nor'easter that killed six moves toward the West Coast. Russia and Ukraine struck each other before a new year truce. In tech, Meta's AI chief faced criticism over private remarks. Google said hackers stole code for two Gemini models. NPR looked back at a year of wild fuel prices. A Missouri food drive marked ten years. In Idaho, an ACHD technician is the voice of Ada County crosswalks. Sony changed its privacy policy to allow AI training on player data.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Cuba fallout, a deadly storm, and a new year truce.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Trump vows 'free Cuba' before Latin American allies",
+     "source": "NPR",
+     "summary": "A day after the US strikes, Trump tells friendly regional leaders he will keep going.",
+     "picture_query": [
+      "havana",
+      "cuba",
+      "flag"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Six dead in East Coast storm as West Coast braces for its own",
+     "source": "BBC",
+     "summary": "A nor'easter killed at least six on roads in three states; California is next.",
+     "picture_query": [
+      "snowstorm",
+      "winter road",
+      "snow"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Leverkusen building collapse kills eight; resident investigated",
+     "source": "BBC",
+     "summary": "Police suspect a 56-year-old resident of causing the blast in western Germany.",
+     "picture_query": [
+      "apartment building",
+      "germany",
+      "city street"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Russia and Ukraine trade deadly strikes before new year truce",
+     "source": "BBC",
+     "summary": "Both sides struck hours before a two-day ceasefire and a big prisoner swap.",
+     "picture_query": [
+      "kyiv",
+      "ukraine",
+      "skyline"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-5",
+     "headline": "South Korea on track to end 2026 with no foreign adoptions",
+     "source": "BBC",
+     "summary": "A first in more than 70 years, as Seoul phases out overseas adoption by 2029.",
+     "picture_query": [
+      "seoul",
+      "south korea",
+      "skyline"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Meta AI remarks, Pixel feature cut, XPeng robot plans.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Meta AI chief's private remarks clash with company message",
+     "source": "TechCrunch",
+     "summary": "Alexandr Wang told founders AI could hollow out the economy, the NYT reported.",
+     "picture_query": [
+      "server room",
+      "data center",
+      "keyboard"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Google to remove Pixel AI Camera Coach after about a year",
+     "source": "The Verge",
+     "summary": "The feature goes from Pixel 10 and 11 phones on Jan. 31, citing limited use.",
+     "picture_query": [
+      "smartphone camera",
+      "camera lens",
+      "smartphone"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "XPeng CEO expects humanoid robots to out-earn its cars",
+     "source": "TechCrunch",
+     "summary": "He Xiaopeng says mass production of the IRON robot starts in January.",
+     "picture_query": [
+      "humanoid robot",
+      "robot arm",
+      "factory"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-4",
+     "headline": "Small modular reactors keep getting bigger, TechCrunch finds",
+     "source": "TechCrunch",
+     "summary": "Oklo, Holtec, NuScale and X-energy have all scaled up their designs.",
+     "picture_query": [
+      "cooling tower",
+      "power plant",
+      "nuclear plant"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "Courts keep ruling that prediction market sports bets are gambling",
+     "source": "Ars Technica",
+     "summary": "Kalshi argues its contracts are swaps, but judges in 2026 have disagreed.",
+     "picture_query": [
+      "scales of justice",
+      "gavel",
+      "courthouse"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Gemini code theft, fuel price swings, Starbucks menu.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Google says hackers stole code for two Gemini models",
+     "source": "BBC",
+     "summary": "The Christmas breach hit a testing platform; Google is working with the FBI.",
+     "picture_query": [
+      "padlock",
+      "laptop code",
+      "keyboard"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-2",
+     "headline": "2026 was a roller coaster for fuel prices, NPR says",
+     "source": "NPR",
+     "summary": "Oil went from glut to shortage after the Iran war; diesel hit a record $6.52.",
+     "picture_query": [
+      "gas station",
+      "oil refinery",
+      "fuel pump"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-3",
+     "headline": "Starbucks plans food menu tests for 2027",
+     "source": "CNBC",
+     "summary": "New bites, breakfast sandwiches and grilled cheese are part of its turnaround.",
+     "picture_query": [
+      "coffee cup",
+      "coffee shop",
+      "cafe"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-4",
+     "headline": "Red Cross HQ sale to Trump library foundation draws scrutiny",
+     "source": "NPR",
+     "summary": "Watchdogs and Democrats vow to probe the plan to sell the Washington building.",
+     "picture_query": [
+      "capitol building",
+      "washington dc",
+      "marble columns"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-5",
+     "headline": "Marketplace: how energy became a weapon in 2026",
+     "source": "Marketplace",
+     "summary": "Venezuela, Iran, Russia and Cuba showed energy used as a tool of power.",
+     "picture_query": [
+      "oil tanker",
+      "pipeline",
+      "refinery"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "A ten year food drive and a low-cost incubator.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Missouri's Magic Potty food drive marks ten years",
+     "source": "Good News Network",
+     "summary": "A lit-up portable toilet has gathered over five tons of groceries.",
+     "picture_query": [
+      "christmas lights",
+      "food donation",
+      "winter night"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Son seeks Vietnamese girls who mailed his father Christmas cards",
+     "source": "Good News Network",
+     "summary": "Dave Jacobson is tracing the 1966 card writers from a school in Hue.",
+     "picture_query": [
+      "christmas cards",
+      "hue vietnam",
+      "handwritten letter"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Giants outfielder turns his 2026 hits into gifts for disabled children",
+     "source": "Good News Network",
+     "summary": "Jung Hoo Lee donated about $18,600 to a rehabilitation hospital in Seoul.",
+     "picture_query": [
+      "baseball",
+      "baseball stadium",
+      "glove"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Low-cost IncuNest incubator has reached 37 countries",
+     "source": "Good News Network",
+     "summary": "The 350-euro device is helping premature babies in places with few options.",
+     "picture_query": [
+      "newborn baby",
+      "hospital",
+      "incubator"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-5",
+     "headline": "Two coast guard members honored for ferry sinking rescue",
+     "source": "Good News Network",
+     "summary": "Philippine seamen helped 316 people survive, then waited two hours in the water.",
+     "picture_query": [
+      "ferry",
+      "life jacket",
+      "ocean"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Ada County crosswalk voice and Nampa lot rent complaints.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Meet the voice that tells Ada County pedestrians to wait",
+     "source": "KIVI",
+     "summary": "Bob Parsley, an ACHD technician, recorded about 90 percent of the messages.",
+     "picture_query": [
+      "crosswalk",
+      "traffic light",
+      "city street"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Idaho seeks sponsors to serve summer meals to children",
+     "source": "Idaho Capital Sun",
+     "summary": "The state education department wants new groups for the 2027 program.",
+     "picture_query": [
+      "school cafeteria",
+      "lunch tray",
+      "school"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Idaho students name snowplows Dolly Plowton, Mike Waplowski",
+     "source": "Idaho Education News",
+     "summary": "Twelve winners were picked from 77 entries in the state's annual contest.",
+     "picture_query": [
+      "snowplow",
+      "highway",
+      "snow"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Nampa man says rising lot rent cost him $100,000 on home sale",
+     "source": "KIVI",
+     "summary": "Residents at West Pine Manor are pressing new owners over lot rents.",
+     "picture_query": [
+      "manufactured home",
+      "mobile home park",
+      "neighborhood"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Caldwell to host 14th annual Idaho Potato Drop on New Year's Eve",
+     "source": "Idaho Business Review",
+     "summary": "Streets close near Indian Creek Plaza from 6 p.m.; shuttles will run.",
+     "picture_query": [
+      "potato",
+      "new years eve",
+      "fireworks"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Sony AI privacy change and Silent Hill's next waves.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Sony updates PlayStation privacy policy to allow AI training",
+     "source": "PC Gamer",
+     "summary": "The change applies retroactively and PC Gamer found no opt-out.",
+     "picture_query": [
+      "game console",
+      "gamepad",
+      "keyboard"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Marbles on Stream developer will keep using AI tools",
+     "source": "Eurogamer",
+     "summary": "Streamers have dropped the game and Steam reviews have turned negative.",
+     "picture_query": [
+      "marbles",
+      "glass marbles",
+      "game controller"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Konami wants 'second and third waves' of Silent Hill games",
+     "source": "Eurogamer",
+     "summary": "Producer Motoi Okamoto promises more news on the Silent Hill 1 remake.",
+     "picture_query": [
+      "foggy forest",
+      "fog",
+      "abandoned house"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Actor sues Rockstar over GTA 6 character; credited actor pushes back",
+     "source": "Eurogamer",
+     "summary": "George Anthony Richardson claims Boobie Ike used his likeness.",
+     "picture_query": [
+      "new york",
+      "gavel",
+      "courthouse"
+     ],
+     "pages": 3
+    }
+   ]
+  }
+ ]
+}
