@@ -1,0 +1,387 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-31",
+ "weekday": "Thursday",
+ "generated_at": "2026-12-31T12:54:52Z",
+ "briefing": "Iran says it is ready as the US reportedly weighs new strikes, and oil jumps. A Kashmir avalanche leaves 28 dead and dozens missing. A new law bans prediction bets tied to death, and the FBI probes theft of Gemini code. Restaurant bankruptcies hit a record. A lost dog is home after weeks with coyotes. Idaho has six new laws on Jan. 1. Dark Heresy slips to February.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Iran strike talk, Kashmir avalanche, Ukraine truce.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Iran says it is ready as Trump reportedly weighs new strikes",
+     "source": "BBC",
+     "summary": "Oil jumped more than 6% on reports of a possible return to major US combat operations.",
+     "picture_query": [
+      "oil tanker",
+      "strait",
+      "flag"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Avalanche buries Kashmir village, at least 28 dead and dozens missing",
+     "source": "BBC",
+     "summary": "Heavy snow blocks roads and helicopters as rescuers try to reach the Gurez valley.",
+     "picture_query": [
+      "himalayas",
+      "snow mountains",
+      "village"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Rose Parade postponed for first time ever as California storm rages",
+     "source": "BBC",
+     "summary": "Organizers cite safety. The Rose Bowl game is still planned for Friday.",
+     "picture_query": [
+      "pasadena",
+      "rain",
+      "pier"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Ukraine ceasefire holds as Russia and Ukraine swap 700 more prisoners",
+     "source": "BBC",
+     "summary": "The second of three 48-hour truces runs to the evening of Jan. 1.",
+     "picture_query": [
+      "kyiv",
+      "white flag",
+      "city skyline"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "New Mexico report blames institutional failures for Epstein ranch abuse",
+     "source": "NPR",
+     "summary": "A state legislative panel's 328-page report urges changes to sexual assault laws.",
+     "picture_query": [
+      "new mexico desert",
+      "ranch",
+      "courthouse"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Death bets ban, Snapchat limits, Gemini code theft.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Trump signs law banning prediction market bets tied to death",
+     "source": "The Verge",
+     "summary": "The Death Bets Act widens limits on contracts at CFTC-regulated markets.",
+     "picture_query": [
+      "gavel",
+      "capitol building",
+      "stock chart"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Snapchat to add 90-minute teen time limit in $500 million settlement",
+     "source": "The Verge",
+     "summary": "The deal with 39 states and territories adds night limits and feed controls.",
+     "picture_query": [
+      "smartphone",
+      "teenager",
+      "school"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "EPA delays shutdown of its online archive of 30 years of records",
+     "source": "The Verge",
+     "summary": "The archive stays up during a review, but about 30,000 press release pages go.",
+     "picture_query": [
+      "library archive",
+      "documents",
+      "government building"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Geothermal set for breakout 2027 as Fervo and rivals drill deeper",
+     "source": "TechCrunch",
+     "summary": "Enhanced geothermal startups chase 24/7 clean power for data centers.",
+     "picture_query": [
+      "geothermal plant",
+      "power lines",
+      "steam"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "FBI investigating theft of Gemini model code from Google",
+     "source": "The Verge",
+     "summary": "What was taken is unclear. Google says no customer data was accessed.",
+     "picture_query": [
+      "data center",
+      "padlock",
+      "keyboard"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Record restaurant bankruptcies, Chinese car ban.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Restaurant bankruptcies hit a record 790 filings in 2026",
+     "source": "CNBC",
+     "summary": "Big franchise operators are filing as costs rise and diners spend less.",
+     "picture_query": [
+      "restaurant",
+      "empty tables",
+      "kitchen"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-2",
+     "headline": "UK energy bills to rise 26% on Jan. 1, with only a 1% fall expected in April",
+     "source": "BBC",
+     "summary": "Cornwall Insight forecasts bills staying near their highest since 2023.",
+     "picture_query": [
+      "electricity pylon",
+      "gas meter",
+      "house"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Trump signs ban on Chinese cars and new tariffs on copper",
+     "source": "BBC",
+     "summary": "The car ban runs to at least 2042. Copper tariffs start at 15% on Jan. 1.",
+     "picture_query": [
+      "car factory",
+      "copper",
+      "shipping container"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-4",
+     "headline": "Woolworths puts cyber-attack losses at A$1 billion",
+     "source": "BBC",
+     "summary": "Online shopping at the Australian grocer should return by end of January.",
+     "picture_query": [
+      "supermarket",
+      "shopping cart",
+      "server room"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "Gucci owner's boss apologizes for saying top clients get milked like cows",
+     "source": "BBC",
+     "summary": "Kering shares fell 4% at one point after video of the remarks spread.",
+     "picture_query": [
+      "fashion boutique",
+      "luxury handbag",
+      "shopping street"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Lost dog found, caracals return, forest gains.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Lost dog Tucker comes home after three weeks with coyotes and a hot dog trail",
+     "source": "Good News Network",
+     "summary": "A border collie mix lost in the Adirondacks was lured into a trap by a neighbor.",
+     "picture_query": [
+      "dog",
+      "forest trail",
+      "mountains"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Runner finishes a half marathon every day for a year to support a hospice",
+     "source": "Good News Network",
+     "summary": "Mark Allison, of England, plans his 365th straight run on New Year's Eve.",
+     "picture_query": [
+      "running shoes",
+      "road",
+      "sunrise"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Two Arabian caracals return to a Saudi reserve in rewilding first",
+     "source": "Good News Network",
+     "summary": "The species had not been recorded in the country's northwest since the 1990s.",
+     "picture_query": [
+      "desert",
+      "wild cat",
+      "canyon"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Brazil's Amazon and Cerrado deforestation falls to record lows",
+     "source": "Good News Network",
+     "summary": "Satellite data shows a 42% drop in the Amazon, and restoration is growing.",
+     "picture_query": [
+      "rainforest",
+      "river",
+      "savanna"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "New Jan. 1 laws, Caldwell potato drop, ITD building.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Six Idaho laws take effect Jan. 1, including Medicaid work requirements",
+     "source": "Boise State Public Radio",
+     "summary": "Most Idaho laws start July 1, but a few take effect with the new year.",
+     "picture_query": [
+      "capitol building",
+      "stethoscope",
+      "idaho"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Ada County Paramedics deploy an ambulance unit with no paramedic",
+     "source": "Boise State Public Radio",
+     "summary": "The new ILS 22 unit handles lower-priority calls to keep paramedics free.",
+     "picture_query": [
+      "ambulance",
+      "emergency room",
+      "fire station"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Caldwell potato drop: city pays for drone show, organizers owe police costs",
+     "source": "KIVI",
+     "summary": "The city approved $14,000 in unbudgeted spending three days before the event.",
+     "picture_query": [
+      "potato",
+      "fireworks",
+      "downtown street"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Idaho Transportation Department plans to rehab flood-damaged headquarters",
+     "source": "KBOI",
+     "summary": "The Boise building closed in 2022. Staff could return in December 2028.",
+     "picture_query": [
+      "office building",
+      "construction crane",
+      "boise"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Star will lower a giant lighted star at midnight in Freedom Park",
+     "source": "KIVI",
+     "summary": "The free Starlight Countdown begins at 11 p.m. behind Liberty Hall.",
+     "picture_query": [
+      "fireworks",
+      "crane",
+      "night sky"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Dark Heresy delayed, Steam list, Wuber mod.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Warhammer 40,000: Dark Heresy delayed to Feb. 25, 2027",
+     "source": "Eurogamer",
+     "summary": "Owlcat is taking four more weeks to polish the cRPG.",
+     "picture_query": [
+      "gothic cathedral",
+      "armor",
+      "candles"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Valve's Best of 2026 shows Steam players mostly played older games",
+     "source": "Eurogamer",
+     "summary": "Only two 2026 releases made the Most Played top tier.",
+     "picture_query": [
+      "computer monitor",
+      "gamer",
+      "keyboard"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-3",
+     "headline": "World of Warcraft: Forever taxi mod caught favoring paying supporters",
+     "source": "PC Gamer",
+     "summary": "The Wuber add-on has over a million downloads. Its author removed the perks.",
+     "picture_query": [
+      "taxi",
+      "city street",
+      "mobile phone"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Game UI Database creator says AI-made copycat site scraped his work",
+     "source": "PC Gamer",
+     "summary": "The rival site shares the name. Its maker says he removed the disputed images.",
+     "picture_query": [
+      "website",
+      "computer screen",
+      "designer desk"
+     ],
+     "pages": 3
+    }
+   ]
+  }
+ ]
+}

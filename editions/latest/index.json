@@ -1,1 +1,387 @@
-{"paper": "The Godfrey Gazette", "date": "2026-12-30", "weekday": "Wednesday", "generated_at": "2026-12-30T12:55:00Z", "briefing": "Trump told Latin American allies he wants a free Cuba a day after US strikes, while a nor'easter that killed six moves toward the West Coast. Russia and Ukraine struck each other before a new year truce. In tech, Meta's AI chief faced criticism over private remarks. Google said hackers stole code for two Gemini models. NPR looked back at a year of wild fuel prices. A Missouri food drive marked ten years. In Idaho, an ACHD technician is the voice of Ada County crosswalks. Sony changed its privacy policy to allow AI training on player data.", "sections": [{"id": "world", "name": "World and US", "brief": "Cuba fallout, a deadly storm, and a new year truce.", "articles": [{"id": "world-1", "headline": "Trump vows 'free Cuba' before Latin American allies", "source": "NPR", "summary": "A day after the US strikes, Trump tells friendly regional leaders he will keep going.", "picture_query": ["havana", "cuba", "flag"], "pages": 3, "picture": {"file": "p/world-1.jpg", "w": 432, "h": 180, "credit": "16692474, Pixabay", "id": 5809870, "page": "https://pixabay.com/photos/sunset-roads-traffic-cars-vehicles-5809870/"}}, {"id": "world-2", "headline": "Six dead in East Coast storm as West Coast braces for its own", "source": "BBC", "summary": "A nor'easter killed at least six on roads in three states; California is next.", "picture_query": ["snowstorm", "winter road", "snow"], "pages": 3, "picture": {"file": "p/world-2.jpg", "w": 432, "h": 180, "credit": "Simon, Pixabay", "id": 2080138, "page": "https://pixabay.com/photos/mountaineer-blizzard-2080138/"}}, {"id": "world-3", "headline": "Leverkusen building collapse kills eight; resident investigated", "source": "BBC", "summary": "Police suspect a 56-year-old resident of causing the blast in western Germany.", "picture_query": ["apartment building", "germany", "city street"], "pages": 3, "picture": {"file": "p/world-3.jpg", "w": 432, "h": 180, "credit": "pierre9x6, Pixabay", "id": 4358755, "page": "https://pixabay.com/photos/apartment-colorful-building-4358755/"}}, {"id": "world-4", "headline": "Russia and Ukraine trade deadly strikes before new year truce", "source": "BBC", "summary": "Both sides struck hours before a two-day ceasefire and a big prisoner swap.", "picture_query": ["kyiv", "ukraine", "skyline"], "pages": 3, "picture": {"file": "p/world-4.jpg", "w": 432, "h": 180, "credit": "OleksandrPidvalnyi, Pixabay", "id": 6824576, "page": "https://pixabay.com/photos/river-buildings-street-kiev-6824576/"}}, {"id": "world-5", "headline": "South Korea on track to end 2026 with no foreign adoptions", "source": "BBC", "summary": "A first in more than 70 years, as Seoul phases out overseas adoption by 2029.", "picture_query": ["seoul", "south korea", "skyline"], "pages": 3, "picture": {"file": "p/world-5.jpg", "w": 432, "h": 180, "credit": "viarami, Pixabay", "id": 5475283, "page": "https://pixabay.com/photos/business-bar-restaurant-shield-5475283/"}}], "picture": {"file": "p/sec_world.jpg", "w": 432, "h": 116, "credit": "16692474, Pixabay", "id": 5809870, "page": "https://pixabay.com/photos/sunset-roads-traffic-cars-vehicles-5809870/"}}, {"id": "tech", "name": "Tech and AI", "brief": "Meta AI remarks, Pixel feature cut, XPeng robot plans.", "articles": [{"id": "tech-1", "headline": "Meta AI chief's private remarks clash with company message", "source": "TechCrunch", "summary": "Alexandr Wang told founders AI could hollow out the economy, the NYT reported.", "picture_query": ["server room", "data center", "keyboard"], "pages": 3, "picture": {"file": "p/tech-1.jpg", "w": 432, "h": 180, "credit": "Akela999, Pixabay", "id": 2476782, "page": "https://pixabay.com/photos/electrical-data-center-2476782/"}}, {"id": "tech-2", "headline": "Google to remove Pixel AI Camera Coach after about a year", "source": "The Verge", "summary": "The feature goes from Pixel 10 and 11 phones on Jan. 31, citing limited use.", "picture_query": ["smartphone camera", "camera lens", "smartphone"], "pages": 3, "picture": {"file": "p/tech-2.jpg", "w": 432, "h": 180, "credit": "janeb13, Pixabay", "id": 1192032, "page": "https://pixabay.com/photos/girl-smartphone-iphone-1192032/"}}, {"id": "tech-3", "headline": "XPeng CEO expects humanoid robots to out-earn its cars", "source": "TechCrunch", "summary": "He Xiaopeng says mass production of the IRON robot starts in January.", "picture_query": ["humanoid robot", "robot arm", "factory"], "pages": 3, "picture": {"file": "p/tech-3.jpg", "w": 432, "h": 180, "credit": "ColiN00B, Pixabay", "id": 3104355, "page": "https://pixabay.com/photos/lightbulb-idea-creativity-base-3104355/"}}, {"id": "tech-4", "headline": "Small modular reactors keep getting bigger, TechCrunch finds", "source": "TechCrunch", "summary": "Oklo, Holtec, NuScale and X-energy have all scaled up their designs.", "picture_query": ["cooling tower", "power plant", "nuclear plant"], "pages": 2, "picture": {"file": "p/tech-4.jpg", "w": 432, "h": 180, "credit": "Randgruppe, Pixabay", "id": 4338627, "page": "https://pixabay.com/photos/factory-powerplant-landscape-clouds-4338627/"}}, {"id": "tech-5", "headline": "Courts keep ruling that prediction market sports bets are gambling", "source": "Ars Technica", "summary": "Kalshi argues its contracts are swaps, but judges in 2026 have disagreed.", "picture_query": ["scales of justice", "gavel", "courthouse"], "pages": 3, "picture": {"file": "p/tech-5.jpg", "w": 432, "h": 180, "credit": "jessica45, Pixabay", "id": 2388500, "page": "https://pixabay.com/photos/lady-justice-legal-law-justice-2388500/"}}], "picture": {"file": "p/sec_tech.jpg", "w": 432, "h": 116, "credit": "Akela999, Pixabay", "id": 2476782, "page": "https://pixabay.com/photos/electrical-data-center-2476782/"}}, {"id": "biz", "name": "Business", "brief": "Gemini code theft, fuel price swings, Starbucks menu.", "articles": [{"id": "biz-1", "headline": "Google says hackers stole code for two Gemini models", "source": "BBC", "summary": "The Christmas breach hit a testing platform; Google is working with the FBI.", "picture_query": ["padlock", "laptop code", "keyboard"], "pages": 3, "picture": {"file": "p/biz-1.jpg", "w": 432, "h": 180, "credit": "haalkab, Pixabay", "id": 1587863, "page": "https://pixabay.com/photos/door-lock-blue-door-rusted-1587863/"}}, {"id": "biz-2", "headline": "2026 was a roller coaster for fuel prices, NPR says", "source": "NPR", "summary": "Oil went from glut to shortage after the Iran war; diesel hit a record $6.52.", "picture_query": ["gas station", "oil refinery", "fuel pump"], "pages": 3, "picture": {"file": "p/biz-2.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1839760, "page": "https://pixabay.com/photos/filling-station-gas-gas-station-1839760/"}}, {"id": "biz-3", "headline": "Starbucks plans food menu tests for 2027", "source": "CNBC", "summary": "New bites, breakfast sandwiches and grilled cheese are part of its turnaround.", "picture_query": ["coffee cup", "coffee shop", "cafe"], "pages": 3, "picture": {"file": "p/biz-3.jpg", "w": 432, "h": 180, "credit": "cocoparisienne, Pixabay", "id": 2714970, "page": "https://pixabay.com/photos/coffee-coffee-cup-cup-drink-beans-2714970/"}}, {"id": "biz-4", "headline": "Red Cross HQ sale to Trump library foundation draws scrutiny", "source": "NPR", "summary": "Watchdogs and Democrats vow to probe the plan to sell the Washington building.", "picture_query": ["capitol building", "washington dc", "marble columns"], "pages": 3, "picture": {"file": "p/biz-4.jpg", "w": 432, "h": 180, "credit": "Proulain, Pixabay", "id": 1273914, "page": "https://pixabay.com/photos/us-capitol-washington-dc-government-1273914/"}}, {"id": "biz-5", "headline": "Marketplace: how energy became a weapon in 2026", "source": "Marketplace", "summary": "Venezuela, Iran, Russia and Cuba showed energy used as a tool of power.", "picture_query": ["oil tanker", "pipeline", "refinery"], "pages": 3, "picture": {"file": "p/biz-5.jpg", "w": 432, "h": 180, "credit": "papazachariasa, Pixabay", "id": 4803197, "page": "https://pixabay.com/photos/ship-vessel-boat-sail-nautical-4803197/"}}], "picture": {"file": "p/sec_biz.jpg", "w": 432, "h": 116, "credit": "haalkab, Pixabay", "id": 1587863, "page": "https://pixabay.com/photos/door-lock-blue-door-rusted-1587863/"}}, {"id": "inspiring", "name": "Inspiring", "brief": "A ten year food drive and a low-cost incubator.", "articles": [{"id": "inspiring-1", "headline": "Missouri's Magic Potty food drive marks ten years", "source": "Good News Network", "summary": "A lit-up portable toilet has gathered over five tons of groceries.", "picture_query": ["christmas lights", "food donation", "winter night"], "pages": 3, "picture": {"file": "p/inspiring-1.jpg", "w": 432, "h": 180, "credit": "reijotelaranta, Pixabay", "id": 4687676, "page": "https://pixabay.com/photos/nature-winter-season-trees-snow-4687676/"}}, {"id": "inspiring-2", "headline": "Son seeks Vietnamese girls who mailed his father Christmas cards", "source": "Good News Network", "summary": "Dave Jacobson is tracing the 1966 card writers from a school in Hue.", "picture_query": ["christmas cards", "hue vietnam", "handwritten letter"], "pages": 3, "picture": {"file": "p/inspiring-2.jpg", "w": 432, "h": 180, "credit": "BiljaST, Pixabay", "id": 4684006, "page": "https://pixabay.com/photos/merry-christmas-merry-christmas-4684006/"}}, {"id": "inspiring-3", "headline": "Giants outfielder turns his 2026 hits into gifts for disabled children", "source": "Good News Network", "summary": "Jung Hoo Lee donated about $18,600 to a rehabilitation hospital in Seoul.", "picture_query": ["baseball", "baseball stadium", "glove"], "pages": 3, "picture": {"file": "p/inspiring-3.jpg", "w": 432, "h": 180, "credit": "jatocreate, Pixabay", "id": 7985433, "page": "https://pixabay.com/photos/baseball-little-league-youth-kids-7985433/"}}, {"id": "inspiring-4", "headline": "Low-cost IncuNest incubator has reached 37 countries", "source": "Good News Network", "summary": "The 350-euro device is helping premature babies in places with few options.", "picture_query": ["newborn baby", "hospital", "incubator"], "pages": 3, "picture": {"file": "p/inspiring-4.jpg", "w": 432, "h": 180, "credit": "kelin, Pixabay", "id": 718146, "page": "https://pixabay.com/photos/feet-baby-birth-child-blanket-718146/"}}, {"id": "inspiring-5", "headline": "Two coast guard members honored for ferry sinking rescue", "source": "Good News Network", "summary": "Philippine seamen helped 316 people survive, then waited two hours in the water.", "picture_query": ["ferry", "life jacket", "ocean"], "pages": 3, "picture": {"file": "p/inspiring-5.jpg", "w": 432, "h": 180, "credit": "Julius_Silver, Pixabay", "id": 3609863, "page": "https://pixabay.com/photos/hallstatt-austria-mountain-lake-3609863/"}}], "picture": {"file": "p/sec_inspiring.jpg", "w": 432, "h": 116, "credit": "reijotelaranta, Pixabay", "id": 4687676, "page": "https://pixabay.com/photos/nature-winter-season-trees-snow-4687676/"}}, {"id": "idaho", "name": "Idaho", "brief": "Ada County crosswalk voice and Nampa lot rent complaints.", "articles": [{"id": "idaho-1", "headline": "Meet the voice that tells Ada County pedestrians to wait", "source": "KIVI", "summary": "Bob Parsley, an ACHD technician, recorded about 90 percent of the messages.", "picture_query": ["crosswalk", "traffic light", "city street"], "pages": 3, "picture": {"file": "p/idaho-1.jpg", "w": 432, "h": 180, "credit": "sofi5t, Pixabay", "id": 4141578, "page": "https://pixabay.com/photos/japan-travel-nature-asia-plant-4141578/"}}, {"id": "idaho-2", "headline": "Idaho seeks sponsors to serve summer meals to children", "source": "Idaho Capital Sun", "summary": "The state education department wants new groups for the 2027 program.", "picture_query": ["school cafeteria", "lunch tray", "school"], "pages": 3, "picture": {"file": "p/idaho-2.jpg", "w": 432, "h": 180, "credit": "akshayapatra, Pixabay", "id": 1443782, "page": "https://pixabay.com/photos/school-children-happy-food-smile-1443782/"}}, {"id": "idaho-3", "headline": "Idaho students name snowplows Dolly Plowton, Mike Waplowski", "source": "Idaho Education News", "summary": "Twelve winners were picked from 77 entries in the state's annual contest.", "picture_query": ["snowplow", "highway", "snow"], "pages": 2, "picture": {"file": "p/idaho-3.jpg", "w": 432, "h": 180, "credit": "pixel2013, Pixabay", "id": 3065363, "page": "https://pixabay.com/photos/snow-mountain-winter-3065363/"}}, {"id": "idaho-4", "headline": "Nampa man says rising lot rent cost him $100,000 on home sale", "source": "KIVI", "summary": "Residents at West Pine Manor are pressing new owners over lot rents.", "picture_query": ["manufactured home", "mobile home park", "neighborhood"], "pages": 3, "picture": {"file": "p/idaho-4.jpg", "w": 432, "h": 180, "credit": "ernie114, Pixabay", "id": 4913602, "page": "https://pixabay.com/photos/old-house-country-old-vintage-4913602/"}}, {"id": "idaho-5", "headline": "Caldwell to host 14th annual Idaho Potato Drop on New Year's Eve", "source": "Idaho Business Review", "summary": "Streets close near Indian Creek Plaza from 6 p.m.; shuttles will run.", "picture_query": ["potato", "new years eve", "fireworks"], "pages": 3, "picture": {"file": "p/idaho-5.jpg", "w": 432, "h": 180, "credit": "Fotorech, Pixabay", "id": 2640743, "page": "https://pixabay.com/photos/french-fries-potato-fast-food-chips-2640743/"}}], "picture": {"file": "p/sec_idaho.jpg", "w": 432, "h": 116, "credit": "sofi5t, Pixabay", "id": 4141578, "page": "https://pixabay.com/photos/japan-travel-nature-asia-plant-4141578/"}}, {"id": "gaming", "name": "Gaming", "brief": "Sony AI privacy change and Silent Hill's next waves.", "articles": [{"id": "gaming-1", "headline": "Sony updates PlayStation privacy policy to allow AI training", "source": "PC Gamer", "summary": "The change applies retroactively and PC Gamer found no opt-out.", "picture_query": ["game console", "gamepad", "keyboard"], "pages": 2, "picture": {"file": "p/gaming-1.jpg", "w": 432, "h": 180, "credit": "InspiredImages, Pixabay", "id": 2326616, "page": "https://pixabay.com/photos/ps4-playstation-playstation-4-2326616/"}}, {"id": "gaming-2", "headline": "Marbles on Stream developer will keep using AI tools", "source": "Eurogamer", "summary": "Streamers have dropped the game and Steam reviews have turned negative.", "picture_query": ["marbles", "glass marbles", "game controller"], "pages": 3, "picture": {"file": "p/gaming-2.jpg", "w": 432, "h": 180, "credit": "moritz320, Pixabay", "id": 2451176, "page": "https://pixabay.com/photos/shine-glass-glass-sphere-2451176/"}}, {"id": "gaming-3", "headline": "Konami wants 'second and third waves' of Silent Hill games", "source": "Eurogamer", "summary": "Producer Motoi Okamoto promises more news on the Silent Hill 1 remake.", "picture_query": ["foggy forest", "fog", "abandoned house"], "pages": 3, "picture": {"file": "p/gaming-3.jpg", "w": 432, "h": 180, "credit": "LUM3N, Pixabay", "id": 1535201, "page": "https://pixabay.com/photos/christmas-background-fog-forest-1535201/"}}, {"id": "gaming-4", "headline": "Actor sues Rockstar over GTA 6 character; credited actor pushes back", "source": "Eurogamer", "summary": "George Anthony Richardson claims Boobie Ike used his likeness.", "picture_query": ["new york", "gavel", "courthouse"], "pages": 3, "picture": {"file": "p/gaming-4.jpg", "w": 432, "h": 180, "credit": "Pexels, Pixabay", "id": 1853552, "page": "https://pixabay.com/photos/pedestrians-crossing-traffic-1853552/"}}], "picture": {"file": "p/sec_gaming.jpg", "w": 432, "h": 116, "credit": "InspiredImages, Pixabay", "id": 2326616, "page": "https://pixabay.com/photos/ps4-playstation-playstation-4-2326616/"}}]}
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2026-12-31",
+ "weekday": "Thursday",
+ "generated_at": "2026-12-31T12:54:52Z",
+ "briefing": "Iran says it is ready as the US reportedly weighs new strikes, and oil jumps. A Kashmir avalanche leaves 28 dead and dozens missing. A new law bans prediction bets tied to death, and the FBI probes theft of Gemini code. Restaurant bankruptcies hit a record. A lost dog is home after weeks with coyotes. Idaho has six new laws on Jan. 1. Dark Heresy slips to February.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Iran strike talk, Kashmir avalanche, Ukraine truce.",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Iran says it is ready as Trump reportedly weighs new strikes",
+     "source": "BBC",
+     "summary": "Oil jumped more than 6% on reports of a possible return to major US combat operations.",
+     "picture_query": [
+      "oil tanker",
+      "strait",
+      "flag"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-2",
+     "headline": "Avalanche buries Kashmir village, at least 28 dead and dozens missing",
+     "source": "BBC",
+     "summary": "Heavy snow blocks roads and helicopters as rescuers try to reach the Gurez valley.",
+     "picture_query": [
+      "himalayas",
+      "snow mountains",
+      "village"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-3",
+     "headline": "Rose Parade postponed for first time ever as California storm rages",
+     "source": "BBC",
+     "summary": "Organizers cite safety. The Rose Bowl game is still planned for Friday.",
+     "picture_query": [
+      "pasadena",
+      "rain",
+      "pier"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "world-4",
+     "headline": "Ukraine ceasefire holds as Russia and Ukraine swap 700 more prisoners",
+     "source": "BBC",
+     "summary": "The second of three 48-hour truces runs to the evening of Jan. 1.",
+     "picture_query": [
+      "kyiv",
+      "white flag",
+      "city skyline"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "New Mexico report blames institutional failures for Epstein ranch abuse",
+     "source": "NPR",
+     "summary": "A state legislative panel's 328-page report urges changes to sexual assault laws.",
+     "picture_query": [
+      "new mexico desert",
+      "ranch",
+      "courthouse"
+     ],
+     "pages": 3
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Death bets ban, Snapchat limits, Gemini code theft.",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Trump signs law banning prediction market bets tied to death",
+     "source": "The Verge",
+     "summary": "The Death Bets Act widens limits on contracts at CFTC-regulated markets.",
+     "picture_query": [
+      "gavel",
+      "capitol building",
+      "stock chart"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-2",
+     "headline": "Snapchat to add 90-minute teen time limit in $500 million settlement",
+     "source": "The Verge",
+     "summary": "The deal with 39 states and territories adds night limits and feed controls.",
+     "picture_query": [
+      "smartphone",
+      "teenager",
+      "school"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "tech-3",
+     "headline": "EPA delays shutdown of its online archive of 30 years of records",
+     "source": "The Verge",
+     "summary": "The archive stays up during a review, but about 30,000 press release pages go.",
+     "picture_query": [
+      "library archive",
+      "documents",
+      "government building"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Geothermal set for breakout 2027 as Fervo and rivals drill deeper",
+     "source": "TechCrunch",
+     "summary": "Enhanced geothermal startups chase 24/7 clean power for data centers.",
+     "picture_query": [
+      "geothermal plant",
+      "power lines",
+      "steam"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "FBI investigating theft of Gemini model code from Google",
+     "source": "The Verge",
+     "summary": "What was taken is unclear. Google says no customer data was accessed.",
+     "picture_query": [
+      "data center",
+      "padlock",
+      "keyboard"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "Record restaurant bankruptcies, Chinese car ban.",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "Restaurant bankruptcies hit a record 790 filings in 2026",
+     "source": "CNBC",
+     "summary": "Big franchise operators are filing as costs rise and diners spend less.",
+     "picture_query": [
+      "restaurant",
+      "empty tables",
+      "kitchen"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-2",
+     "headline": "UK energy bills to rise 26% on Jan. 1, with only a 1% fall expected in April",
+     "source": "BBC",
+     "summary": "Cornwall Insight forecasts bills staying near their highest since 2023.",
+     "picture_query": [
+      "electricity pylon",
+      "gas meter",
+      "house"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "Trump signs ban on Chinese cars and new tariffs on copper",
+     "source": "BBC",
+     "summary": "The car ban runs to at least 2042. Copper tariffs start at 15% on Jan. 1.",
+     "picture_query": [
+      "car factory",
+      "copper",
+      "shipping container"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "biz-4",
+     "headline": "Woolworths puts cyber-attack losses at A$1 billion",
+     "source": "BBC",
+     "summary": "Online shopping at the Australian grocer should return by end of January.",
+     "picture_query": [
+      "supermarket",
+      "shopping cart",
+      "server room"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "Gucci owner's boss apologizes for saying top clients get milked like cows",
+     "source": "BBC",
+     "summary": "Kering shares fell 4% at one point after video of the remarks spread.",
+     "picture_query": [
+      "fashion boutique",
+      "luxury handbag",
+      "shopping street"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Lost dog found, caracals return, forest gains.",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Lost dog Tucker comes home after three weeks with coyotes and a hot dog trail",
+     "source": "Good News Network",
+     "summary": "A border collie mix lost in the Adirondacks was lured into a trap by a neighbor.",
+     "picture_query": [
+      "dog",
+      "forest trail",
+      "mountains"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Runner finishes a half marathon every day for a year to support a hospice",
+     "source": "Good News Network",
+     "summary": "Mark Allison, of England, plans his 365th straight run on New Year's Eve.",
+     "picture_query": [
+      "running shoes",
+      "road",
+      "sunrise"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Two Arabian caracals return to a Saudi reserve in rewilding first",
+     "source": "Good News Network",
+     "summary": "The species had not been recorded in the country's northwest since the 1990s.",
+     "picture_query": [
+      "desert",
+      "wild cat",
+      "canyon"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Brazil's Amazon and Cerrado deforestation falls to record lows",
+     "source": "Good News Network",
+     "summary": "Satellite data shows a 42% drop in the Amazon, and restoration is growing.",
+     "picture_query": [
+      "rainforest",
+      "river",
+      "savanna"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "New Jan. 1 laws, Caldwell potato drop, ITD building.",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Six Idaho laws take effect Jan. 1, including Medicaid work requirements",
+     "source": "Boise State Public Radio",
+     "summary": "Most Idaho laws start July 1, but a few take effect with the new year.",
+     "picture_query": [
+      "capitol building",
+      "stethoscope",
+      "idaho"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-2",
+     "headline": "Ada County Paramedics deploy an ambulance unit with no paramedic",
+     "source": "Boise State Public Radio",
+     "summary": "The new ILS 22 unit handles lower-priority calls to keep paramedics free.",
+     "picture_query": [
+      "ambulance",
+      "emergency room",
+      "fire station"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Caldwell potato drop: city pays for drone show, organizers owe police costs",
+     "source": "KIVI",
+     "summary": "The city approved $14,000 in unbudgeted spending three days before the event.",
+     "picture_query": [
+      "potato",
+      "fireworks",
+      "downtown street"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Idaho Transportation Department plans to rehab flood-damaged headquarters",
+     "source": "KBOI",
+     "summary": "The Boise building closed in 2022. Staff could return in December 2028.",
+     "picture_query": [
+      "office building",
+      "construction crane",
+      "boise"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Star will lower a giant lighted star at midnight in Freedom Park",
+     "source": "KIVI",
+     "summary": "The free Starlight Countdown begins at 11 p.m. behind Liberty Hall.",
+     "picture_query": [
+      "fireworks",
+      "crane",
+      "night sky"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "Dark Heresy delayed, Steam list, Wuber mod.",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "Warhammer 40,000: Dark Heresy delayed to Feb. 25, 2027",
+     "source": "Eurogamer",
+     "summary": "Owlcat is taking four more weeks to polish the cRPG.",
+     "picture_query": [
+      "gothic cathedral",
+      "armor",
+      "candles"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Valve's Best of 2026 shows Steam players mostly played older games",
+     "source": "Eurogamer",
+     "summary": "Only two 2026 releases made the Most Played top tier.",
+     "picture_query": [
+      "computer monitor",
+      "gamer",
+      "keyboard"
+     ],
+     "pages": 3
+    },
+    {
+     "id": "gaming-3",
+     "headline": "World of Warcraft: Forever taxi mod caught favoring paying supporters",
+     "source": "PC Gamer",
+     "summary": "The Wuber add-on has over a million downloads. Its author removed the perks.",
+     "picture_query": [
+      "taxi",
+      "city street",
+      "mobile phone"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Game UI Database creator says AI-made copycat site scraped his work",
+     "source": "PC Gamer",
+     "summary": "The rival site shares the name. Its maker says he removed the disputed images.",
+     "picture_query": [
+      "website",
+      "computer screen",
+      "designer desk"
+     ],
+     "pages": 3
+    }
+   ]
+  }
+ ]
+}
