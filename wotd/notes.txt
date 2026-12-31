@@ -5,3 +5,7 @@ WebSearch returned only result titles with no dictionary text, and the page fetc
 etymology confirmed via Wiktionary mirrors, but no dictionary source gave a pronunciation (Merriam-Webster and OED
 pages could not be fetched; only a crowd-sourced site offered one). Fallback candidate "aerostat" (hot air balloon)
 could not be fetched either. Nothing was invented, so no entry was pushed.
+2026-12-31: No word published. Candidate "favillous" (campfire picture) had its part of speech, meaning and
+etymology confirmed via Wiktionary mirrors and Wordnik, but no source gave a pronunciation (dictionary.com had no entry;
+en.wiktionary.org could not be fetched). Candidate "gallicinium" (rooster picture) only surfaced as a Latin entry, with no
+English dictionary entry confirmed. Nothing was invented, so no entry was pushed.
