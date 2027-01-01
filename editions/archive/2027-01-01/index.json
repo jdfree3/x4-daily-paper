@@ -1,0 +1,399 @@
+{
+ "paper": "The Godfrey Gazette",
+ "date": "2027-01-01",
+ "weekday": "Friday",
+ "generated_at": "2027-01-01T12:55:00Z",
+ "briefing": "The US raised tariffs on Canadian vehicles to 35%, and Raul Castro said Cuba will overcome obstacles after a US strike. A Kashmir avalanche has killed more than 40. In tech, the FAA took a stake option in an AI firm. UK subscription rules now make canceling easier. A mini sailboat from a North Carolina school crossed the Atlantic. Highway 44 will close overnight in Idaho, and GTA 6 sales are estimated above 65 million.",
+ "sections": [
+  {
+   "id": "world",
+   "name": "World and US",
+   "brief": "Cuba tensions, Kashmir avalanche, DC golf plan",
+   "articles": [
+    {
+     "id": "world-1",
+     "headline": "Raul Castro says Cuba will overcome obstacles after US strike",
+     "source": "BBC",
+     "summary": "Castro gave his first comments since Monday's US strike on a Havana naval yard.",
+     "picture_query": [
+      "havana",
+      "cuba",
+      "caribbean sea"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-2",
+     "headline": "Kashmir avalanche death toll passes 40, dozens still missing",
+     "source": "BBC",
+     "summary": "Rescuers reached a buried village in the Gurez valley as the toll was expected to rise.",
+     "picture_query": [
+      "snow mountains",
+      "avalanche warning",
+      "himalayas"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-3",
+     "headline": "Planning board approves Trump's plan for DC golf course",
+     "source": "BBC",
+     "summary": "The panel voted 7-4, but a judge has barred construction for now.",
+     "picture_query": [
+      "golf course",
+      "washington monument",
+      "lincoln memorial"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-4",
+     "headline": "Israeli strikes kill 13 in Gaza as ceasefire strains",
+     "source": "BBC",
+     "summary": "Rescuers say 13 Palestinians died in attacks, including two children.",
+     "picture_query": [
+      "gaza",
+      "ruins",
+      "flag"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "world-5",
+     "headline": "California high court rejects Newsom bid to commute death sentences",
+     "source": "NPR",
+     "summary": "The court split 3-2, short of the four votes needed for 382 commutations.",
+     "picture_query": [
+      "courthouse",
+      "gavel",
+      "california"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tech and AI",
+   "brief": "Physical AI, FAA startup stake, fusion startups",
+   "articles": [
+    {
+     "id": "tech-1",
+     "headline": "Physical AI had a big 2026, with warning signs for 2027",
+     "source": "Ars Technica",
+     "summary": "Robots and drones spread widely in 2026 but still struggle with real-world chaos.",
+     "picture_query": [
+      "robot arm",
+      "warehouse",
+      "drone"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-2",
+     "headline": "FAA takes stake option in air traffic AI firm",
+     "source": "TechCrunch",
+     "summary": "The warrant covers up to 10% of Air Space Intelligence.",
+     "picture_query": [
+      "air traffic control tower",
+      "airport runway",
+      "airplane"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-3",
+     "headline": "Fusion startups promise a cheaper, faster path to power",
+     "source": "TechCrunch",
+     "summary": "A new cohort of startups follows a gangbuster year for the fusion industry.",
+     "picture_query": [
+      "power plant",
+      "laboratory",
+      "electricity pylon"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-4",
+     "headline": "Data centers made tech firms power brokers in 2026",
+     "source": "The Verge",
+     "summary": "Meta's Louisiana project shows how AI demand is reshaping energy plans.",
+     "picture_query": [
+      "power lines",
+      "data center",
+      "natural gas plant"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "tech-5",
+     "headline": "Meta's AI chief apologizes over leaked remarks",
+     "source": "BBC",
+     "summary": "Alexandr Wang called the comments dumb and wrong after audio leaked.",
+     "picture_query": [
+      "microphone",
+      "office building",
+      "smartphone"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "biz",
+   "name": "Business",
+   "brief": "US raises Canada auto tariffs, UK rule changes",
+   "articles": [
+    {
+     "id": "biz-1",
+     "headline": "US raises tariffs on Canadian vehicles and parts to 35%",
+     "source": "NPR",
+     "summary": "A New Year's Eve proclamation set no start date for the higher rate.",
+     "picture_query": [
+      "car factory",
+      "cars",
+      "border crossing"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-2",
+     "headline": "IRS mileage rate rises to 76.5 cents a mile for 2027",
+     "source": "Marketplace",
+     "summary": "Experts say whether it covers costs depends on the car and region.",
+     "picture_query": [
+      "highway",
+      "gas pump",
+      "car"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-3",
+     "headline": "UK subscription rules make canceling easier from Jan. 1",
+     "source": "BBC",
+     "summary": "New rules require online sign-ups to be cancelable online.",
+     "picture_query": [
+      "smartphone",
+      "credit card",
+      "shopping"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-4",
+     "headline": "Bet365 boss gets 276 million pounds as profits halve",
+     "source": "BBC",
+     "summary": "Denise Coates' package came as annual profit fell to 173.9 million pounds.",
+     "picture_query": [
+      "stoke on trent",
+      "casino",
+      "office building"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "biz-5",
+     "headline": "Britain's grid strain shows why balancing costs have soared",
+     "source": "BBC",
+     "summary": "A June heatwave exposed weaknesses and cost the grid operator its chief.",
+     "picture_query": [
+      "power lines",
+      "electricity pylon",
+      "wind turbine"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "inspiring",
+   "name": "Inspiring",
+   "brief": "Mini boat crosses ocean, teen doulas, trees",
+   "articles": [
+    {
+     "id": "inspiring-1",
+     "headline": "Middle school's mini sailboat crosses the Atlantic in 197 days",
+     "source": "Good News Network",
+     "summary": "Students in North Carolina hear from a London family who found it.",
+     "picture_query": [
+      "sailboat",
+      "cornwall",
+      "beach"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-2",
+     "headline": "Teens in Arkansas train as birth doulas before graduating",
+     "source": "Reasons to be Cheerful",
+     "summary": "A high school career program certifies students to support births.",
+     "picture_query": [
+      "hospital",
+      "maternity",
+      "classroom"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-3",
+     "headline": "Private landowners in South Africa add 22,000 acres of reserves",
+     "source": "Good News Network",
+     "summary": "Owners volunteered land in the Western Cape's Floral Kingdom.",
+     "picture_query": [
+      "wildflowers",
+      "south africa",
+      "nature reserve"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "inspiring-4",
+     "headline": "Study finds trees absorb about 25% more carbon than in 1901",
+     "source": "Good News Network",
+     "summary": "Tree rings from 144 species show stronger photosynthesis.",
+     "picture_query": [
+      "forest",
+      "tree rings",
+      "woodland"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "brief": "Hwy 44 closures, Caldwell hotel, warming centers",
+   "articles": [
+    {
+     "id": "idaho-1",
+     "headline": "Highway 44 to close overnight four times in January",
+     "source": "Idaho Capital Sun",
+     "summary": "Crews will place bridge girders for the new Highway 16 interchange.",
+     "picture_query": [
+      "highway",
+      "bridge construction",
+      "road sign"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-2",
+     "headline": "New 119-room Marriott hotel opens in downtown Caldwell",
+     "source": "KIVI",
+     "summary": "The hotel opened two weeks early after neighbors raised parking concerns.",
+     "picture_query": [
+      "hotel",
+      "caldwell idaho",
+      "hotel lobby"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-3",
+     "headline": "Boise video store Rob's Video brings back DVDs and VHS",
+     "source": "KBOI",
+     "summary": "Owner Ian Carpenter runs it inside Wylie Records.",
+     "picture_query": [
+      "video cassette",
+      "vinyl records",
+      "movie theater"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-4",
+     "headline": "Where to find winter warming centers in Boise and Ada County",
+     "source": "KBOI",
+     "summary": "Our Path Home's guide lists daytime sites through April 2027.",
+     "picture_query": [
+      "snow",
+      "library",
+      "city hall"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "idaho-5",
+     "headline": "Idaho attorney general's mediation program recovers $2 million",
+     "source": "KBOI",
+     "summary": "The 2026 total is nearly double the $1.1 million reported for 2025.",
+     "picture_query": [
+      "money",
+      "courthouse",
+      "idaho capitol"
+     ],
+     "pages": 2
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming",
+   "brief": "GTA 6 sales estimate, Metro 2039, Stalker 2 tease",
+   "articles": [
+    {
+     "id": "gaming-1",
+     "headline": "GTA 6 has sold over 65 million copies, analyst estimates",
+     "source": "Eurogamer",
+     "summary": "Alinea Analytics puts sales at $5.7 billion since Nov. 19 launch.",
+     "picture_query": [
+      "game controller",
+      "video game",
+      "television"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-2",
+     "headline": "Russia declares Metro developer 4A Games undesirable",
+     "source": "Eurogamer",
+     "summary": "The label came weeks before Metro 2039 launches on Feb. 4.",
+     "picture_query": [
+      "moscow",
+      "subway train",
+      "flag"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-3",
+     "headline": "Stalker 2 teases next chapter in New Year video",
+     "source": "Eurogamer",
+     "summary": "GSC's five-minute teaser ends with a Monolith line and 2027.",
+     "picture_query": [
+      "campfire",
+      "ruins",
+      "forest night"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-4",
+     "headline": "Thick as Thieves goes open source after development ends",
+     "source": "Eurogamer",
+     "summary": "Warren Spector's OtherSide released the stealth heist game's code.",
+     "picture_query": [
+      "lock and key",
+      "castle",
+      "treasure"
+     ],
+     "pages": 2
+    },
+    {
+     "id": "gaming-5",
+     "headline": "Kingdom Come director builds open-world RPG prototype with AI",
+     "source": "Eurogamer",
+     "summary": "Daniel Vavra says he made a 64 square km map alone.",
+     "picture_query": [
+      "landscape",
+      "lake district",
+      "castle ruins"
+     ],
+     "pages": 2
+    }
+   ]
+  }
+ ]
+}
