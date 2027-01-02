@@ -1,17 +1,17 @@
 {
- "date": "2027-01-01",
- "weekday": "Friday",
- "word": "leporine",
- "pron": "LEP-uh-rine",
+ "date": "2027-01-02",
+ "weekday": "Saturday",
+ "word": "accipitral",
+ "pron": "ak-SIP-i-truhl",
  "pos": "adjective",
- "definition": "Of or like a hare or rabbit, in looks or behavior.",
- "etymology": "From the Latin leporinus, from lepus, hare.",
- "image": "hare-sitting",
- "connection": "The picture shows a sitting hare, and leporine is the adjective for hares and their ways.",
- "generated_at": "2027-01-01T12:24:11Z",
+ "definition": "Resembling or characteristic of a hawk; hawklike.",
+ "etymology": "From Latin accipitr-, stem of accipiter, hawk, plus the English suffix -al.",
+ "image": "goshawk-perched",
+ "connection": "The goshawk is a true hawk, and accipitral means hawklike, from the Latin name for hawks.",
+ "generated_at": "2027-01-02T12:23:57Z",
  "word_img": {
   "file": "word.jpg",
-  "w": 274,
+  "w": 314,
   "h": 73
  }
 }
